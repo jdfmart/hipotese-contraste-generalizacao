@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt" xml:lang="pt"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.32">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Referências Bibliográficas – Hipótese, Contraste, Generalização e Contra-Exemplo</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./09-coda.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-6cee624203dab1cd20dcba35602447d7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+<script data-goatcounter="https://lgmsite.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Hipótese, Contraste, Generalização e Contra-Exemplo</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ler-livro" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Ler livro</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-ler-livro">    
+        <li>
+    <a class="dropdown-item" href="./00-agradecimentos.html"><i class="bi bi-book" role="img">
+</i> 
+ <span class="dropdown-text">Ler online</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./HCGCE.pdf"><i class="bi bi-filetype-pdf" role="img">
+</i> 
+ <span class="dropdown-text">Transferir PDF</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./pdf-viewer.html"><i class="bi bi-display" role="img">
+</i> 
+ <span class="dropdown-text">Ler PDF online</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:garcia_marques@sapo.pt"> <i class="bi bi-envelope-at" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01-capitulo1.html">—</a></li><li class="breadcrumb-item"><a href="./10-referencias.html">Referências Bibliográficas</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Hipótese, Contraste, Generalização e Contra-Exemplo</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-agradecimentos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Agradecimentos</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-prologo.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prólogo</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">—</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Alternar seção">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-capitulo1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Por que Precisamos da Ciência – e deste Livro?</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-capitulo2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Que Espécie de Bicho é a Ciência e como Separá-la do Joio da Pseudociência?</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03-capitulo3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Explicação Científica: A sua Evolução, os seus Obstáculos e os seus Trunfos</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-capitulo4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Causas e Correlações e as Redes Bayesianas</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-capitulo5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Teste de Hipótese em Ciência: As suas Funções e os seus Instrumentos</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-capitulo6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Hipótese, Contraste, Generalização, Contra-Exemplo: A Gramática da Inferência Racional</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07-capitulo7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Conclusão: Cultivar a Ignorância</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-epilogo.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Epílogo</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09-coda.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Coda</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-referencias.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Referências Bibliográficas</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01-capitulo1.html">—</a></li><li class="breadcrumb-item"><a href="./10-referencias.html">Referências Bibliográficas</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Referências Bibliográficas</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="referencias">
+<p>Abelson, R. P. (1995). <em>Statistics as principled argument</em>. Lawrence Erlbaum Associates, Inc.</p>
+<p>Agostinho, S. (2008).&nbsp;<em>On true religion</em>&nbsp;(E. Hill, Trad.). In E. Hill (Trad.),&nbsp;<em>The works of Saint Augustine: A translation for the 21st century</em>&nbsp;(Vol. I/8, pp.&nbsp;27–85). New City Press. (Trabalho original publicado em aprox. 390–391).</p>
+<p>Albert, H. (1985). <em>Tratado da Razão Crítica.</em> Princeton University Press.</p>
+<p>Anderson, J. R., &amp; Bower, G. H. (1973). <em>Human associative memory</em>. Winston.</p>
+<p>Anderson, J. R., &amp; Milson, R. (1989). Human memory: An adaptive perspective.&nbsp;<em>Psychological Review</em>,&nbsp;<em>96</em>(4), 703. https://psycnet.apa.org/doi/10.1037/0033-295X.96.4.703</p>
+<p>Aquinas, T. (1702).&nbsp;<em>Summa Theologica</em>.</p>
+<p>Arendt, H. (2004). <em>As origens do totalitarismo</em> (R. Raposo, Trad.). Publicações Dom Quixote.</p>
+<p>Aristóteles (trad. port. de 1987). <em>Analíticos Posteriores do Organon IV</em>. Guimarães Editores.</p>
+<p>Aristotle. (1924). <em>Metaphysics</em> (W. D. Ross, Trans.). Oxford University Press. (Original work n.d.)</p>
+<p>Aristotle. (1936). <em>Physics</em> (W. D. Ross, Trans.). Oxford University Press. (Original work n.d.)</p>
+<p>Bacon, F. (1855).&nbsp;<em>The Novum Organon; Or A True Guide to the Interpretation of Nature</em>. Oxford University Press.</p>
+<p>Barros, D.B. (2013). Negative causation in causal and mechanistic explanation. <em>Synthese, 190</em>, 449–469. <a href="https://doi.org/10.1007/s11229-011-0040-4" class="uri">https://doi.org/10.1007/s11229-011-0040-4</a></p>
+<p>Barsalou, L. W. (1987). The instability of graded structure: Implications for the nature of concepts. In U. Neisser (Ed.), <em>Concepts and conceptual development: Ecological and intellectual factors in categorization</em> (pp.&nbsp;101–140). Cambridge University Press.</p>
+<p>Bedford, F. L. (1997). False categories in cognition: The Not-the-Liver fallacy. <em>Cognition</em>, 64(3), 231–248. https://doi.org/10.1016/S0010-0277(97)00019-X</p>
+<p>Beebee, H. (2004). Causing and nothingness. In J.&nbsp;Collins,&nbsp;et al.&nbsp;(Eds.),&nbsp;<em>Causation and Counterfactuals</em> (pp.&nbsp;291-308).&nbsp;MIT Press.</p>
+<p>Belo, C. (2007). <em>O Essencial sobre Averróis</em>. Imprensa Nacional Casa da Moeda.</p>
+<p>Bennett, M. R., &amp; Hacker, P. M. S. (2022). <em>Philosophical foundations of neuroscience</em> (2nd ed.). Wiley-Blackwell.</p>
+<p>Bjork, R. A., &amp; Bjork, E. L. (1992). A new theory of disuse and an old theory of stimulus fluctuation. In A. F. Healy, S. M. Kosslyn, &amp; R. M. Shiffrin (Eds.),&nbsp;<em>Essays in honor of William K. Estes, Vol. 1. From learning theory to connectionist theory; Vol. 2. From learning processes to cognitive processes</em>&nbsp;(pp.&nbsp;35–67). Lawrence Erlbaum Associates, Inc.</p>
+<p>Boring, E.G. (1923). Intelligence as tests measure it. <em>The New York Republic</em>, 35, 35-37.</p>
+<p>Boudry, M. (2013). The Hypothesis That Saves the Day: Ad Hoc Reasoning in Pseudoscience.&nbsp;<em>Logique et Analyse</em>,&nbsp;<em>56</em>(223), 245–258. <a href="http://www.jstor.org/stable/44085270" class="uri">http://www.jstor.org/stable/44085270</a></p>
+<p>Boudry, M. (2022). Diagnosing Pseudoscience – by Getting Rid of the Demarcation Problem.&nbsp;<em>Journal for General Philosophy of Science,</em> 53, 83–101. <a href="https://doi.org/10.1007/s10838-021-09572-4" class="uri">https://doi.org/10.1007/s10838-021-09572-4</a></p>
+<p>Bridgman, P. W. (1927).&nbsp;<em>The logic of modern physics</em>&nbsp;(Vol. 3). Macmillan.</p>
+<p>Bridgman, P. W. (1945). Some general principles of operational analysis. <em>Psychological Review, 52</em>(5), 246–249. https://doi.org/10.1037/h0060381</p>
+<p>Brown, J. (1958). Some tests of the decay theory of immediate memory. <em>Quarterly Journal of Experimental Psychology, 10</em> (1), 12–21. https://doi.org/10.1080/17470215808416249.</p>
+<p>Bruner, J. S., &amp; Postman, L. (1949). On the perception of incongruity: a paradigm. <em>Journal of Personality</em>, 18, 206–223. <a href="https://doi.org/10.1111/j.1467-6494.1949.tb01241" class="uri">https://doi.org/10.1111/j.1467-6494.1949.tb01241</a></p>
+<p>Brunswik, E. (1956). Historical and thematic relations of psychology to other sciences.&nbsp;<em>The Scientific Monthly</em>,&nbsp;<em>83</em>(3), 151-161.</p>
+<p>Carnap, R. (1932). The Elimination of Metaphysics through Logical Analysis of Language. In A. J. Ayer (Ed.), <em>Logical Positivism</em> (pp.&nbsp;60-81). The Free Press.</p>
+<p>Carnap, R. (1966). <em>Os Fundamentos Filosóficos da Física.</em> Basic Books.</p>
+<p>Chapman, L. J. (1967). Illusory correlation in observational report.&nbsp;<em>Journal of Verbal Learning and Verbal Behavior</em>,&nbsp;<em>6</em>(1), 151-155. https://psycnet.apa.org/doi/10.1016/S0022-5371(67)80066-5</p>
+<p>Cioffi, F. (1985). Psychoanalysis, Pseudo-Science and Testability. In G. Currie, &amp; A. Musgrave (eds.), <em>Popper and the Human Sciences</em>. Nijhoff International Philosophy Series. <a href="https://doi.org/10.1007/978-94-009-5093-1_2" class="uri">https://doi.org/10.1007/978-94-009-5093-1_2</a></p>
+<p>Cioffi, F. (1998).&nbsp;<em>Freud and the Question of Pseudoscience</em>. Open Court Publishing.</p>
+<p>Clayton, A. (2021). <em>Bernoulli's Fallacy: Statistical Illogic and the Crisis of Modern Science.</em> Columbia University Press.</p>
+<p>Cohen, J. (1988). <em>Statistical power analysis for the behavioral sciences</em> (2nd ed.). Lawrence Erlbaum Associates.</p>
+<p>Collins, A. M., &amp; Loftus, E. F. (1975). A spreading-activation theory of semantic processing. <em>Psychological Review</em>, 82(6), 407–428. <a href="https://doi.org/10.1037/0033-295X.82.6.407" class="uri">https://doi.org/10.1037/0033-295X.82.6.407</a></p>
+<p>Colquhoun, D. (2014). An investigation of the false discovery rate and the misinterpretation of p-values. <em>Royal Society Open Science, 1</em>(3), 140216.</p>
+<p>Colquhoun, D. (2017). The reproducibility of research and the misinterpretation of p-values. <em>Royal Society Open Science, 1</em>(4). https://doi.org/10.1098/rsos.171085</p>
+<p>Conrady, S., &amp; Jouffe, L. (2015). <em>Bayesian networks and BayesiaLab: A practical introduction for researchers</em>. Bayesia.</p>
+<p>De Moivre, A. (1738). <em>The Doctrine of Chances or, A Method of Calculating the Probabilities of Events in Play</em> (2<sup>nd</sup> ed.). Frank Cass &amp; Co.</p>
+<p>Dennett, D. (1995). <em>Darwin’s Dangerous Idea</em>. Simon &amp; Schuster.</p>
+<p>Doherty, M. E., Mynatt, C. R., Tweney, R. D., &amp; Schiavo, M. D. (1979). Pseudodiagnosticity.&nbsp;<em>Acta psychologica</em>,&nbsp;<em>43</em>(2), 111-121.</p>
+<p>Douven, I., &amp; Gärdenfors, P. (2019). What are natural concepts? A design perspective. <em>Mind &amp; Language, 34</em>(3), 313–334. https://doi.org/10.1111/mila.12240</p>
+<p>Dowe, P. (1992a). Wesley Salmon's process theory of causality and the conserved quantity theory. <em>Philosophy of Science, 59</em>(2), 195–216. https://doi.org/10.1086/289662</p>
+<p>Dowe, P. (1992b). Process causality and asymmetry. <em>Erkenntnis, 37</em>, 179–196. https://doi.org/10.1007/BF00209321</p>
+<p>Duhem, P. (1914).&nbsp;<em>La théorie physique. Son objet, sa structure</em>. M. Rivière.</p>
+<p>Dupré, J. (1993).&nbsp;<em>The disorder of things: Metaphysical foundations of the disunity of science</em>. Harvard University Press.</p>
+<p>Dyson, F. W., Eddington, A. S., &amp; Davidson, C. (1920). A Determination of the Deflection of Light by the Sun's Gravitational Field, from Observations Made at the Total Eclipse of May 29, 1919. <em>Philosophical Transactions of the Royal Society of London. Series A, Containing Papers of a Mathematical or Physical Character</em>,&nbsp;<em>220</em>(571-581), 291-333. https://doi.org/10.1098/rsta.1920.0009</p>
+<p>Einstein, A. (1915). <em>Zur allgemeinen Relativitätstheorie</em>. Königliche Preussische Akademie der Wissenschaften.</p>
+<p>Einstein, A., Podolsky, B., &amp; Rosen, N. (1935). Can quantum-mechanical description of physical reality be considered complete?&nbsp;<em>Physical review</em>,&nbsp;<em>47</em>(10), 777. https://doi.org/10.1103/PhysRev.47.777</p>
+<p>Eldredge, N., &amp; Gould, S. J. (1972). Punctuated equilibria: an alternative to phyletic gradualism.&nbsp;<em>Models in Paleobiology</em>,&nbsp;<em>82</em>, 115.</p>
+<p>Ellia, F., Hendren, J., Grasso, M., Kozma, C., Mindt, G. P., Lang, J. M., Haun, A., Albantakis, L., Boly, M., &amp; Tononi, G. (2021). Consciousness and the fallacy of misplaced objectivity. <em>Neurosci Conscious, 2</em>. https://10.1093/nc/niab032.</p>
+<p>Empírico, S. (2017).&nbsp;<em>Contra os gramáticos</em>. SciELO-Editora UNESP.</p>
+<p>Fair, D. (1979). Causation and the flow of energy. <em>Erkenntnis, 14</em>(3), 219–250.</p>
+<p>Fetzer, J. H. (1981). Probability and explanation. <em>Synthese</em>, 371-408.</p>
+<p>Feyeraband, P. (1975). <em>Contra o Método.</em> UNESP.</p>
+<p>Fiedler, K. (1991). The tricky nature of skewed frequency tables: An information loss account of distinctiveness-based illusory correlations.&nbsp;<em>Journal of Personality and Social Psychology</em>,&nbsp;<em>60</em>(1), 24. <a href="https://doi.org/10.1037/0022-3514.60.1.24" class="uri">https://doi.org/10.1037/0022-3514.60.1.24</a></p>
+<p>Firestein, S. (2012). <em>Ignorance: How it drives science</em>. Oxford University Press.</p>
+<p>Fisher, R. A. (1935). <em>The design of experiments</em>. Oliver &amp; Boyd.</p>
+<p>Fisher, R. A. (1958)<em>. Statistical methods for research workers</em> (13th ed.). Hafner.</p>
+<p>Fisher, R.A. (1922). On the Mathematical Foundations of Theoretical Statistics<em>. Philosophical Transactions of the Royal Society</em>, <em>222</em>, 309-368. https://doi.org/10.1098/rsta.1922.0009</p>
+<p>Fisher, R.A. (1925). <em>Statistical methods for research workers</em> (11th ed.&nbsp;rev.). Oliver &amp; Boyd.</p>
+<p>Francis, G. (2019). <em>Hypothesis Testing Reconsidered.</em> Cambridge University Press.</p>
+<p>Freud, S. (1957). <em>Five lectures on psycho-analysis, Leonardo da Vinci and other works.</em> Hogarth Press. (Trabalho original publicado em 1910)</p>
+<p>Funk, C. (1912). The etiology of the deficiency diseases: Beri-beri, polyneuritis in birds, epidemic dropsy, scurvy, experimental scurvy in animals, infantile scurvy, ship beri-beri, pellagra. <em>Journal of State Medicine, 20</em>, 341–68.</p>
+<p>Galilei, G. (1632). <em>Dialogo sopra i due massimi sistemi del mondo</em> [Diálogo sobre os dois principais sistemas do mundo]. Battista Landini.</p>
+<p>Garcia-Marques, L., &amp; Ferreira, M. B. (2011). Friends and foes of theory construction in psychological science: Vague dichotomies, unified theories of cognition, and the new experimentalism. <em>Perspectives on Psychological Science, 6</em>(2), 192–201. <a href="https://doi.org/10.1177/1745691611400239" class="uri">https://doi.org/10.1177/1745691611400239</a></p>
+<p>Garcia-Marques, L., &amp; Garcia-Marques, T. (2016). Pensamento crítico: Antes de se aprender a testar ideias é preciso aprender a ter ideias. In M. Garrido &amp; M. Prada (Eds.), <em>Manual de competências académicas</em> (pp.&nbsp;175-197). Edições Sílabo, Lda.</p>
+<p>Garcia-Marques, L., &amp; Garcia-Marques, T. (2021). An analysis of the scientific progress of Social Cognition in light of the perspective of the new Experimentalism. <em>Psicologia,</em>&nbsp;35, 49-60. &nbsp;<a href="http://dx.doi.org/10.17575/psicologia.v35i1.1623" class="uri">http://dx.doi.org/10.17575/psicologia.v35i1.1623</a>,</p>
+<p>Gärdenfors, P. (2000). <em>Conceptual spaces</em> (Vol. 3). MIT Press.</p>
+<p>Gerß, J.W.O. &amp; Vonthein R. (2025). Introduction to Bayesian Statistics. <em>Deutsches Arzteblatt International, 122</em>(10),271-276.</p>
+<p>Gettier, E. L. (1963). Is justified true belief knowledge? <em>Analysis</em>, <em>23</em>(6), 121-123.&nbsp;<a href="https://doi.org/10.2307/3326922" class="uri">https://doi.org/10.2307/3326922</a></p>
+<p>Gigerenzer, G. (1981).&nbsp;<em>Messung und Modellbildung in der Psychologie [Measurement and modeling in psychology]</em>. Reinhardt.</p>
+<p>Gigerenzer, G. (1993). The superego, the ego, and the id in statistical reasoning. In G. Keren &amp; C. Lewis (Eds.), <em>A handbook for data analysis in the behavioral sciences: Methodological issues</em> (pp.&nbsp;311–339). Lawrence Erlbaum Associates.</p>
+<p>Gigerenzer, G. (2004a). Mindless statistics. <em>Journal of Socio-Economics, 33</em>, 587–606</p>
+<p>Gigerenzer, G., Czerlinski, J., Martignon, L. (1999). How Good are Fast and Frugal Heuristics? In J. Shanteau, B.A. Mellers, &amp; D.A. Schum (Eds.), <em>Decision Science and Technology</em>. Springer. https://doi.org/10.1007/978-1-4615-5089-1_6</p>
+<p>Gigerenzer, G., Krauss, S., &amp; Vitouch, O. (2004b). The null ritual: What you always wanted to know about significance testing but were afraid to ask. In D. Kaplan (Ed.), <em>The Sage handbook of quantitative methodology for the social sciences</em> (pp.&nbsp;391–408). Sage.</p>
+<p>Gigerenzer, G., Swijtink, Z., Porter, T., Daston, L., Beatty, J., &amp; Krüger, L. (1989). <em>The empire of chance: How probability changed science and everyday life.</em> Cambridge University Press.</p>
+<p>Gilovich, T., Griffin, D. W., &amp; Kahneman, D. (Eds.). (2002).&nbsp;<em>Heuristics and biases: The psychology of intuitive judgment</em>. Cambridge University Press.</p>
+<p>Goldman, A. I. (1976). Discrimination and perceptual knowledge.&nbsp;<em>The Journal of Philosophy</em>,&nbsp;<em>73</em>(20), 771-791. <a href="https://doi.org/10.2307/2025679" class="uri">https://doi.org/10.2307/2025679</a></p>
+<p>Green, D. M., &amp; Swets, J. A. (1966). <em>Signal detection theory and psychophysics</em>. Wiley.</p>
+<p>Hamilton, D. L., &amp; Gifford, R. K. (1976). Illusory correlation in interpersonal perception: A cognitive basis of stereotypic judgments.&nbsp;<em>Journal of Experimental Social Psychology,&nbsp;12</em>(4), 392-407. <a href="https://psycnet.apa.org/doi/10.1016/S0022-1031(76)80006-6" class="uri">https://psycnet.apa.org/doi/10.1016/S0022-1031(76)80006-6</a></p>
+<p>Hausman, D. M. (1998). <em>Causal asymmetries</em>. Cambridge University Press.</p>
+<p>Hegel, G. W. F. (2018). <em>Georg Wilhelm Friedrich Hegel: The Phenomenology of Spirit</em>&nbsp;(T. Pinkard &amp; M. Baur, Trans.). Cambridge University Press. <a href="https://doi.org/10.1017/9781139050494" class="uri">https://doi.org/10.1017/9781139050494</a></p>
+<p>Hempel, C. (1958). The Theoretician’s Dilemma, in <em>Concepts, Theories, and the Mind-Body Problem</em> (Minnesota Studies in the Philosophy of Science, vol.&nbsp;II), H. Feigl, M. Scriven, &amp; G. Maxwell (eds.), University of Minnesota Press.</p>
+<p>Hempel, C. G. (1935). Analyse logique de la psychologie [Logical analysis of psychology]. Revue de Synthèse, 9-10, 27–42.</p>
+<p>Hempel, C. G. (1945). Studies in the logic of confirmation. <em>Mind, 54</em>(213), 1–26.</p>
+<p>Hempel, C. G. (1965). <em>Aspects of scientific explanation and other essays in the philosophy of science.</em> Free Press.</p>
+<p>Hempel, C. G. (1968). Maximal Specificity and Lawlikeness in Probabilistic Explanation.&nbsp;<em>Philosophy of Science</em>,&nbsp;<em>35</em>(2), 116–133. http://www.jstor.org/stable/186482</p>
+<p>Hempel, C., &amp; Oppenheim, P. (1948). Studies in the Logic of Explanation. <em>Philosophy of Science</em>, 15, 135–175. <a href="https://www.jstor.org/stable/185169" class="uri">https://www.jstor.org/stable/185169</a></p>
+<p>Hitchcock, C. R. (1995). The mishap at Reichenbach fall: Singular vs.&nbsp;general causation. <em>Philosophical Studies: An International Journal for Philosophy in the Analytic Tradition</em>, 78(3), 257-291. https://www.jstor.org/stable/4320593</p>
+<p>Hume, D. (2013).&nbsp;<em>Investigação sobre o entendimento humano</em>. Edições 70.</p>
+<p>Ittelson, W. H., &amp; Kilpatrick, F. P. (1951). Experiments in perception.&nbsp;<em>Scientific American</em>,&nbsp;<em>185</em>(2), 50-56. https://psycnet.apa.org/doi/10.1038/scientificamerican0851-50</p>
+<p>Jaynes, E. T. (1957). Information theory and statistical mechanics. <em>Physical Review, 106</em>(4), 620–630. https://doi.org/10.1103/PhysRev.106.620</p>
+<p>Jaynes, E. T. (1995).&nbsp;<em>Probability theory: The logic of science</em>. E.T. Jaynes.</p>
+<p>Jeffreys, H. (1939). <em>Theory of Probability</em>. Clarendon Press.</p>
+<p>Jeffreys, H. (1961). <em>Theory of Probability</em> (3<sup>rd</sup> ed.). Clarendon Press.</p>
+<p>Jooyandeh, M., &amp; Mohades Khorasani, A. (2008). Fuzzy voronoi diagram. In <em>Computer Society of Iran Computer Conference</em> (pp.&nbsp;82-89). Springer Berlin Heidelberg.</p>
+<p>Kahneman, D., &amp; Frederick, S. (2002). Representativeness revisited: Attribute substitution in intuitive judgment. In T. Gilovich, D. Griffin, &amp; D. Kahneman (Eds.),&nbsp;<em>Heuristics and biases: The psychology of intuitive judgment</em>&nbsp;(pp.&nbsp;49–81). Cambridge University Press.&nbsp;<a href="https://psycnet.apa.org/doi/10.1017/CBO9780511808098.004">https://doi.org/10.1017/CBO9780511808098.004</a></p>
+<p>Kahneman, D., &amp; Tversky, A. (1972). Subjective probability: A judgment of representativeness. <em>Cognitive Psychology, 3</em>(3), 430–454. <a href="https://doi.org/10.1016/0010-0285(72)90016-3" class="uri">https://doi.org/10.1016/0010-0285(72)90016-3</a></p>
+<p>Kahneman, D., &amp; Tversky, A. (1984). Choices, values, and frames.&nbsp;<em>American Psychologist, 39</em>(4), 341–350.&nbsp;<a href="https://psycnet.apa.org/doi/10.1037/0003-066X.39.4.341">https://doi.org/10.1037/0003-066X.39.4.341</a></p>
+<p>Kant, I. (1988/2023).&nbsp;<em>Prolegômenos a toda a metafísica futura</em>. Edições 70.</p>
+<p>Kant, I. (2020).&nbsp;<em>Crítica da razão pura</em>. Edipro.</p>
+<p>Kellen, D., &amp; Klauer, K. C. (2015). Signal detection and threshold modeling of confidence-rating ROCs: A critical test with minimal assumptions. <em>Psychological Review</em>, 122(3), 542–557.</p>
+<p>Kellen, D., &amp; Klauer, K. C. (2018). Elementary signal detection and threshold theory. In J. T. Wixted (Ed.), <em>Stevens' handbook of experimental psychology and cognitive neuroscience</em> (4th ed., Vol. 5, pp.&nbsp;161–200). Wiley.</p>
+<p>Kellen, D., Nunes, L. D., &amp; Garcia-Marques, L. (2008). Sensibilidade e bom senso: Princípios fundamentais da teoria de detecção de sinal na investigação em Psicologia. <em>Laboratório de Psicologia, 6</em>(1), 75-91. https://doi.org/10.14417/lp.694</p>
+<p>Kendall J. I. (1950). The Adventures of an Hypothesis. <em>Proceedings of the Royal Society of Edinburgh Section A Mathematical and Physical Sciences, 63</em>(1), 1-17. https://doi.org/10.1017/S0080454100006944</p>
+<p>Keppel, G., &amp; Underwood, B. J. (1962). Proactive inhibition in short-term retention of single items. <em>Journal of Verbal Learning &amp; Verbal Behavior, 1</em>(3), 153–161. <a href="https://doi.org/10.1016/S0022-5371(62)80023-1" class="uri">https://doi.org/10.1016/S0022-5371(62)80023-1</a></p>
+<p>Keynes, J. M. (1921). <em>A treatise on probability</em>. Macmillan.</p>
+<p>Keynes, J. M. (2010).&nbsp;<em>Teoria geral do emprego, do juro e da moeda</em>. Saraiva Educação SA.</p>
+<p>Kitcher, P. (1981). Explanatory unification. <em>Philosophy of Science, 48</em>(4), 507–531. <a href="https://doi.org/10.1086/289019" class="uri">https://doi.org/10.1086/289019</a></p>
+<p>Kitcher, P. (1989). Explanatory unification and the causal structure of the world. In P. Kitcher &amp; W. Salmon (Eds.), <em>Scientific explanation</em> (pp.&nbsp;410–505). University of Minnesota Press.</p>
+<p>Kuhn, T. S. (1962).&nbsp;<em>A estrutura das revoluções científicas</em>. University of Chicago press.</p>
+<p>Kuhn, T. S. (1970). <em>Reflections on my critics</em>. Cambridge.</p>
+<p>Lakatos, I. (1970). Changes in the Problem of Inductive Logic. In Lakatos &amp; A. Musgrave (eds.), <em>Criticism and the Growth of Knowledge</em>. Cambridge University Press.</p>
+<p>Lakatos, I. (1976). <em>Proofs and refutations: The logic of mathematical discovery</em> (J. Worrall &amp; E. Zahar, Eds.). Cambridge University Press.</p>
+<p>Lakatos, I. (1978).&nbsp;<em>The methodology of scientific research programmes: Volume 1: Philosophical papers</em>&nbsp;(Vol. 1). Cambridge University Press.</p>
+<p>Lakatos, I., &amp; Musgrave, A. (1980). A crítica e o desenvolvimento do conhecimento.&nbsp;<em>Ciência e Filosofia</em>, (2), 157-162. https://doi.org/10.11606/issn.2447-9799.cienciaefilosofi.1980.107354</p>
+<p>Landauer, R. (1961). Irreversibility and heat generation in the computing process. <em>IBM Journal of Research and Development</em>, 5(3), 183–191. https://doi.org/10.1147/rd.53.0183</p>
+<p>Laudan, L. (1977). <em>Progress and its problems: Toward a theory of scientific growth</em>. University of California Press.</p>
+<p>Laudan, L. (1981). A confutation of convergent realism. <em>Philosophy of Science, 48</em>(1), 19–49.</p>
+<p>Laudan, L. (1996). <em>Beyond positivism and relativism: Theory, method, and evidence</em>. Westview Press</p>
+<p>Laudan, L. (1997). How about bust? Factoring explanatory power back into theory evaluation.&nbsp;<em>Philosophy of Science</em>,&nbsp;<em>64</em>(2), 306-316. https://www.jstor.org/stable/188310</p>
+<p>Leonard, S. (2005). <em>The Cosmic Landscape: String Theory and the Illusion of Intelligent Design.</em> Little, Brown and Company.</p>
+<p>Locke, J. (1847).&nbsp;<em>An essay concerning human understanding</em>. Kay &amp; Troutman.</p>
+<p>Lord, F. M. (1953). On the Statistical Treatment of Football Numbers. <em>American Psychologist, 8</em>(12), 750–751. <a href="https://doi.org/10.1037/h0063675" class="uri">https://doi.org/10.1037/h0063675</a></p>
+<p>Lyman, P., Varian, H. R., Swearingen, K., Charles, P., Good, N., Jordan, L., &amp; Pal, J. (2003). <em>How much information</em>? Berkeley. University of California, Berkeley, California, USA.</p>
+<p>Mackie, J. L. (1974). <em>The cement of the universe: A study of causation</em>. Oxford University Press.</p>
+<p>Macmillan, N. A., &amp; Creelman, C. D. (2005). <em>Detection theory: A user's guide</em> (2nd ed.). Lawrence Erlbaum Associates.</p>
+<p>Maimonides, M. (1881). <em>The guide of the perplexed</em> (M. Friedländer, Trans.)<em>.</em> The Routledge &amp; Sons. (Trabalho original publicado em 1190)</p>
+<p>Masterman, M. (1970). The Nature of a Paradigm. In I. Lakatos &amp; A. Musgrave (Eds.), <em>Criticism and the Growth of Knowledge</em>. Cambridge University Press.</p>
+<p>Mayo, D. G. (1996). <em>Error and the growth of experimental knowledge</em>. University of Chicago Press.</p>
+<p>Mayo, D. G., &amp; Spanos, A. (2009). Error, tests and theory confirmation. In D. G. Mayo &amp; A. Spanos, <em>Error and Inference: Recent Exchanges on Experimental Reasoning, Reliability, and the Objectivity and Rationality of Science</em> (pp.&nbsp;125-154). Cambridge University Press.</p>
+<p>Mayoclinic (2015, December 9). <em>Mammograms: What to Know About False-Positive Results.</em> <a href="https://newsnetwork.mayoclinic.org/discussion/mammograms-what-to-know-about-false-positive-results/" class="uri">https://newsnetwork.mayoclinic.org/discussion/mammograms-what-to-know-about-false-positive-results/</a></p>
+<p>McGeoch, J. A. (1932). Forgetting and the law of disuse.&nbsp;<em>Psychological Review, 39</em>(4), 352–370.&nbsp;<a href="https://psycnet.apa.org/doi/10.1037/h0069819">https://doi.org/10.1037/h0069819</a></p>
+<p>McGrayne, S. B. (2012). <em>The theory that would not die: How Bayes' rule cracked the enigma code, hunted down Russian submarines, and emerged triumphant from two centuries of controversy</em>. Yale University Press.</p>
+<p>McGuire, W. J. (1983). A contextualist theory of knowledge: Its implications for innovation and reform in psychological research. In&nbsp;<em>Advances in experimental social psychology</em>&nbsp;(Vol. 16, pp.&nbsp;1-47). Academic Press.</p>
+<p>McIntyre, Lee (2020). <em>The scientific attitude: defending science from denial, fraud, and pseudoscience.</em> The MIT Press.</p>
+<p>McNicol, D. (2005). <em>A primer of signal detection theory.</em> Lawrence Erlbaum Associates.</p>
+<p>Melton, A. W. (1963). Implications of short-term memory for a general theory of memory.&nbsp;<em>Journal of verbal Learning and verbal Behavior</em>,&nbsp;<em>2</em>(1), 1-21.</p>
+<p>Michael, S. (2020). <em>The Knowledge Machine: How Irrationality Created Modern Science.</em> Liverlight.</p>
+<p>Mlodinow, L., &amp; Hawking, S. (2010).&nbsp;<em>The grand design</em>. Random House.</p>
+<p>Monod, J. (1962). <em>Chance and Necessity: An Essay on the Natural Philosophy of Modern Biology by Jacques Monod</em>. Alfred A. Knopf.</p>
+<p>Nagel, E. (1961). <em>The structure of science: Problems in the logic of scientific explanation</em>. Harcourt, Brace &amp; World. (Portuguese ed.&nbsp;A estrutura da ciência)</p>
+<p>Neyman, J., &amp; Pearson, E. S. (1928). On the use and interpretation of certain test criteria for purposes of statistical inference: Part I. <em>Biometrika, 20A</em>(1/2), 175–240.</p>
+<p>Neyman, J., &amp; Pearson, E. S. (1933). On the problem of the most efficient tests of statistical hypotheses. <em>Philosophical Transactions of the Royal Society of London, Series A</em>, 231, 289–337.</p>
+<p>Nicholls, B. (Ed.). (1980). The Chicago Statement on Biblical Inerrancy. In <em>Evangelical Review of Theology</em> (Vol 4.1). Paternoster Periodicals. (Reprinted from Tenth, 1979)</p>
+<p>NIH National Cancer Institute (2020, December 16). <em>Breast Cancer Risk in American Women</em>. <a href="https://www.cancer.gov/types/breast/risk-fact-sheet" class="uri">https://www.cancer.gov/types/breast/risk-fact-sheet</a></p>
+<p>Norton, J. D. (2010). Cosmic confusions: Not supporting versus supporting not. <em>Philosophy of Science,</em> 77, 501–23. https://www.jstor.org/stable/10.1086/661504</p>
+<p>Okoshi, T. (1976). <em>Three Dimensional Imaging Techniques</em>. Academic Press, xi.</p>
+<p>Oliver, J. E., &amp; Wood, T. J. (2014). Conspiracy theories and the paranoid style(s) of mass opinion.&nbsp;<em>American Journal of Political Science</em>,&nbsp;<em>58</em>(4), 952-966. https://www.jstor.org/stable/24363536</p>
+<p>Oreskes, N., &amp; Conway, E. M. (2010). <em>Merchants of doubt: How a handful of scientists obscured the truth on issues from tobacco smoke to global warming</em>. Bloomsbury Press.</p>
+<p>Payne, J. W., Bettman, J. R., &amp; Johnson, E. J. (1993).&nbsp;<em>The adaptive decision maker</em>. Cambridge University Press.</p>
+<p>Pearl, J., &amp; Mackenzie, D. (2018). <em>The book of why: the new science of cause and effect</em>. Basic books.</p>
+<p>Pearson, K. (1897). Mathematical contributions to the theory of evolution—On a form of spurious correlation which may arise when indices are used in the measurement of organs. Proceedings of the Royal Society of London, 60, 489–498. https://doi.org/10.1098/rspl.1896.0076</p>
+<p>Pearson, K. (1900). <em>The grammar of science</em> (2nd ed.). Adam and Charles Black.</p>
+<p>Pearson, K. (1910). On a new method of determining correlation between a measured character A, and a character B, of which only the percentage of cases wherein B exceeds (or falls short of), a given intensity is recorded for each grade of A. <em>Biometrika, 7,</em> 96–145.</p>
+<p>Pearson, K. (1911). <em>The grammar of science</em> (3rd ed.). Adam and Charles Black.</p>
+<p>Pearson, K. (1930). <em>The life, letters and labours of Francis Galton</em> (Vol. iii, p.&nbsp;298). Cambridge University Press. (Original work published 1906, October 25).</p>
+<p>Peirce, C. S. (1934).&nbsp;<em>Collected papers of Charles Sanders Peirce</em>&nbsp;(Vol. 5). Harvard University Press.</p>
+<p>-Pennock, R. T. (2010). The postmodern sin of intelligent design creationism. <em>Science &amp; Education, 19</em>(6), 757-778. https://doi.org/10.1007/s11191-010-9232-4</p>
+<p>Peterson, L., &amp; Peterson, M. J. (1959). Short-term retention of individual verbal items.&nbsp;<em>Journal of Experimental Psychology</em>,&nbsp;<em>58</em>(3), 193. <a href="https://psycnet.apa.org/doi/10.1037/h0049234" class="uri">https://psycnet.apa.org/doi/10.1037/h0049234</a></p>
+<p>Peterson, W. W., &amp; Birdsall, T. G. (1953). <em>The theory of signal detectability</em> (Technical Report No.&nbsp;13). Electronic Defense Group, University of Michigan.</p>
+<p>Peterson, W. W., Birdsall, T. G., &amp; Fox, W. C. (1954). The theory of signal detectability. <em>Transactions of the IRE Professional Group on Information Theory, 4</em>, 171–212.</p>
+<p>Pigliucci, M. (2010). <em>Nonsense on stilts: How to tell science from bunk.</em> University of Chicago Press.</p>
+<p>Pigliucci, M. (2013). The demarcation problem. A (belated) response to Laudan. In Pigliucci, M., &amp; Boudry, M. (Eds.). <em>Philosophy of pseudoscience: Reconsidering the demarcation problem</em>. University of Chicago Press.</p>
+<p>Pigliucci, M., &amp; Boudry, M. (Eds.). (2013).&nbsp;<em>Philosophy of pseudoscience: Reconsidering the demarcation problem</em>. University of Chicago Press.</p>
+<p>Platão (2015). <em>Teeteto</em> (J. T. Santos, Trans.). Fundação Calouste Gulbenkian (Trabalho original publicado em 369 a.C.)</p>
+<p>Platt, J. R. (1964). Strong inference: Certain systematic methods of scientific thinking may produce much more rapid progress than others. <em>Science, 146</em>(3642), 347–353. <a href="https://doi.org/10.1126/science.146.3642.347" class="uri">https://doi.org/10.1126/science.146.3642.347</a></p>
+<p>Popper, K. (1959).&nbsp;<em>The logic of scientific discovery</em>. Hutchinson.</p>
+<p>Popper, K. (1963). <em>Conjectures and refutations: The growth of scientific knowledge</em>. Routledge. (Portuguese ed.&nbsp;2018, Conjeturas e refutações)</p>
+<p>Popper, K. (1987).&nbsp;<em>The two fundamental problems of the theory of knowledge</em>. Routledge.</p>
+<p>Popper, K. (1997).&nbsp;<em>O Realismo e o Objetivo da Ciência</em>. Dom Quixote.</p>
+<p>Popper, K. (2002).&nbsp;<em>The logic of scientific discovery</em>. Routledge.</p>
+<p>Price, R. (1763). An essay towards solving a problem in the doctrine of chances, by the late Rev.&nbsp;Mr.&nbsp;Bayes, communicated by Mr.&nbsp;Price, in a letter to John Canton. <em>Philosophical Transactions of the Royal Society of London, 53</em>, 370–418.</p>
+<p>Prout, W. (1815). On the relation between the specific gravities of bodies in their gaseous state and the weights of their atoms.&nbsp;<em>Annals of Philosophy</em>, 6, 321–330.</p>
+<p>Putnam, H. (1975). The Meaning of 'Meaning'. In <em>Mind, Language and Reality: Philosophical Papers</em>. Cambridge University Press.</p>
+<p>Quine, W. V. O. (1951). Two Dogmas of Empiricism. <em>Philosophical Review, 60</em> (1), 20–43. <a href="https://doi.org/10.2307/2266637" class="uri">https://doi.org/10.2307/2266637</a></p>
+<p>Rabin-Havt, A. (2016). <em>Lies, incorporated: The world of post-truth politics</em>. Anchor Books.</p>
+<p>Reichenbach, H. (1954). <em>Nomological statements and admissible operations.</em> North-Holland Pub. Co.&nbsp;<a href="https://doi.org/10.2307/2268044" class="uri">https://doi.org/10.2307/2268044</a></p>
+<p>Reichenbach, H. (1956). <em>The direction of time</em>. University of California Press.</p>
+<p>Reid, T. (1997). <em>An Inquiry into the Human Mind on the Principles of Common Sense.</em> The Pennsylvania State University Press.</p>
+<p>Rescorla, R. A., &amp; Wagner, A. R. (1972). A theory of Pavlovian conditioning: Variations in the effectiveness of reinforcement and nonreinforcement. In A. H. Black &amp; W. F. Prokasy (Eds.), <em>Classical conditioning II: Current research and theory</em> (pp.&nbsp;64–99). Appleton-Century-Crofts.</p>
+<p>Rosch, E. (1973). Natural categories. <em>Cognitive Psychology, 4</em>(3), 328–350. https://doi.org/10.1016/0010-0285(73)90017-0</p>
+<p>Rosch, E. (1988). Principles of categorization. In A. M. Collins &amp; E. E. Smith (Eds.), <em>Readings in cognitive science: A perspective from psychology and artificial intelligence</em> (pp.&nbsp;312–322). Morgan Kaufmann. (Reprinted from Rosch, E., "Principles of Categorization," in E. Rosch &amp; B. B. Lloyd (eds.), "Cognition and Categorization," 27-48, Hillsdale, NJ: Erlbaum, 1978)</p>
+<p>Rosenfeld, L. (1953). Strife about complementarity. <em>Science Progress</em>, 41(163), 393–410. <a href="http://www.jstor.org/stable/43414997" class="uri">http://www.jstor.org/stable/43414997</a></p>
+<p>Russell, B. (1912). <em>The Problems of Philosophy</em>. Williams and Norgate.</p>
+<p>Russell, B. (1913). On the Notion of Cause. <em>Proceedings of the Aristotelian Society for the Systematic Study of Philosophy, 13</em>, 1–26. <a href="https://doi.org/10.1093/aristotelian/13.1" class="uri">https://doi.org/10.1093/aristotelian/13.1</a></p>
+<p>Russell, S., &amp; Norvig, P. (2022). <em>Artificial intelligence: A modern approach</em> (4th ed.). Pearson.</p>
+<p>Salmon, W. C. (1965). The status of prior probabilities in statistical explanation. <em>Philosophy of Science, 32</em>(2), 137-146.</p>
+<p>Salmon, W. C. (1971). <em>Statistical explanation and statistical relevance</em>. University of Pittsburgh Press.</p>
+<p>Salmon, W. C. (1984). <em>Scientific explanation and the causal structure of the world</em>. Princeton University Press.</p>
+<p>Salmon, W. C. (1989). Four decades of scientific explanation. In P. Kitcher &amp; W. Salmon (Eds.), <em>Scientific explanation</em> (pp.&nbsp;3–219). University of Minnesota Press.</p>
+<p>Salmon, W. C. (1994). Causality without counterfactuals. <em>Philosophy of Science, 61</em>(2), 297–312. <a href="https://doi.org/10.1086/289801" class="uri">https://doi.org/10.1086/289801</a></p>
+<p>Samal, J. R., Pati, A. K., &amp; Kumar, A. (2011). Experimental test of the quantum no-hiding theorem.&nbsp;<em>Physical Review Letters</em>,&nbsp;<em>106</em>(8), 080401. https://doi.org/10.1103/PhysRevLett.106.080401</p>
+<p>Schacter, D. L. (1987). Implicit memory: History and current status. <em>Journal of Experimental Psychology: Learning, Memory, and Cognition, 13</em>(3), 501–518. https://doi.org/10.1037/0278-7393.13.3.501</p>
+<p>Schlick, M. (1936). Meaning and verification.&nbsp;<em>The Philosophical Review</em>,&nbsp;<em>45</em>&nbsp;(4), 339-369. https://doi.org/10.2307/2180487</p>
+<p>Scholz, R.W. (2017). Managing complexity: from visual perception to sustainable transitions—contributions of Brunswik’s Theory of Probabilistic Functionalism.&nbsp;<em>Environment Systems and Decisions,</em>&nbsp;37, 381–409. <a href="https://doi.org/10.1007/s10669-017-9655-4" class="uri">https://doi.org/10.1007/s10669-017-9655-4</a></p>
+<p>Scriven, M. (1959). Explanation and prediction in evolutionary theory: Satisfactory explanation of the past is possible even when prediction of the future is impossible.&nbsp;<em>Science</em>,&nbsp;<em>130</em>(3374), 477-482. <a href="https://doi.org/10.1126/science.130.3374.477" class="uri">https://doi.org/10.1126/science.130.3374.477</a></p>
+<p>Sherman, J. W., Kruschke, J. K., Sherman, S. J., Percy, E. J., Petrocelli, J. V., &amp; Conrey, F. R. (2009). Attentional processes in stereotype formation: A common model for category accentuation and illusory correlation.&nbsp;<em>Journal of personality and social psychology</em>,&nbsp;<em>96</em>(2), 305–323.&nbsp;<a href="https://psycnet.apa.org/doi/10.1037/a0013778">https://doi.org/10.1037/a0013778</a></p>
+<p>Simpson, E. H. (1951). The interpretation of interaction in contingency tables. <em>Journal of the Royal Statistical Society, 13</em>(2), 238–241.</p>
+<p>Smolin, L. (2008).&nbsp;<em>The trouble with physics: The rise of string theory, the fall of a science, and what comes next</em>. Houghton Mifflin Harcourt.</p>
+<p>Sober, E. (2003). Two uses of unification. In&nbsp;<em>The Vienna Circle and logical empiricism: re-evaluation and future perspectives</em>&nbsp;(pp.&nbsp;205-216). Springer.</p>
+<p>Spencer-Brown, G. (1969). <em>Laws of Form</em> [As Leis da Forma]. Allen &amp; Unwin.</p>
+<p>Stanford, P. K. (2006). <em>Exceeding our grasp: Science, history, and the problem of unconceived alternatives</em>. Oxford University Press. <a href="https://doi.org/10.1093/0195174089.001.0001" class="uri">https://doi.org/10.1093/0195174089.001.0001</a></p>
+<p>Strevens, M. (2011). <em>Depth: An account of scientific explanation</em>. Harvard University Press.</p>
+<p>Strevens, M. (2022). Thinking Off Your Feet: Reply to My Critics.&nbsp;<em>Analysis</em>,&nbsp;<em>82</em>(2), 343-353. <a href="https://doi.org/10.1093/analys/anac022" class="uri">https://doi.org/10.1093/analys/anac022</a></p>
+<p>Swets, J. A. (1961). Detection theory and psychophysics: A review. <em>Psychometrika, 26</em>(1), 49–63.</p>
+<p>Swets, J. A., Tanner, W. P., Jr., &amp; Birdsall, T. G. (1961). Decision processes in perception. <em>Psychological Review, 68</em>(5), 301–340.</p>
+<p>Thagard, Paul R. (1978). The best explanation: Criteria for theory choice. <em>Journal of Philosophy, 75</em>(2). https://doi.org/76-92. 10.2307/2025686</p>
+<p>Thompson, D. W. (1917). <em>On growth and form</em>. Cambridge University Press.</p>
+<p>Tooby, J., &amp; Cosmides, L. (2005). Conceptual Foundations of Evolutionary Psychology. In D. M. Buss (Ed.),&nbsp;<em>The handbook of evolutionary psychology</em>&nbsp;(pp.&nbsp;5–67). John Wiley &amp; Sons, Inc.</p>
+<p>Tung, C-C., Lai, Y-Y., Chen, Y-Z., Lin, C-C. &amp; Chen, P-Y. (2023). Optimization of mechanical properties of bio-inspired Voronoi structures by genetic algorithm. <em>Journal of Materials Research and Technology, 26</em>, 3813-3829. <a href="https://doi.org/10.1016/j.jmrt.2023.08.210" class="uri">https://doi.org/10.1016/j.jmrt.2023.08.210</a></p>
+<p>Tversky, A., Kahneman, D., &amp; Slovic, P. (1982).&nbsp;<em>Judgment under uncertainty: Heuristics and biases</em>. Cambridge University Press.</p>
+<p>U.S. Department of Defense. (2002, February 12). DoD news briefing—Secretary Rumsfeld and Gen.&nbsp;Myers. https://avalon.law.yale.edu/sept11/dod_brief146.asp</p>
+<p>Underwood, B. J. (1957). Interference and forgetting. <em>Psychological Review, 64</em>(1), 49–60. <a href="https://doi.org/10.1037/h0044616" class="uri">https://doi.org/10.1037/h0044616</a></p>
+<p>Van Fraassen, B. C. (1980).&nbsp;<em>The scientific image</em>. Oxford University Press.</p>
+<p>VanderWeele, T. J. (2014). Commentary: Resolutions of the birthweight paradox: competing explanations and analytical insights. <em>International Journal of Epidemiology, 43</em>(5), 1368-1373.</p>
+<p>Weber, E., Van Bouwel, J., &amp; De Vreese, L. (2013). <em>Scientific explanation</em>. Springer.</p>
+<p>Weinberg, S. (1992). <em>Dreams of a final theory: The Search for the fundamental laws of nature.</em> Pantheon Books.</p>
+<p>Whewell, W. (1840). <em>The philosophy of the inductive sciences, founded upon their history</em>. John W. Parker.</p>
+<p>Wickens, T. D. (2002). <em>Elementary signal detection theory</em>. Oxford University Press.</p>
+<p>Widrow, B., &amp; Hoff, M. E., Jr.&nbsp;(1960). <em>Adaptive switching circuits (Technical Report No.&nbsp;1553-1)</em>. Stanford University, Stanford Electronics Laboratories.</p>
+<p>Wigner, E. P. (1960). The unreasonable effectiveness of mathematics in the natural sciences.&nbsp;<em>Communication in Pure and Applied Mathematics</em>. <a href="https://doi.org/10.1002/cpa.3160130102" class="uri">https://doi.org/10.1002/cpa.3160130102</a></p>
+<p>Wittgenstein, L. (1922). <em>Tractatus Logico-Philosophicus</em>. Kegan Paul.</p>
+<p>Wittgenstein, L. (1958). <em>Philosophical Investigations</em>. Basil Blackwell.</p>
+<p>Woit, P. (2006). <em>Not Even Wrong:&nbsp;The Failure of String Theory and the Search for Unity in Physical Law.</em> Basic Books.</p>
+<p>Worrall, J. (1989). Structural realism: The best of both worlds? <em>Dialectica, 43</em>(1–2), 99–124. https://doi.org/10.1111/j.1746-8361.1989.tb00933.x</p>
+</div>
+
+
+
+</main> <!-- /main -->
+<div id="theme-panel">
+  <div id="theme-panel-options" role="dialog" aria-label="Opções de aparência">
+    <div class="theme-panel-section">
+      <span class="theme-panel-label">Cores</span>
+      <div class="theme-swatches">
+        <button class="theme-swatch active" data-theme="default" title="Predefinido" aria-label="Tema predefinido"></button>
+        <button class="theme-swatch" data-theme="terra" title="Terra" aria-label="Tema terra-cota"></button>
+        <button class="theme-swatch" data-theme="dark" title="Escuro" aria-label="Tema escuro"></button>
+      </div>
+    </div>
+    <div class="theme-panel-section">
+      <span class="theme-panel-label">Tipo de letra</span>
+      <div class="font-options">
+        <button class="font-btn active" data-font="sans" title="Sans-serif">Aa</button>
+        <button class="font-btn" data-font="serif" title="Serifado">Aa</button>
+      </div>
+    </div>
+  </div>
+  <button id="theme-panel-toggle" title="Aparência" aria-label="Abrir opções de aparência" aria-expanded="false">
+    <i class="bi bi-palette"></i>
+  </button>
+</div>
+
+<script>
+(function () {
+  var THEME_KEY = 'hcgce-theme';
+  var FONT_KEY  = 'hcgce-font';
+
+  var panel   = document.getElementById('theme-panel-options');
+  var toggle  = document.getElementById('theme-panel-toggle');
+  var swatches = document.querySelectorAll('.theme-swatch');
+  var fontBtns = document.querySelectorAll('.font-btn');
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-terra', 'theme-dark');
+    if (theme !== 'default') document.body.classList.add('theme-' + theme);
+    swatches.forEach(function (s) {
+      s.classList.toggle('active', s.dataset.theme === theme);
+    });
+    localStorage.setItem(THEME_KEY, theme);
+  }
+
+  function applyFont(font) {
+    document.body.classList.toggle('font-serif', font === 'serif');
+    fontBtns.forEach(function (b) {
+      b.classList.toggle('active', b.dataset.font === font);
+    });
+    localStorage.setItem(FONT_KEY, font);
+  }
+
+  function openPanel() {
+    panel.classList.add('open');
+    toggle.setAttribute('aria-expanded', 'true');
+  }
+
+  function closePanel() {
+    panel.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+
+  toggle.addEventListener('click', function (e) {
+    e.stopPropagation();
+    panel.classList.contains('open') ? closePanel() : openPanel();
+  });
+
+  document.addEventListener('click', function (e) {
+    if (!document.getElementById('theme-panel').contains(e.target)) closePanel();
+  });
+
+  swatches.forEach(function (s) {
+    s.addEventListener('click', function () { applyTheme(s.dataset.theme); });
+  });
+
+  fontBtns.forEach(function (b) {
+    b.addEventListener('click', function () { applyFont(b.dataset.font); });
+  });
+
+  // Restore saved preferences
+  applyTheme(localStorage.getItem(THEME_KEY) || 'default');
+  applyFont(localStorage.getItem(FONT_KEY)  || 'sans');
+
+  // Open PDF links in a new tab
+  document.querySelectorAll('a[href]').forEach(function (a) {
+    var href = a.getAttribute('href');
+    if (href && (href.match(/\.pdf$/i) || href.includes('pdf-viewer'))) {
+      a.setAttribute('target', '_blank');
+      a.setAttribute('rel', 'noopener');
+    }
+  });
+})();
+</script>
+
+<script>
+(function () {
+  function buildMobileToc() {
+    var toc = document.getElementById('TOC');
+    var content = document.getElementById('quarto-document-content');
+    if (!toc || !content) return;
+    var srcList = toc.querySelector('ul');
+    if (!srcList || !srcList.querySelector('a')) return;
+    if (document.getElementById('mobile-toc')) return;
+
+    var wrap = document.createElement('nav');
+    wrap.id = 'mobile-toc';
+    wrap.setAttribute('aria-label', 'Neste capítulo');
+
+    var btn = document.createElement('button');
+    btn.id = 'mobile-toc-toggle';
+    btn.type = 'button';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.innerHTML = '<i class="bi bi-chevron-right mtoc-chev" aria-hidden="true"></i>' +
+                    '<i class="bi bi-list-ul mtoc-ico" aria-hidden="true"></i>Neste capítulo';
+
+    var listWrap = document.createElement('div');
+    listWrap.id = 'mobile-toc-list';
+    listWrap.appendChild(srcList.cloneNode(true));
+
+    wrap.appendChild(btn);
+    wrap.appendChild(listWrap);
+    content.insertBefore(wrap, content.firstChild);
+
+    btn.addEventListener('click', function () {
+      var open = wrap.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    listWrap.addEventListener('click', function (e) {
+      if (e.target.closest('a')) {
+        wrap.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', buildMobileToc);
+  } else {
+    buildMobileToc();
+  }
+})();
+</script>
+
+<script>
+(function () {
+  function enhance() {
+    document.querySelectorAll('.exemplo-box').forEach(function (box) {
+      var ps = box.querySelectorAll('p');
+      for (var i = 0; i < ps.length; i++) {
+        if (/^\s*Logo[,\s]/.test(ps[i].textContent)) { ps[i].classList.add('conclusao-line'); break; }
+      }
+    });
+    if (location.pathname.indexOf('00-prologo') >= 0) {
+      var next = document.querySelector('.nav-page-next');
+      if (next && !next.querySelector('a')) {
+        next.innerHTML = '<a class="pagination-link" href="./01-capitulo1.html"><span class="nav-page-text">Por que Precisamos da Ciência – e deste Livro?</span> <i class="bi bi-arrow-right-short"></i></a>';
+      }
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', enhance);
+  else enhance();
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./09-coda.html" class="pagination-link" aria-label="Coda">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Coda</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

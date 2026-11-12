@@ -1,0 +1,1171 @@
+/* ============================================================
+   GOOGLE FONTS — Lora (serif option)
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&display=swap');
+
+/* ============================================================
+   THEME: TERRA-COTTA
+   ============================================================ */
+
+body.theme-terra {
+  background-color: #F5EDE0;
+  color: #2B1A10;
+}
+body.theme-terra h1,
+body.theme-terra h2,
+body.theme-terra h3 {
+  color: #2B1A10;
+}
+body.theme-terra .navbar {
+  background-color: #8B3A1A !important;
+}
+body.theme-terra .navbar .navbar-title,
+body.theme-terra .navbar .navbar-brand,
+body.theme-terra .navbar .nav-link,
+body.theme-terra .navbar .bi,
+body.theme-terra .navbar .menu-text {
+  color: #fff !important;
+  opacity: 1;
+}
+body.theme-terra .quarto-secondary-nav {
+  background-color: #EDE0CE !important;
+  border-bottom-color: #D9C4A8 !important;
+}
+body.theme-terra #quarto-sidebar {
+  background-color: #EDE0CE;
+}
+body.theme-terra #quarto-margin-sidebar {
+  background-color: transparent;
+}
+body.theme-terra .sidebar-menu-container::before,
+body.theme-terra #TOC::before {
+  color: #7A3010;
+  border-bottom-color: #CDB08A;
+}
+body.theme-terra #TOC a,
+body.theme-terra .sidebar-item a {
+  color: #4A2510;
+}
+body.theme-terra #TOC a:hover,
+body.theme-terra .sidebar-item a:hover {
+  color: #C05A2A;
+}
+body.theme-terra .sidebar-item.active > a,
+body.theme-terra .sidebar-item.active > .sidebar-item-container a {
+  color: #C05A2A;
+}
+body.theme-terra .exemplo-box {
+  border-left-color: #C05A2A;
+  background-color: #F0E2CE;
+  color: #2B1A10;
+}
+body.theme-terra .exemplo-box > p:first-child > strong:first-child {
+  color: #8B3A1A;
+}
+body.theme-terra .sumario-box {
+  border-color: #8B5A3A;
+  background-color: #EDE0CE;
+  color: #2B1A10;
+}
+body.theme-terra .sumario-box > p:first-child > strong:first-child {
+  color: #6A3018;
+  border-bottom-color: #CDB08A;
+}
+body.theme-terra .sumario-box p,
+body.theme-terra .sumario-box strong {
+  color: #2B1A10;
+}
+body.theme-terra .topico-box {
+  border-left-color: #B0845A;
+  background-color: #EDE5D6;
+  color: #2B1A10;
+}
+body.theme-terra .topico-box > p:first-child > strong:first-child {
+  color: #7A5030;
+  border-bottom-color: #CDB08A;
+}
+body.theme-terra .divider-box {
+  background-color: #C05A2A;
+}
+body.theme-terra .epigraph {
+  border-right-color: #C05A2A;
+  color: #5A3A20;
+}
+body.theme-terra a {
+  color: #9B3E18;
+}
+body.theme-terra a:hover {
+  color: #C05A2A;
+}
+body.theme-terra .cta-link {
+  border-color: #C05A2A;
+  color: #C05A2A !important;
+}
+body.theme-terra .cta-link:hover {
+  background-color: #C05A2A;
+  color: #F5EDE0 !important;
+}
+body.theme-terra .landing-structure-section {
+  background-color: #EDE5D6;
+}
+body.theme-terra .landing-part h3 {
+  color: #7A3010;
+  border-bottom-color: #C05A2A;
+}
+body.theme-terra .chapter-item {
+  border-bottom-color: #D9C4A8;
+}
+body.theme-terra .chapter-item strong a,
+body.theme-terra .chapter-item a {
+  color: #2B1A10;
+}
+body.theme-terra .chapter-item strong a:hover,
+body.theme-terra .chapter-item a:hover {
+  color: #C05A2A;
+}
+body.theme-terra .chapter-item.chapter-soon strong {
+  color: #2B1A10;
+}
+body.theme-terra .chapters-peek-btn,
+body.theme-terra .chapters-peek-btn::after { background: #C05A2A; }
+body.theme-terra .chapters-peek-btn::after { border-top-color: #C05A2A; background: transparent; }
+body.theme-terra .chapters-peek-btn:hover { background: #A04020; }
+body.theme-terra .chapters-peek-btn:hover::after { border-top-color: #A04020; }
+body.theme-terra .footer-link {
+  color: #D0CEC8 !important;
+}
+body.theme-terra .footer-link:hover {
+  color: #E8906A !important;
+}
+
+/* ============================================================
+   THEME: DARK MODE
+   ============================================================ */
+
+body.theme-dark {
+  background-color: #1C1C1C;
+  color: #DEDAD4;
+}
+body.theme-dark h1,
+body.theme-dark h2,
+body.theme-dark h3 {
+  color: #E8E4DC;
+}
+body.theme-dark .navbar {
+  background-color: #111111 !important;
+}
+body.theme-dark .quarto-secondary-nav {
+  background-color: #242424 !important;
+  border-bottom-color: #333 !important;
+}
+body.theme-dark #quarto-sidebar {
+  background-color: #242424;
+}
+body.theme-dark .sidebar-menu-container::before,
+body.theme-dark #TOC::before {
+  color: #9A9690;
+  border-bottom-color: #3A3A3A;
+}
+body.theme-dark #TOC a,
+body.theme-dark .sidebar-item a {
+  color: #B8B4AE;
+}
+body.theme-dark #TOC a:hover,
+body.theme-dark .sidebar-item a:hover {
+  color: #D4A450;
+}
+body.theme-dark .sidebar-item.active > a,
+body.theme-dark .sidebar-item.active > .sidebar-item-container a {
+  color: #D4A450;
+}
+body.theme-dark .exemplo-box {
+  border-left-color: #D4A450;
+  background-color: #252218;
+  color: #DEDAD4;
+}
+body.theme-dark .exemplo-box > p:first-child > strong:first-child {
+  color: #C49030;
+}
+body.theme-dark .sumario-box {
+  border-color: #3A6878;
+  background-color: #1C2A30;
+  color: #DEDAD4;
+}
+body.theme-dark .sumario-box > p:first-child > strong:first-child {
+  color: #6AACBE;
+  border-bottom-color: #3A6878;
+}
+body.theme-dark .sumario-box p,
+body.theme-dark .sumario-box strong {
+  color: #DEDAD4;
+}
+body.theme-dark .topico-box {
+  border-left-color: #666360;
+  background-color: #242422;
+  color: #DEDAD4;
+}
+body.theme-dark .topico-box > p:first-child > strong:first-child {
+  color: #9A9690;
+  border-bottom-color: #3A3A3A;
+}
+body.theme-dark .topico-box p {
+  color: #DEDAD4;
+}
+body.theme-dark .divider-box {
+  background-color: #3A2E10;
+}
+body.theme-dark .divider-box p {
+  color: #D4A450;
+}
+body.theme-dark .epigraph {
+  border-right-color: #D4A450;
+  color: #9A9690;
+}
+body.theme-dark a {
+  color: #D4A450;
+}
+body.theme-dark a:hover {
+  color: #E8C070;
+}
+body.theme-dark .cta-link {
+  border-color: #D4A450;
+  color: #D4A450 !important;
+}
+body.theme-dark .cta-link:hover {
+  background-color: #D4A450;
+  color: #1C1C1C !important;
+}
+body.theme-dark .landing-structure-section {
+  background-color: #242424;
+}
+body.theme-dark .landing-part h3 {
+  color: #C49030;
+  border-bottom-color: #D4A450;
+}
+body.theme-dark .chapter-item {
+  border-bottom-color: #333333;
+}
+body.theme-dark .chapter-item strong a,
+body.theme-dark .chapter-item a {
+  color: #DEDAD4;
+}
+body.theme-dark .chapter-item strong a:hover,
+body.theme-dark .chapter-item a:hover {
+  color: #D4A450;
+}
+body.theme-dark .landing-subtitle {
+  color: #9A9690;
+}
+body.theme-dark .landing-author {
+  color: #6A6660;
+}
+body.theme-dark .badge-soon {
+  background-color: #333;
+  color: #666;
+}
+body.theme-dark .chapter-item p {
+  color: #B0ACA8;
+}
+body.theme-dark .chapter-item.chapter-soon strong {
+  color: #DEDAD4;
+}
+body.theme-dark .chapters-peek-btn { background: #D4A450; }
+body.theme-dark .chapters-peek-btn::after { border-top-color: #D4A450; }
+body.theme-dark .chapters-peek-btn:hover { background: #B88030; }
+body.theme-dark .chapters-peek-btn:hover::after { border-top-color: #B88030; }
+body.theme-dark code,
+body.theme-dark pre {
+  background-color: #2A2A2A;
+  color: #DEDAD4;
+}
+
+/* ============================================================
+   FONT: SERIF (Lora)
+   ============================================================ */
+
+body.font-serif {
+  font-family: 'Lora', Georgia, serif;
+}
+body.font-serif h1,
+body.font-serif h2,
+body.font-serif h3,
+body.font-serif h4 {
+  font-family: 'Lora', Georgia, serif;
+}
+
+/* ============================================================
+   THEME SWITCHER — floating panel
+   ============================================================ */
+
+#theme-panel {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+#theme-panel-toggle {
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  border: none;
+  background-color: #2C2C2A;
+  color: #D0CEC8;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+  transition: background-color 0.2s;
+  flex-shrink: 0;
+}
+#theme-panel-toggle:hover {
+  background-color: #444440;
+}
+
+#theme-panel-options {
+  background: #fff;
+  border: 1px solid #E0DDD8;
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  display: none;
+  flex-direction: column;
+  gap: 0.9rem;
+  min-width: 160px;
+}
+#theme-panel-options.open {
+  display: flex;
+}
+
+.theme-panel-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.theme-panel-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #888;
+}
+
+.theme-swatches {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.theme-swatch {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.15s, border-color 0.15s;
+}
+.theme-swatch:hover {
+  transform: scale(1.15);
+}
+.theme-swatch.active {
+  border-color: #888;
+}
+.theme-swatch[data-theme="default"] { background: linear-gradient(135deg, #fff 50%, #B8860B 50%); }
+.theme-swatch[data-theme="terra"]   { background: linear-gradient(135deg, #F5EDE0 50%, #C05A2A 50%); }
+.theme-swatch[data-theme="dark"]    { background: linear-gradient(135deg, #1C1C1C 50%, #D4A450 50%); }
+
+.font-options {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.font-btn {
+  padding: 0.2rem 0.6rem;
+  border: 1.5px solid #D0CEC8;
+  border-radius: 4px;
+  background: none;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #555;
+  transition: border-color 0.15s, color 0.15s;
+  line-height: 1.4;
+}
+.font-btn:hover {
+  border-color: #888;
+  color: #1A1A1A;
+}
+.font-btn.active {
+  border-color: #B8860B;
+  color: #B8860B;
+  font-weight: 600;
+}
+.font-btn[data-font="serif"] {
+  font-family: 'Lora', Georgia, serif;
+}
+
+/* Dark theme adjustments for the panel itself */
+body.theme-dark #theme-panel-options {
+  background: #2A2A2A;
+  border-color: #3A3A3A;
+  color: #DEDAD4;
+}
+body.theme-dark .theme-panel-label {
+  color: #6A6660;
+}
+body.theme-dark .font-btn {
+  color: #9A9690;
+  border-color: #3A3A3A;
+}
+body.theme-dark .font-btn:hover {
+  color: #DEDAD4;
+  border-color: #666;
+}
+body.theme-dark .font-btn.active {
+  border-color: #D4A450;
+  color: #D4A450;
+}
+body.theme-dark #theme-panel-toggle {
+  background-color: #111;
+}
+
+/* Terra theme adjustments for the panel itself */
+body.theme-terra #theme-panel-options {
+  background: #F0E4D0;
+  border-color: #D9C4A8;
+}
+body.theme-terra .font-btn.active {
+  border-color: #C05A2A;
+  color: #C05A2A;
+}
+
+/* ============================================================
+   EXEMPLO BOX
+   Gold/amber left border, very light warm background,
+   dark brown text for full contrast
+   ============================================================ */
+.exemplo-box {
+  border-left: 5px solid #B8860B;
+  background-color: #FDF8EC;
+  border-radius: 0 6px 6px 0;
+  padding: 1.2rem 1.5rem;
+  margin: 1.8rem 0;
+  color: #2C1A00;
+}
+
+.exemplo-box > p:first-child > strong:first-child {
+  display: block;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #7A5500;
+  margin-bottom: 0.6rem;
+}
+
+/* ============================================================
+   SUMÁRIO BOX
+   Slate/teal full border, very light blue-gray background,
+   dark navy text for full contrast
+   ============================================================ */
+.sumario-box {
+  border: 1.5px solid #2E6E7E;
+  background-color: #EEF6F8;
+  border-radius: 8px;
+  padding: 1.5rem 1.8rem;
+  margin: 2.5rem 0 1rem;
+  color: #0D2B33;
+}
+
+.sumario-box > p:first-child > strong:first-child {
+  display: block;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #1A5060;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #B0D4DC;
+}
+
+.sumario-box p {
+  color: #0D2B33;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.sumario-box strong {
+  color: #0D2B33;
+}
+
+/* ============================================================
+   EPIGRAPH
+   Right-aligned, serif, muted — for chapter opening quotes
+   ============================================================ */
+.epigraph {
+  margin: 2rem 0 2.5rem auto;
+  max-width: 60%;
+  text-align: right;
+  font-style: italic;
+  color: #4A4A4A;
+  border-right: 3px solid #B8860B;
+  padding-right: 1.2rem;
+  line-height: 1.7;
+}
+
+.epigraph p:last-child {
+  font-style: normal;
+  font-size: 0.88rem;
+  color: #6A6A6A;
+  margin-top: 0.4rem;
+}
+
+/* ============================================================
+   GENERAL TYPOGRAPHY ADJUSTMENTS
+   ============================================================ */
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.8;
+  color: #1A1A1A;
+}
+
+h1 {
+  font-weight: 600;
+  color: #1A1A1A;
+  margin-top: 2.5rem;
+  margin-bottom: 1.2rem;
+}
+
+h2 {
+  font-weight: 600;
+  color: #1A1A1A;
+  margin-top: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-weight: 600;
+  color: #1A1A1A;
+  margin-top: 1.8rem;
+  margin-bottom: 0.8rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+/* ============================================================
+   LEFT SIDEBAR SPACING
+   ============================================================ */
+.sidebar-chapter-title {
+  margin-top: 1.2rem;
+  margin-bottom: 0.4rem;
+}
+
+.sidebar nav a {
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+  line-height: 1.5;
+}
+
+/* ============================================================
+   RIGHT-SIDE TOC — "Neste capítulo" title
+   ============================================================ */
+#TOC::before {
+  content: "Neste capítulo";
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #4A4A4A;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid #DDDDDD;
+}
+
+#TOC > h2 {
+  display: none;
+}
+
+/* ============================================================
+   TÓPICO BOX
+   Neutral gray — for extended topic asides
+   ============================================================ */
+.topico-box {
+  border-left: 4px solid #888780;
+  background-color: #F7F6F2;
+  border-radius: 0 6px 6px 0;
+  padding: 1.4rem 1.8rem;
+  margin: 2rem 0;
+  color: #2C2C2A;
+}
+
+.topico-box > p:first-child > strong:first-child {
+  display: block;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #5F5E5A;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid #D3D1C7;
+}
+
+.topico-box p {
+  color: #2C2C2A;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.topico-box h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2C2C2A;
+  margin-top: 1.4rem;
+  margin-bottom: 0.6rem;
+}
+
+#TOC ul {
+  padding-left: 0.5rem;
+}
+
+#TOC li {
+  margin-bottom: 0.4rem;
+  line-height: 1.5;
+}
+
+/* ============================================================
+   DIVIDER BOX
+   Solid gold/amber background — centered section title divider
+   ============================================================ */
+.divider-box {
+  background-color: #B8860B;
+  border-radius: 6px;
+  padding: 1.2rem 2rem;
+  margin: 2.5rem 0;
+  text-align: center;
+}
+
+.divider-box p {
+  color: #FDF8EC;
+  font-weight: 600;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ============================================================
+   LANDING PAGE
+   ============================================================ */
+
+.landing-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.cover-container {
+  float: right;
+  width: 42%;
+  margin: 0 0 1.5rem 2.5rem;
+}
+
+.landing-cover {
+  width: 100%;
+  border-radius: 4px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.13);
+}
+
+.chapters-peek-btn {
+  display: block;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 0.75rem;
+  padding: 0.65rem 0.8rem;
+  background: #B8860B;
+  color: #fff !important;
+  text-decoration: none !important;
+  font-size: 0.77rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+  border-radius: 4px 4px 0 0;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.chapters-peek-btn:hover {
+  background: #9A6C00;
+  color: #fff !important;
+}
+
+.chapters-peek-btn::after {
+  content: '';
+  position: absolute;
+  bottom: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 14px solid transparent;
+  border-top-color: #B8860B;
+  border-bottom: 0;
+  transition: border-top-color 0.15s;
+}
+
+.chapters-peek-btn:hover::after {
+  border-top-color: #9A6C00;
+}
+
+.landing-structure-section {
+  background-color: #F7F6F2;
+}
+
+.landing-structure-section h2 {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #4A4A4A;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.landing-part {
+  margin-bottom: 2.5rem;
+}
+
+.landing-part h3 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: #7A5500;
+  border-bottom: 2px solid #B8860B;
+  padding-bottom: 0.45rem;
+  margin-bottom: 1.2rem;
+  font-weight: 600;
+}
+
+.chapter-item {
+  padding: 0.9rem 0;
+  border-bottom: 1px solid #E8E6DF;
+}
+
+.chapter-item:last-child {
+  border-bottom: none;
+}
+
+.chapter-item p {
+  font-size: 0.88rem;
+  color: #5A5A5A;
+  margin: 0.35rem 0 0;
+  line-height: 1.65;
+}
+
+.chapter-item strong a,
+.chapter-item a {
+  color: #1A1A1A;
+  text-decoration: none;
+  font-size: 0.97rem;
+  font-weight: 600;
+}
+
+.chapter-item strong a:hover,
+.chapter-item a:hover {
+  color: #B8860B;
+}
+
+.chapter-item.chapter-soon strong {
+  color: #1A1A1A;
+}
+
+.badge-soon {
+  display: inline-block;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background-color: #E8E6DF;
+  color: #888;
+  padding: 0.1rem 0.45rem;
+  border-radius: 3px;
+  vertical-align: middle;
+  margin-left: 0.4rem;
+  font-weight: 500;
+}
+
+/* ============================================================
+   SIDEBAR — "Índice" title (left chapter nav)
+   ============================================================ */
+
+#quarto-sidebar .sidebar-header {
+  display: none;
+}
+
+.sidebar-menu-container::before {
+  content: "Índice";
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #4A4A4A;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid #DDDDDD;
+}
+
+/* ============================================================
+   SIDEBAR — hide landing page entry
+   ============================================================ */
+
+.sidebar-item:has(a[href="./index.html"]),
+.sidebar-item:has(a[href="index.html"]) {
+  display: none;
+}
+
+/* ============================================================
+   SIDEBAR — chapter number dot
+   ============================================================ */
+
+.chapter-number::after {
+  content: ".";
+}
+
+
+/* ============================================================
+   SITE FOOTER
+   ============================================================ */
+
+.site-footer {
+  background-color: #2C2C2A;
+  color: #D0CEC8;
+  padding: 2.5rem 4rem;
+  margin-top: 3rem;
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+.site-footer-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.site-footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.site-footer-book strong {
+  color: #E8E6DF;
+  font-size: 0.9rem;
+  margin-bottom: 0.1rem;
+}
+
+.site-footer-nav {
+  text-align: center;
+  align-items: center;
+}
+
+.site-footer-contact {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.site-footer-contact strong {
+  color: #E8E6DF;
+  margin-bottom: 0.1rem;
+}
+
+.footer-link {
+  color: #D0CEC8 !important;
+  text-decoration: none !important;
+}
+
+.footer-link:hover {
+  color: #B8860B !important;
+}
+
+@media (max-width: 680px) {
+  .site-footer {
+    padding: 2rem 1.5rem;
+  }
+
+  .site-footer-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer-nav,
+  .site-footer-contact {
+    text-align: left;
+    align-items: flex-start;
+  }
+}
+
+/* ============================================================
+   LANDING CTA BUTTONS
+   ============================================================ */
+
+.landing-cta {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2.2rem;
+  flex-wrap: wrap;
+}
+
+.cta-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1.1rem;
+  border: 1.5px solid #B8860B;
+  border-radius: 5px;
+  color: #B8860B !important;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none !important;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.cta-link:hover {
+  background-color: #B8860B;
+  color: #FDF8EC !important;
+}
+
+/* ============================================================
+   FOOTER LINKS
+   ============================================================ */
+
+.footer-link {
+  color: #D0CEC8 !important;
+  text-decoration: none !important;
+  font-size: 0.88rem;
+}
+
+.footer-link:hover {
+  color: #B8860B !important;
+}
+
+.landing-title-block {
+  margin-bottom: 1.8rem;
+}
+
+.landing-title-block h1 {
+  font-size: 2.1rem;
+  line-height: 1.2;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.landing-subtitle {
+  display: block;
+  font-size: 1rem;
+  color: #4A4A4A;
+  font-style: italic;
+  margin-bottom: 0.5rem;
+}
+
+.landing-author {
+  display: block;
+  font-size: 0.9rem;
+  color: #7A7A7A;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 680px) {
+  .cover-container {
+    width: 55%;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#conheça-a-estrutura-do-livro {
+  scroll-margin-top: 70px;
+}
+
+/* Center the "Ler livro" dropdown in the navbar */
+.navbar-nav:not(.ms-auto) {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+/* ============================================================
+   MOBILE IN-CHAPTER INDEX ("Neste capítulo")
+   Slim collapsible bar shown only when the right-hand #TOC is
+   hidden (below the lg breakpoint, < 992px).
+   ============================================================ */
+#mobile-toc { display: none; }
+
+@media (max-width: 991.98px) {
+  #mobile-toc {
+    display: block;
+    margin: 0 0 1.4rem;
+    border-top: 1px solid #e3e1d9;
+    border-bottom: 1px solid #e3e1d9;
+  }
+  #mobile-toc-toggle {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    width: 100%;
+    background: none;
+    border: 0;
+    padding: 7px 2px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #9a7414;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  #mobile-toc-toggle .mtoc-chev,
+  #mobile-toc-toggle .mtoc-ico { color: #B8860B; font-size: 0.9rem; }
+  #mobile-toc-toggle .mtoc-chev { transition: transform 0.2s; }
+  #mobile-toc.open #mobile-toc-toggle .mtoc-chev { transform: rotate(90deg); }
+  #mobile-toc-list { overflow: hidden; max-height: 0; transition: max-height 0.28s ease; }
+  #mobile-toc.open #mobile-toc-list { max-height: 70vh; overflow-y: auto; }
+  #mobile-toc-list ul { list-style: none; padding: 0 0 0.5rem 0.6rem; margin: 0; }
+  #mobile-toc-list ul ul { padding-left: 0.9rem; }
+  #mobile-toc-list li { margin: 0; }
+  #mobile-toc-list a {
+    display: block;
+    padding: 5px 0;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: #4a4a4a;
+    text-decoration: none;
+    border-bottom: 1px solid #f1efe9;
+  }
+  #mobile-toc-list a:hover { color: #B8860B; }
+}
+
+body.theme-terra #mobile-toc { border-color: #d9c9b3; }
+body.theme-terra #mobile-toc-list a { color: #5a4a3a; border-bottom-color: #e7dccd; }
+body.theme-dark #mobile-toc { border-color: #3a3a3a; }
+body.theme-dark #mobile-toc-toggle { color: #d9b25a; }
+body.theme-dark #mobile-toc-list a { color: #c9c7c0; border-bottom-color: #333; }
+body.theme-dark #mobile-toc-list a:hover { color: #e0b54f; }
+
+/* ============================================================
+   EXAMPLE-BOX: rule between premises and the "Logo," conclusion
+   (separator line drawn above the conclusion; added via JS class)
+   ============================================================ */
+.exemplo-box p.conclusao-line {
+  border-top: 1px solid #c9c7bf;
+  padding-top: 0.6rem;
+  margin-top: 0.6rem;
+}
+body.theme-terra .exemplo-box p.conclusao-line { border-top-color: #cdb89a; }
+body.theme-dark  .exemplo-box p.conclusao-line { border-top-color: #555555; }
+
+/* ============================================================
+   CAPA — crédito por baixo da capa (página inicial)
+   ============================================================ */
+.cover-credit {
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: #6A6A6A;
+  text-align: center;
+  margin-top: 0.6rem;
+  font-style: italic;
+}
+body.theme-dark .cover-credit { color: #a8a8a8; }
+
+/* ============================================================
+   DEDICATÓRIA (página de agradecimentos)
+   ============================================================ */
+.dedicatoria {
+  text-align: center;
+  font-size: 1.15rem;
+  margin: 3rem auto 3.5rem;
+}
+.agradecimentos-titulo { margin-top: 2rem; }
+.epigraph-kant { margin-top: 3.5rem; }
+
+/* ============================================================
+   CONVERSÃO DO LIVRO FINAL — blocos com formatação do PDF
+   .recuo       parágrafos recuados (citações, exemplos)
+   .esquema     esquemas lógicos e exemplos a cinzento (C1/L1/E…)
+   .dourado     rótulos e texto a dourado (Pergunta/Resposta, etc.)
+   .centro      fórmulas escritas como texto, centradas
+   .direita     referências alinhadas à direita
+   ============================================================ */
+.recuo { margin-left: 2rem; }
+.lista-compacta p, .esquema p { margin-bottom: 0.35rem; }
+.esquema {
+  margin: 1rem 0 1.2rem 2rem;
+  color: #595959;
+}
+.dourado p { color: #9A7A0A; margin-bottom: 0.5rem; }
+.centro { text-align: center; }
+.direita { text-align: right; }
+.figura-recortada { max-width: 360px; }
+main img { max-width: 100%; height: auto; }
+
+body.theme-dark .esquema { color: #B5B0A8; }
+body.theme-dark .dourado p { color: #D4B24A; }
+body.theme-terra .esquema { color: #6B5A48; }
+/* figuras com fundo branco ficam legíveis no tema escuro */
+body.theme-dark main p > img,
+body.theme-dark main .quarto-figure img { background: #FFFFFF; padding: 6px; border-radius: 4px; }
+.menor { font-size: 0.83em; }
+.rotulo-dourado { color: #9A7A0A; }
+body.theme-dark .rotulo-dourado { color: #D4B24A; }
+.esquema-recto { margin-left: 0; }
+
+/* --- Capítulo 4 e seguintes ------------------------------------------ */
+/* várias equações na mesma linha, separadas como no PDF */
+.equacoes-linha { margin: 1.4rem 0; }
+.equacoes-linha > p { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2.5rem; margin: 0; }
+.equacoes-linha .eq { white-space: nowrap; }
+/* título de exemplo: linha dourada por cima, "Exemplo" a negrito */
+.exemplo-titulo { border-top: 1px solid #B6A31E; padding-top: 0.9rem; margin-top: 2rem; }
+.exemplo-titulo p { margin-bottom: 0.4rem; }
+/* tabelas no estilo do livro (linhas horizontais só no topo, no cabeçalho e no fim) */
+table.tabela-apa, .tabela-apa-div table { border-collapse: collapse; margin: 1rem 0 1.6rem; width: auto; }
+table.tabela-apa th, table.tabela-apa td, .tabela-apa-div th, .tabela-apa-div td {
+  border: none; padding: 0.3rem 0.7rem; text-align: center; font-weight: normal; vertical-align: middle; }
+table.tabela-apa thead, .tabela-apa-div thead { border-top: 1px solid currentColor; border-bottom: 1px solid currentColor; }
+table.tabela-apa tbody, .tabela-apa-div tbody { border-bottom: 1px solid currentColor; }
+table.tabela-apa thead tr:first-child th[colspan] { border-bottom: 1px solid currentColor; }
+/* cálculos passo a passo: linhas desalinhadas como no PDF */
+.calc-recuo { display: inline-block; margin-left: 9rem; }
+.calc-recuo2 { display: inline-block; margin-left: 10.5rem; }
+@media (max-width: 600px) { .calc-recuo, .calc-recuo2 { margin-left: 2rem; } }
+table.tabela-apa.larga { width: 100%; }
+table.tabela-apa th, table.tabela-apa td, .tabela-apa-div th, .tabela-apa-div td { line-height: 1.35; }
+table.tabela-apa th p, table.tabela-apa td p { margin: 0; }
+/* Quadro com grelha completa (cap. 5, p. 262) */
+table.tabela-grelha { width: 100%; border-collapse: collapse; margin: 1.5rem auto; line-height: 1.35; }
+table.tabela-grelha th, table.tabela-grelha td { border: 1px solid #23221f; padding: .5rem .6rem; text-align: center; vertical-align: middle; font-weight: normal; }
+.menor-tab { font-size: .72em; }
+body.theme-dark table.tabela-grelha th, body.theme-dark table.tabela-grelha td { border-color: #9A9690; }
+/* Cap. 6: diálogos das CAIXAS 11-13 (avanço pendente), epígrafe em linhas, marcadores dourados, tabela sem linhas */
+.dialogo p { padding-left: 1.6rem; text-indent: -1.6rem; }
+.citacao-livre { margin: 1.5rem 0 0.25rem 0; line-height: 1.8; }
+.citacao-livre p { margin-bottom: 0; }
+.marcadores-dourados li::marker { color: #B6A31E; }
+table.tabela-simples { margin: 1.2rem auto; border-collapse: collapse; line-height: 1.35; }
+table.tabela-simples th, table.tabela-simples td { border: none; padding: .45rem 1.4rem; text-align: center; }
+table.tabela-simples th { font-weight: 700; }
+.rotulo-dourado strong, .sumario-box .rotulo-dourado, .sumario-box .rotulo-dourado strong { color: #9A7A0A; }
+body.theme-dark .rotulo-dourado strong, body.theme-dark .sumario-box .rotulo-dourado, body.theme-dark .sumario-box .rotulo-dourado strong { color: #D4B24A; }
+body.theme-terra .rotulo-dourado strong, body.theme-terra .sumario-box .rotulo-dourado strong { color: #9A7A0A; }
+/* Referências bibliográficas: avanço pendente, como no PDF */
+.referencias p { padding-left: 2.5rem; text-indent: -2.5rem; overflow-wrap: anywhere; }
+@media (max-width: 600px) { table.tabela-simples th, table.tabela-simples td { padding: .35rem .45rem; } table.tabela-simples { font-size: .92em; } }
+@media (max-width: 600px) { table.tabela-apa.larga { display: block; overflow-x: auto; font-size: .9em; } }
+@media (max-width: 600px) { .equacoes-linha .eq { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden; } main mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; } }
+@media (max-width: 600px) { main p { overflow-wrap: anywhere; } }

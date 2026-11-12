@@ -1,0 +1,1311 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt" xml:lang="pt"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.32">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>5&nbsp; Teste de Hipótese em Ciência: As suas Funções e os seus Instrumentos – Hipótese, Contraste, Generalização e Contra-Exemplo</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./06-capitulo6.html" rel="next">
+<link href="./04-capitulo4.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-6cee624203dab1cd20dcba35602447d7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+<script data-goatcounter="https://lgmsite.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Hipótese, Contraste, Generalização e Contra-Exemplo</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ler-livro" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Ler livro</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-ler-livro">    
+        <li>
+    <a class="dropdown-item" href="./00-agradecimentos.html"><i class="bi bi-book" role="img">
+</i> 
+ <span class="dropdown-text">Ler online</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./HCGCE.pdf"><i class="bi bi-filetype-pdf" role="img">
+</i> 
+ <span class="dropdown-text">Transferir PDF</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./pdf-viewer.html"><i class="bi bi-display" role="img">
+</i> 
+ <span class="dropdown-text">Ler PDF online</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:garcia_marques@sapo.pt"> <i class="bi bi-envelope-at" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01-capitulo1.html">—</a></li><li class="breadcrumb-item"><a href="./05-capitulo5.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Teste de Hipótese em Ciência: As suas Funções e os seus Instrumentos</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Hipótese, Contraste, Generalização e Contra-Exemplo</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-agradecimentos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Agradecimentos</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-prologo.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prólogo</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">—</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Alternar seção">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-capitulo1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Por que Precisamos da Ciência – e deste Livro?</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-capitulo2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Que Espécie de Bicho é a Ciência e como Separá-la do Joio da Pseudociência?</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03-capitulo3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Explicação Científica: A sua Evolução, os seus Obstáculos e os seus Trunfos</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-capitulo4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Causas e Correlações e as Redes Bayesianas</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-capitulo5.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Teste de Hipótese em Ciência: As suas Funções e os seus Instrumentos</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-capitulo6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Hipótese, Contraste, Generalização, Contra-Exemplo: A Gramática da Inferência Racional</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07-capitulo7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Conclusão: Cultivar a Ignorância</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-epilogo.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Epílogo</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09-coda.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Coda</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-referencias.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Referências Bibliográficas</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Índice</h2>
+   
+  <ul>
+  <li><a href="#sec-5-0" id="toc-sec-5-0" class="nav-link active" data-scroll-target="#sec-5-0">5 Introdução ao Teste de Hipótese em Ciência</a>
+  <ul>
+  <li><a href="#sec-5-1" id="toc-sec-5-1" class="nav-link" data-scroll-target="#sec-5-1">5.1 A Teoria de Deteção de Sinais</a>
+  <ul class="collapse">
+  <li><a href="#sec-5-um-exemplo" id="toc-sec-5-um-exemplo" class="nav-link" data-scroll-target="#sec-5-um-exemplo">Um Exemplo</a></li>
+  <li><a href="#sec-5-exemplo-um-problema-de-comunicacao-e-a-t" id="toc-sec-5-exemplo-um-problema-de-comunicacao-e-a-t" class="nav-link" data-scroll-target="#sec-5-exemplo-um-problema-de-comunicacao-e-a-t">Exemplo: Um Problema de Comunicação e a Teoria da Deteção de Sinais</a></li>
+  <li><a href="#sec-5-exemplo-teoria-da-detecao-de-sinais-agor" id="toc-sec-5-exemplo-teoria-da-detecao-de-sinais-agor" class="nav-link" data-scroll-target="#sec-5-exemplo-teoria-da-detecao-de-sinais-agor">Exemplo: Teoria da Deteção de Sinais, Agora Sem Uma Escala Fisicamente Mensurável</a></li>
+  <li><a href="#sec-5-isosensibilidade-e-curvas-roc" id="toc-sec-5-isosensibilidade-e-curvas-roc" class="nav-link" data-scroll-target="#sec-5-isosensibilidade-e-curvas-roc">Isosensibilidade e Curvas ROC</a></li>
+  </ul></li>
+  <li><a href="#sec-5-2" id="toc-sec-5-2" class="nav-link" data-scroll-target="#sec-5-2">5.2 A Teoria de Teste em Estatística (Fisher e Neyman &amp; Pearson) como uma aplicação da Teoria de Deteção de Sinais</a></li>
+  <li><a href="#sec-5-3" id="toc-sec-5-3" class="nav-link" data-scroll-target="#sec-5-3">5.3 A Comparação Entre As Perspetivas de Neyman &amp; Pearson e Bayesiana na Análise de um Estudo Hipotético</a>
+  <ul class="collapse">
+  <li><a href="#sec-5-os-pressupostos-dos-testes-parametricos" id="toc-sec-5-os-pressupostos-dos-testes-parametricos" class="nav-link" data-scroll-target="#sec-5-os-pressupostos-dos-testes-parametricos">Os Pressupostos dos Testes Paramétricos</a></li>
+  <li><a href="#sec-5-a-questao-das-probabilidades-previas-seg" id="toc-sec-5-a-questao-das-probabilidades-previas-seg" class="nav-link" data-scroll-target="#sec-5-a-questao-das-probabilidades-previas-seg">A Questão Das Probabilidades Prévias Segundo As Duas Abordagens</a></li>
+  <li><a href="#sec-5-probabilidades-previas-jeffreys" id="toc-sec-5-probabilidades-previas-jeffreys" class="nav-link" data-scroll-target="#sec-5-probabilidades-previas-jeffreys">- As probabilidades prévias (não-informativas) de Jeffreys (1939).</a></li>
+  <li><a href="#sec-5-probabilidades-previas-cauchy" id="toc-sec-5-probabilidades-previas-cauchy" class="nav-link" data-scroll-target="#sec-5-probabilidades-previas-cauchy">- As Probabilidades Prévias (Não-Informativas) de Cauchy</a></li>
+  </ul></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01-capitulo1.html">—</a></li><li class="breadcrumb-item"><a href="./05-capitulo5.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Teste de Hipótese em Ciência: As suas Funções e os seus Instrumentos</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-5" class="quarto-section-identifier"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Teste de Hipótese em Ciência: As suas Funções e os seus Instrumentos</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="epigraph">
+<p><em>O teste de hipóteses é uma aplicação da Teoria da Deteção de Sinal direcionada a distribuições de amostragem.</em></p>
+<p>Francis (2019, p.&nbsp;44)</p>
+</div>
+<p>Como expliquei no capítulo 3, a produção de conhecimento em ciência não se esgota na produção de explicações. Como defendeu Hempel (1965), os conhecimentos científicos derivam também da revelação de padrões de regularidades em dados domínios de investigação. As teorias procuram, então, explicar essas regularidades em conjunto, procurando uma compreensão mais profunda dos fenómenos em questão e a sua integração com o corpo de conhecimentos aceite no momento (ver Kitcher, 1981, 1989; ver capítulo anterior). No decurso da elaboração dessas teorias, os investigadores são restringidos pelas regularidades previamente descobertas, mas dar conta dessas regularidades é insuficiente para a aceitação, mesmo que provisória, de uma teoria pela comunidade científica do domínio de investigação em causa. Para que tal aceitação provisória de uma teoria aconteça, a teoria teve de ter sido capaz de avançar novas previsões relativas a efeitos até aí ainda não identificados ou às características ainda não exploradas de efeitos conhecidos, promover testes severos dessas previsões e sobreviver a esses testes. Estes testes severos na psicologia experimental e noutras disciplinas fundamentais assumem, habitualmente, a forma de estudos experimentais. Mas os estudos experimentais não servem apenas para o teste de teorias. Muitas vezes, as generalizações empíricas que inspiram e restringem as teorias possuem a mesma natureza: correspondem muitas vezes a experimentos clássicos ou exemplares numa dada disciplina ou domínio. São os chamados experimentos com vida própria de que já falamos no Capítulo 1 (ver Garcia-Marques &amp; Ferreira, 2011; Garcia-Marques &amp; Garcia-Marques, 2016).</p>
+<p>Ora, na conceção de experimentos com vida própria que restringem os graus de liberdade das teorias ou na conceção de experimentos que pretendem testar uma teoria, os cientistas adotam determinados procedimentos e técnicas que facilitam o delineamento desses experimentos e cujos princípios incluem, de uma forma bastante óbvia, os princípios gerais de teste de hipótese.</p>
+<section id="sec-5-0" class="level2">
+<h2 class="anchored" data-anchor-id="sec-5-0">5 Introdução ao Teste de Hipótese em Ciência</h2>
+<p>Neste capítulo, vamos primeiro falar de teoria da deteção de sinais como introdução a estes princípios e às teorias estatísticas de teste de Sir Ronald Fisher e de Neyman-Pearson. Apesar da teoria de deteção de sinais ser uma aplicação específica da teoria de Neyman-Pearson (Peterson &amp; Birdsall, 1953), acredito que a natureza específica dos problemas que aborda facilita enormemente a compreensão das teorias estatísticas de teste.</p>
+<section id="sec-5-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-5-1">5.1 A Teoria de Deteção de Sinais</h3>
+<section id="sec-5-um-exemplo" class="level4">
+<h4 class="anchored" data-anchor-id="sec-5-um-exemplo">Um Exemplo</h4>
+<p>Comecemos por um exemplo adaptado de Swets, Tanner e Birdsall (1961): Suponhamos um jogo em que existem três dados que são lançados simultaneamente por um jogador. Esse jogador vai somar o número de pintas das faces que ficaram voltadas para cima e vai comunicar-nos o resultado dessa soma. Dois dos dados são absolutamente normais: cada lado tem um número diferente de pintas (variando de uma a seis). O terceiro dado, contudo, é diferente porque tem 3 faces sem pintas e 3 faces com 3 pintas. O nosso objetivo é, face a cada soma correspondente ao lançamento dos três dados, adivinhar se a face que saiu do dado especial tinha 0 ou 3 pintas. Se respondermos ao acaso, temos evidentemente 50% de probabilidade de sucesso para cada soma, mas podemos nitidamente fazer melhor. Por exemplo, se o resultado da soma for 2, sabemos que, no dado especial, saiu uma face sem pintas porque, se tivesse saído uma face diferente no dado especial (com 3 pintas), a soma dos resultados dos dados nunca poderia ser 2. Mas se há somas em que só poderia ter saído zero no dado especial (e.g., 2) e outras em que só poderia ter saído 3 (e.g., 15), em muitos outros casos (e.g., 6, 9, 12), a soma é compatível com a ocorrência de zero ou de 3 no dado especial. Isto quer dizer que, apesar de ser possível fazer melhor do que responder aleatoriamente, será impossível evitar totalmente cometermos erros nos nossos palpites. Que estratégia escolher? Para começar, criemos uma tabela com todos os valores possíveis de obter no caso em que no dado especial saiu zero ou 3 (ver Tabela 6).</p>
+<p><strong>Tabela 6</strong></p>
+<p><em>As Somas Possíveis de Obter Quando no Dado Especial Sai 0 ou 3</em></p>
+<p><img src="images/ch5/tabela6.png" class="img-fluid" style="width:78.0%"></p>
+<p>Na Tabela 7, apresento as somas possíveis (primeira coluna), a probabilidade de obter cada uma dessas somas em função da ocorrência de 0 ou 3 com o dado especial (segunda e terceira colunas) e o quociente de verossimilhança entre cada resultado no caso de ocorrência de 3 no dado especial a dividir pelo caso correspondente no caso de ocorrência de 0 no dado especial (última coluna). Quando o quociente correspondente a uma dada soma é superior a 1, tal quer dizer que a probabilidade desse resultado ocorrer quando o dado especial marca 3 é superior do que quando marca zero; já se for inferior a 1, quer dizer o contrário (a probabilidade de ocorrer quando o dado especial marca zero é superior a quando marca 3).</p>
+<p><strong>Tabela 7</strong></p>
+<p><em>Somas Possíveis e Probabilidades de as Obter Consoante no Dado Especial Sai 0 ou 3</em></p>
+<p><img src="images/ch5/tabela7.png" class="img-fluid" style="width:85.0%"></p>
+<p>Repare-se que, para somas de 2 a 8, o quociente é inferior a 1; para somas de 9 a 15 o quociente é superior a 1. Assim, uma regra de decisão que prescrevesse responder “0” de 2 a 8 e “3” de 9 a 15 garantiria que cometeríamos o mínimo de erros nas nossas estimativas. Na Figura 20 vemos a probabilidade de ocorrência dos vários resultados da soma dos três dados para o caso em que no dado especial saiu 0 e para o caso em que saiu 3. No meio encontra-se a parte em que as duas distribuições se sobrepõem.</p>
+<p><strong>Figura 20</strong></p>
+<p><em>Probabilidade de Ocorrência da Soma dos Três Dados Para os Casos em que, no Dado Especial, Sai 0 ou 3 e Quocientes de Verossimilhança Respetivos</em></p>
+<p><img src="images/ch5/figura20.png" class="img-fluid" style="width:79.0%"></p>
+<p>Reparem que, neste caso, estabelecemos com facilidade um critério de decisão que usamos como padrão para qualquer decisão.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Veremos, mais à frente, que nem sempre o estabelecimento de um critério é tão óbvio para o recetor de sinal ou participante. No entanto, mesmo neste caso, o melhor critério poderá ser diferente se as respostas forem recompensadas de forma desigual. Para percebermos tal possibilidade, vamos partir do princípio de que o nosso foco de atenção é os casos em que no dado especial sai 3. Por isso, a decisão poderia ser reenquadrada como “aceito a alternativa 3” ou “rejeito a alternativa 3”. Nesse caso, poderíamos caracterizar as diversas possibilidades de ocorrências da seguinte forma (Tabela 8):</p>
+<p><strong>Tabela 8</strong></p>
+<p><em>As Diferentes Combinações de Resposta e de Ocorrência de Valor no Dado Especial com as Respetivas Probabilidades Quando o Critério é Fixado em ≥ 9.</em></p>
+<p><img src="images/ch5/tabela8.png" class="img-fluid" style="width:71.0%"></p>
+<p>Ao escolher o ponto em que as duas distribuições se sobrepõem, estaremos a considerar os dois tipos de erros: Omissão (rejeita 3 ou responde 0 e, na verdade, saiu 3 no dado especial) e Falso Alarme (responde 3 e, na verdade, saiu 0 no dado especial) de forma indiferenciada. E o mesmo acontece para as respostas certas (isto é, os acertos e as rejeições corretas). Mas suponhamos que os Acertos valem mais do que as Rejeições Corretas (por exemplo, duas vezes mais). Nesse caso, deveremos pretender obter aproximadamente duas vezes mais Acertos do que Rejeições Corretas. No nosso caso, só respostas certas dão pontos, mas as respostas erradas poderiam ter também um custo. Assim, de uma forma geral:</p>
+<div class="centro">
+<p>Critério = <span class="math inline">\(\frac{Valor\ Corretas\ Rejeições + Custo\ Falsos\ Alarmes}{Valor\ Acertos + Custo\ Omissões}\)</span> = <span class="math inline">\(\frac{1 + 0}{2 + 0}\)</span> = <span class="math inline">\(\frac{1}{2}\)</span></p>
+</div>
+<p>Ora, o ponto em que o quociente de verossimilhança é de ½ é o ponto 7 (3/6). Assim ficaríamos com (ver Tabela 9):</p>
+<p><strong>Tabela 9</strong></p>
+<p><em>As Diferentes Combinações de Resposta e de Ocorrência de Valor no Dado Especial com as Respetivas Probabilidades Quando o Critério é Fixado em ≥7</em></p>
+<p><img src="images/ch5/tabela9.png" class="img-fluid" style="width:74.0%"></p>
+<p>Reparemos que, apesar de diminuirmos ligeiramente a proporção de respostas certas (de .72 para .67), escolhendo o ponto 7 como critério em vez de 9, aumentamos a nossa pontuação em, por exemplo, 100 ensaios de 216 pontos (((.72 * 2) +(.72*1))*100) para 230 pontos (((.94*2)+(.42*1))*100).</p>
+<p>Poderíamos também levar em consideração o tamanho respetivo das amostras. Por exemplo, imaginemos que o dado especial tinha quatro faces com 3 pintas e duas com 0. Neste caso, <em>a priori</em> era duas vezes mais provável que, em qualquer lançamento dos três dados, saísse 0 do que 3 e, nesse caso, deveríamos modificar o critério do mesmo modo que fizemos para o caso dos pontos. Podemos aliás integrar as probabilidades de partida (<em>base-rates</em>), os ganhos das respostas certas e os custos das respostas certas na mesma fórmula de determinação do critério:</p>
+<div class="centro">
+<p>Critério = <span class="math inline">\(\frac{Valor\ Corretas\ Rejeições + Custo\ Falsos\ Alarmes}{Valor\ Acertos + Custo\ Omissões}\)</span> * <span class="math inline">\(\frac{P(acontecimento\ não - focal:Sai\ 0\ no\ dado\ especial)}{P\ (acontecimento\ focal:Sai\ 3\ no\ dado\ espcial}\)</span></p>
+</div>
+<p>Sublinho que, independentemente dos ganhos das respostas certas e dos custos dos erros, só podemos aumentar um tipo de respostas certas à custa de diminuirmos outro tipo de respostas certas (e consequentemente aumentarmos erro complementar dessas respostas). Tal deve-se à sobreposição das duas distribuições.</p>
+<p>Apesar de muito simples, este exemplo permite ilustrar as cinco características dos problemas de decisão estatística (adaptado de Wickens, 2002, p.&nbsp;10):</p>
+<ol type="a">
+<li><p>O problema que o observador enfrenta corresponde à distinção entre dois estados do mundo (ou a duas ocorrências alternativas). Tipicamente, o observador é chamado a discriminar entre instâncias de ruído (variação aleatória) e de ruído+sinal (variação aleatória+sinal). No nosso caso, poderíamos considerar que a variação aleatória corresponde ao resultado dos dois dados e o sinal à ocorrência de 3 no dado especial.</p></li>
+<li><p>A evidência acerca de um sinal que o observador extrai do estímulo pode ser representada por um único número. No nosso caso, o estímulo era a soma dos três dados.</p></li>
+<li><p>A escolha de uma resposta é realizada pela aplicação de um critério de decisão simples relativo à magnitude da evidência.</p></li>
+<li><p>A decisão entre ruído e ruído+sinal envolve quase sempre um risco e uma determinada probabilidade de erro porque, tipicamente, a intensidade da evidência se sobrepõe entre os dois estados do mundo a discriminar. No nosso caso, as somas maiores da distribuição dos casos em que tinha saído 0 no dado especial eram superiores às somas menores da distribuição dos casos em que tinha saído 3 no dado especial.</p></li>
+<li><p>O problema a resolver pode implicar encontrar o critério que minimize os erros indiferenciadamente, que minimize um tipo de erro ou que maximize a expectativa matemática de ganho (realizando-se a opção em função das <em>base-rates</em> [prevalência ou probabilidades a priori], dos ganhos das respostas certas e dos custos das repostas erradas).</p></li>
+</ol>
+<p>Agora que explorámos este exemplo, passemos a um exemplo clássico da teoria da deteção de sinais – a receção de sinais sonoros por um canal eivado de ruído.</p>
+</section>
+<section id="sec-5-exemplo-um-problema-de-comunicacao-e-a-t" class="level4">
+<h4 class="anchored" data-anchor-id="sec-5-exemplo-um-problema-de-comunicacao-e-a-t">Exemplo: Um Problema de Comunicação e a Teoria da Deteção de Sinais</h4>
+<p>O telégrafo, desenvolvido sobretudo por Samuel Morse nas décadas de 1830 e 1840, revolucionou a comunicação de longa distância. Além de ser o mais importante contribuidor para a invenção do telégrafo, Samuel Morse desenvolveu também o código com o seu nome que permitiu a simples transmissão de mensagens complexas através das linhas de telégrafo. Em 1844, Morse enviou a sua primeira mensagem de telégrafo, de Washington, D.C. para Baltimore, Maryland; e, em 1866, foi colocada uma linha de telégrafo do outro lado do Oceano Atlântico, dos EUA para a Europa.</p>
+<p>O código Morse consistia em várias combinações de pontos, traços e espaços para representar letras, números e pontuação. Para produzir um ponto ou traço no telégrafo, o remetente pressionava uma simples tecla de aço, que atingia uma placa de metal por baixo. O contacto completava um circuito elétrico, desencadeando um impulso elétrico que viajava do transmissor, por um cabo de telégrafo, até ao recetor, produzindo um sinal sonoro. O tempo que o remetente mantinha a tecla pressionada determinava se o impulso enviado correspondia a um ponto ou traço (sendo um traço equivalente à duração de cerca de três pontos consecutivos). Os espaços ocorriam sempre que a tecla era levantada e o circuito elétrico era interrompido. A duração de um espaço sinalizava se o sinal seguinte fazia parte do mesmo símbolo ou marcava o início de um novo símbolo ou palavra. A eficiência nos processos de codificação e descodificação melhorava muito com a prática dos operadores, mas o problema básico enfrentado pelos operadores era o ruído do canal de transmissão (o percurso que a informação descrevia desde o emissor até ao recetor). Esse ruído traduzia-se num crepitar constante e podia ser causado por manchas solares, trovoadas, chuvas de meteoros, por interferências devidas a ondas de rádio, erros de tipografia ou de audição. Chamamos a este conjunto variável de perturbações sem regularidades ou padrões discerníveis de ruído aleatório. E a principal dificuldade encontrada pelos operadores era, precisamente, enviar e receber mensagens (sinais) por um canal com ruído. Na verdade, a sua eficiência depende de serem capazes de distinguir entre episódios (curtos períodos de duração uniforme) em que o canal só transmite ruído e episódios em que o canal transmite simultaneamente sinal e ruído (ver a Figura 21 para uma descrição da situação). Ora a esta dificuldade acresce que, apesar da maior parte de episódios de ruído+sinal levarem à receção de um som de maior intensidade do que os episódios de puro ruído, variações acentuadas em ambas as situações (em virtude do ruído do canal) levam a que determinados episódios de puro ruído possam levar à receção de um som mais intenso do que outros episódios de sinal+ruído.</p>
+<p><strong>Figura 21</strong></p>
+<p><em>Representação Esquemática de Sinal Por Um Canal Com Ruído</em></p>
+<p><img src="images/ch5/figura21.png" class="img-fluid" style="width:88.0%"></p>
+<p>Peterson, Birdsall &amp; Fox (1954) demonstraram que a detetabilidade de um sinal emitido através de um canal com ruído, pode ser descrita pela equação (2E/N<sub>0</sub>)<sup>½</sup> , em que <em>E</em> corresponde à energia do sinal e <em>N</em><sub>0</sub> à magnitude do ruído por unidade de largura de banda.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> A teoria da deteção de sinais permite-nos, neste caso, determinar o limiar de deteção de sinal, identificar o nível de acuidade de um recetor, prever o desempenho do recetor em diferentes condições ou calcular o critério<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> ótimo de decisão para o recetor.</p>
+<p>Como se pode verificar pela consulta da Figura 22, existe uma diferença sistemática entre as distribuições de ruído e ruído+sinal (a intensidade média do estímulo sonoro presente na distribuição dos episódios de ruído é inferior à intensidade média do estímulo presente da distribuição dos episódios de ruído) e por isso, o recetor pode fazer melhor do que responder ao acaso, mas, ainda assim, será impossível evitar um certo nível de erro porque as distribuições se sobrepõem (os episódios de ruído puro com maior intensidade sonora têm uma intensidade sonora superior aos episódios de ruído+sinal de menor intensidade sonora).</p>
+<p><strong>Figura 22</strong></p>
+<p><em>Distribuição da Frequência de Episódios de Ruído e Ruído+Sinal</em></p>
+<p><img src="images/ch5/figura22.png" class="img-fluid" style="width:97.0%"></p>
+<p>É fácil compreender que, se os recetores fixarem o seu critério de discriminação no ponto em que as duas distribuições se sobrepõem (quer dizer, no ponto em que é igualmente provável encontrar episódios de ruído e de ruído+sinal, na Figura 22 a intensidade em que tal sucede é de 15dB) de forma a responder ruído para intensidades inferiores a 15dB e ruído+sinal para intensidades superiores, o número de erros cometidos é minimizado.</p>
+<p>Mais, geralmente, numa situação em que temos de decidir a origem de uma ocorrência ou amostra, escolhendo entre duas distribuições possíveis, estão criados os quatro tipos de alternativas de que já falamos anteriormente:</p>
+<table class="tabela-grelha caption-top table" data-quarto-postprocess="true">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">Distribuição Ruído</th>
+<th data-quarto-table-cell-role="th">Distribuição Ruído+Sinal</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-quarto-table-cell-role="th">Recetor opta pela alternativa Ruído</td>
+<td>Proporção de<br>
+Rejeições Corretas<br>
+(Respostas Certas)<br>
+<span class="menor-tab"><em>(Em Inglês, Correct Rejections)</em></span></td>
+<td>Proporção de Omissões<br>
+(Respostas Erradas)<br>
+<span class="menor-tab"><em>(Em Inglês, Misses)</em></span></td>
+</tr>
+<tr class="even">
+<td data-quarto-table-cell-role="th">Recetor opta pela alternativa Ruído+Sinal</td>
+<td>Proporção de<br>
+Falsos Alarme<br>
+(Respostas Erradas)<br>
+<span class="menor-tab"><em>(Em Inglês, False Alarms)</em></span></td>
+<td>Proporção de Acertos<br>
+(Respostas Certas)<br>
+<span class="menor-tab"><em>(Em Inglês, Hits)</em></span></td>
+</tr>
+</tbody>
+</table>
+<p>Como as proporções de Rejeições Corretas e de Falsos Alarmes são complementares e as de Omissões e Acertos também, precisamos apenas de duas destas proporções para representar o desempenho de um recetor (classicamente, são escolhidas as proporções de acertos e de falsos alarmes).</p>
+<p>Um método intuitivo para descrever o desempenho (discriminabilidade) do recetor pode ser obtido através da diferença entre a proporção de acertos e a proporção de falsos alarmes, ou seja, Proporção de Acertos – Proporção de Falsos Alarmes. De facto, para se determinar a competência discriminativa do recetor tem de se considerar simultaneamente, os acertos e falsos alarmes porque quanto maior for a proporção de acertos (mantendo constantes os falsos alarmes), maior será a sensibilidade e quantos mais falsos alarmes se verificarem (mantendo os acertos constantes), menor será a sensibilidade. Porém, esta diferença não permite caracterizar a verdadeira competência do recetor em distinguir os episódios de ruído dos episódios de ruído+sinal, na medida em que a verdadeira competência corresponderá à tendência central (por exemplo, a média) de uma população de potenciais desempenhos e não é possível caracterizar uma população a partir de uma única observação. Para que seja possível essa caracterização, torna-se necessário inferir pressupostos sobre os parâmetros dessa distribuição. Quer dizer, necessitamos de inferir a forma como os episódios de ruído e de ruído+sinal são representados pelo recetor. Segundo a Teoria da Deteção de Sinais, os episódios de ruído e de ruído+sinal são representados numa única dimensão de intensidade sonora através da qual os episódios de ambas as distribuições se encontram posicionados. Um pressuposto assumido tradicionalmente pela TDS é que as duas distribuições são normais (Green &amp; Swets, 1966), na medida em que a distribuição de episódios de ruído é uma distribuição de amostras de episódios e essas distribuições, segundo o teorema do limite central de Laplace tendem para uma distribuição normal. É com base neste pressuposto que surge a medida de sensibilidade mais utilizada, o <em>d</em>’ (lê-se “<em>d</em> prime” ou “<em>d</em> linha”). O <em>d</em>’ é a diferença entre os desvios da distribuição normal padronizada correspondentes às proporções de acertos e falsos alarmes. A saber:</p>
+<div class="centro">
+<p><em>d</em>’ = <em>z</em>Acertos – <em>z</em>Falsos Alarmes.</p>
+</div>
+<p>A medida <em>d</em>’ é uma medida que traduz a distância entre as tendências centrais (médias) das duas distribuições e traduz a sensibilidade discriminativa do recetor. Mas o desempenho não depende apenas da capacidade discriminativa do recetor. Um dos pontos fundamentais da teoria da deteção de sinais é o de que é possível estimar o critério de resposta e o seu grau de enviesamento para além ou independentemente da capacidade discriminativa. Se estabelecermos como critério de resposta (especificidade) os 15Db como referimos há pouco, a opção produziria os seguintes resultados (ver Figura 23):</p>
+<p><strong>Figura 23</strong></p>
+<p><em>Distribuição da Frequência de Episódios de Ruído e de Ruído+Sinal</em></p>
+<p><img src="images/ch5/figura23.png" class="img-fluid" style="width:72.0%"></p>
+<p>Como vemos na Figura 23, colocando o critério no ponto em que a probabilidade de se encontrar um episódio de ruído+sinal é igual à probabilidade de se encontrar um episódio de ruído (15dB). Reparemos que, sabendo que <em>d</em>’ é a distância entre as médias das distribuições de ruído+sinal e ruído, e partindo do princípio de que as distribuições são normais e de igual variância, o ponto em que as duas distribuições se cruzam estará sempre posicionado a meio de <em>d</em>’ ou seja é o ponto <em>d</em>’/2. Neste ponto, <em>d</em>´/2 corresponde a 15dB e optamos por tomar como ruído os episódios com intensidade sonora inferior a esse critério e aceitarmos como ruído+sinal os episódios de intensidade sonora igual ou superior. Assim, à esquerda do critério encontramos a maior parte da distribuição de ruído (a proporção de rejeições corretas) e a cauda esquerda da distribuição de ruído+sinal (a proporção de omissões). À direita do critério, temos a maior parte da distribuição de ruído+sinal (a proporção de acertos) e a cauda direita da distribuição de ruído (a proporção de falsos alarmes). Neste caso, em que as duas distribuições têm frequências iguais, escolher o ponto de sobreposição entre elas garante que a proporção dos dois tipos de erro (omissões e falsos alarmes) é igual. Neste caso, o critério de resposta é isento de viés mas o que aconteceria se movêssemos o critério para a esquerda (ver Figura 24) ou para a direita (ver Figura 25)? Reparemos que o critério pode ser sempre identificado pelo desvio da distribuição normal reduzida correspondente à proporção de falsos alarmes, ou seja, <em>z</em>(Falsos Alarmes). De qualquer modo, se movermos x para a esquerda, aumentam os acertos (e consequentemente diminuem as omissões) mas diminuem as rejeições corretas (e consequentemente aumentariam os falsos alarmes, ver Figura 25). Se o movermos para a direita, diminuem os acertos (e consequentemente aumentam as omissões) mas aumentam as rejeições corretas (e consequentemente diminuem os falsos alarmes, ver Figura 25). Reparemos que a sensibilidade discriminativa permanece constante nas várias alternativas de critério (a distância entre a tendência central das duas distribuições é sempre a mesma, ver figuras 23, 24 e 25). Essa é uma das vantagens da teoria de deteção de sinais: isolar um componente de sensibilidade ou competência discriminativa de um outro componente decisional, o que nos permite separar as estratégias deliberadas de resposta das competências derivadas das características objetivas da situação e dos limites percetivos ou cognitivos do recetor.</p>
+<p><strong>Figura 24</strong></p>
+<p><em>Distribuição da Frequência de Episódios de Ruído e de Ruído+Sinal</em></p>
+<p><img src="images/ch5/figura24.png" class="img-fluid" style="width:71.0%"></p>
+<p><strong>Figura 25</strong></p>
+<p><em>Distribuição da Frequência de Episódios de Ruído e de Ruído+Sinal</em></p>
+<p><img src="images/ch5/figura25.png" class="img-fluid" style="width:66.0%"></p>
+<p>Uma das maneiras de calcular o enviesamento do critério é através da medida <em>C</em> que mede a distância entre o critério x e o critério neutro em que as duas distribuições se cruzam (<em>d</em>’/2). Ou seja:</p>
+<div class="centro">
+<p><em>C</em> =-<em>z</em>(Falsos Alarmes) – 1/2<em>d</em>’</p>
+</div>
+<p>Neste caso, um valor negativo (em que x se encontra à esquerda de 1/2<em>d</em>’) representa um enviesamento liberal (preferência por respostas de ruído+sinal) e um valor positivo (em que x se encontra à direita de 1/2<em>d</em>’) representa um enviesamento conservador (preferência por respostas de ruído). Uma forma simples de calcular <em>C</em> é a seguinte:</p>
+<div class="centro">
+<p><em>C</em> = -.5 (<em>z</em>Falsos Alarmes + <em>z</em>Acertos)</p>
+</div>
+<p>Quando não há qualquer enviesamento, <em>C</em> = 0; no caso de um enviesamento causado por um critério que apresenta uma preferência pelas respostas de ruído+sinal (isto é, um critério liberal de aceitação do sinal), <em>C</em> &lt; 0, ou então, se estivermos perante um critério que denota a preferência pelas respostas de ruído (isto é, um critério mais conservador na aceitação do sinal), <em>C</em> &gt; 0.</p>
+<p>Outra das medidas utilizadas na avaliação dos critérios de especificidade é o β, ou quociente de verossimilhança, a altura das duas distribuições no ponto x em que é fixado o critério:</p>
+<div class="centro">
+<p>β = <em>f</em><sub>r+s</sub> (x) / <em>f</em><sub>r</sub> (x)</p>
+</div>
+<p>Mantendo o pressuposto de que as distribuições de ruído e ruído+sinal são distribuições normais de igual variância, uma forma conveniente de calcular β é elevar a constante e pelo produto de <em>c</em> e <em>d</em>’:</p>
+<div class="centro">
+<p>Β = e<sup><em>cd</em>’</sup></p>
+</div>
+<p>Um critério neutro de resposta assume o valor 1; os enviesamentos liberais apresentam valores menores que 1, enquanto enviesamentos conservadores apresentam valores maiores do que 1. Um dos problemas de β é que é assimétrico.</p>
+<p>Quer dizer, quando o enviesamento é liberal (preferência por resposta ruído+sinal) só pode variar de 0 a 1, mas, quando é conservador, pode variar de 1 a ∞. Uma forma simples de corrigir é usar o logaritmo natural de β. Assim:</p>
+<div class="centro">
+<p>logn(β)= <em>d</em>’* <em>c</em></p>
+</div>
+<p>Deste modo, quando o critério x é colocado no ponto em que as duas distribuições de cruzam (<em>d</em>’/2), o logn(β) é igual a 0, é negativo se o critério x for colocado à esquerda de <em>d</em>’/2 (um enviesamento liberal), e é positivo se o critério x for colocado à direita de <em>d</em>’/2 (um enviesamento conservador). E passa a ser simétrico.</p>
+<p>Este exemplo mostrou-nos como a teoria de deteção de sinais permite identificar um critério ótimo de resposta, caracterizar a sensibilidade discriminativa de um recetor e separar, na sua distribuição de resposta, um componente percetivo restringido pelas condições objetivas de receção do sinal de um componente decisional ou estratégico que é determinado pelo recetor. Ao contrário do exemplo com os dados, a probabilidade de cada episódio ou ocorrência (instância de ruído ou de ruído+sinal) não era conhecida, mas podia ser inferida ou estimada a partir do desempenho do recetor e de determinados pressupostos. Contudo, as respostas do recetor diziam respeito a uma característica física que podia ser mensurada diretamente e relativa à qual era possível sobrepor as distribuições de ruído e de ruído+sinal. Vamos agora perceber que a teoria de deteção de sinais se pode aplicar mesmo quando as respostas são emitidas relativamente a uma característica que não tem correspondência numa dimensão ou escala fisicamente mensurável.</p>
+</section>
+<section id="sec-5-exemplo-teoria-da-detecao-de-sinais-agor" class="level4">
+<h4 class="anchored" data-anchor-id="sec-5-exemplo-teoria-da-detecao-de-sinais-agor">Exemplo: Teoria da Deteção de Sinais, Agora Sem Uma Escala Fisicamente Mensurável</h4>
+<p>Imaginem-se na minha situação: Fui professor de várias gerações de estudantes e os estudantes envelhecem e modificam-se e eu sou míope. No dia a dia, encontro muitos destes antigos alunos a várias distâncias, sob vários ângulos de visão, em condições variadas de iluminação, muitos vestidos de maneira muito diferente e com penteados muito diferentes dos que usavam quando eram meus alunos. Só para ajudar, outras pessoas que nunca foram minhas alunas são, contudo, semelhantes ou mesmo idênticos a ex-alunos meus, seja na maneira de vestir, de andar, no penteado. Claro que há muitos estudantes que reconheço com facilidade, cumprimento, e é um momento sempre prazeroso. Mas, outros casos há em que um ex-estudante (ou outra pessoa que eu tinha obrigação de conhecer) me cumprimenta sem eu a ter cumprimentado, mesmo tendo olhado para ela, apanhando-me assim em flagrante delito de antipatia. Tento disfarçar, dizendo, por exemplo, “não te vi” ou exagerando o gosto por o encontrar. Mas fico sempre a achar que a pessoa ficou um bocadinho incomodada e isso incomoda-me. Pior, às vezes, vejo uma pessoa a olhar-me e cumprimento-a logo, pelo sim pelo não, e vejo a cara dela com ar de quem está a pensar “quem és tu?” ou “que quererás tu?”. Afinal, a tal pessoa que me olhou reparou que eu tinha vestido a t-shirt ao contrário ou algo do género. Resumindo, vivo num mundo em que a deteção de pessoas conhecidas ocorre por canais repletos de ruído.</p>
+<p>É evidente que este é um problema que pode ser representado e, em certa medida, resolvido pela teoria da deteção de sinais. Temos duas distribuições possíveis de pessoas: os meus estudantes ou ex-estudantes e a decisão de cumprimentar ou não cumprimentar.</p>
+<p>E no meu caso, qual é a solução? Que critério devo seguir? Primeiro, definir um certo nível de familiaridade e só cumprimentar quando esse nível é ultrapassado. Mas é preciso levar em consideração as diferentes probabilidades de partida: há muito mais pessoas que não foram minhas alunas do que pessoas que o foram, portanto, se quiser minimizar os erros, devo usar um critério bastante conservador (escolher um critério que me fará cumprimentar apenas 1 em 100 pessoas ou ainda mais conservador). Mas, se eu valorizar mais as omissões de cumprimento do que os falsos alarmes (cumprimentar pessoas que não conheço), então devo ser menos conservador (usar um critério que me leve a cumprimentar 1 em 50, por exemplo).</p>
+<p>Este trata-se de um exemplo pessoal sem qualquer controlo experimental, mas a sua lógica não será muito diferente da aplicação da teoria da deteção de sinais ao estudo da memória. Vejamos um exemplo adaptado de Kellen, Nunes &amp; Garcia-Marques (2008):</p>
+<p>Imaginemos uma situação experimental em que os participantes leem uma lista de palavras. Tipicamente esta lista de palavras é selecionada aleatoriamente para cada participante e é retirada de um conjunto maior de palavras com características idênticas e de dimensão superior à lista de estudo (pelo menos duas vezes maior). A seguir à leitura da lista de estudo, os participantes passam um breve período a fazer uma tarefa irrelevante para o estudo, e em seguida é-lhes pedido que reconheçam essas mesmas palavras numa lista de teste, na qual estão igualmente incluídas palavras não apresentadas (palavras distratoras). Notemos que as palavras apresentadas e não apresentadas foram selecionadas do mesmo conjunto, por isso, cada palavra funcionará às vezes como palavra-alvo (palavra apresentada), outras vezes como palavra-distratora. Assim, a única diferença sistemática entre as palavras-alvo e as palavras-distratoras, é as primeiras terem sido apresentadas e as segundas não.</p>
+<p>No teste, os participantes têm de discriminar as palavras-alvo dos distratores, o que implica recuperar a informação relevante da memória. Num teste de reconhecimento, habitualmente, os participantes baseiam as suas respostas no sentimento de familiaridade que a informação armazenada em memória e reapresentada produz. É suposto que este sentimento de familiaridade (i.e., palavra) aumente após um episódio recente em que essa informação tenha estado presente. Daí que, em média, as palavras apresentadas produzam um sentimento de familiaridade superior ao das palavras distratoras.</p>
+<p>No entanto, a representação das distribuições de palavras-alvo e palavras-distratoras pode variar em múltiplas dimensões relativas ao facto de terem sido ou não apresentadas recentemente. Porquê, então, pressupor que a decisão de reconhecimento se realiza relativamente a uma única dimensão de familiaridade?<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> Uma resposta razoável é que quando o sinal e o ruído têm características muito semelhantes – como é o caso das palavras-alvo e distratoras - apenas a magnitude da resposta total do sistema recetor está disponível como um indicador de existência do sinal. Consequentemente, é irrelevante o quão complexa é a informação de partida porque, na verdade, as observações podem ser pragmaticamente representadas, em teoria, como variando numa única dimensão relevante. Embora esta resposta seja aplicável em muitos casos, não será aplicável noutros e, por isso, é preferível dar uma resposta mais geral (Swets, Tanner &amp; Birdsall, 1961): Vamos assumir que uma dada resposta ou decisão (por exemplo, aceitar ou rejeitar uma palavra) tem subjacentes várias dimensões, e como tal representaremos essa resposta como um ponto num espaço m-dimensional. Designemos este ponto como y. Para cada ponto neste espaço multidimensional há uma dada probabilidade que y foi extraído da distribuição de ruído, f<sub>ruído</sub>(y), e, da mesma forma, uma dada probabilidade que foi extraída da distribuição de ruído+sinal, f<sub>ruído+sinal</sub>(y). Portanto, existe um quociente de verossimilhança para cada ponto no espaço deste espaço multidimensional tal que, ʎ(y) = f<sub>ruído+sinal</sub>(y)/ f<sub>ruído</sub>(y). O ʎ(y) representa a razão entre a probabilidade de que o ponto y foi extraído da distribuição de ruído+sinal e a probabilidade de que o ponto y foi extraído da distribuição de ruído. Uma vez que qualquer ponto nesse espaço, ou seja, qualquer dado de uma representação mnésica, pode ser representado como um número real diferente de zero, esses pontos podem ser considerados como formando um único eixo. Podemos então identificar a observação x com ʎ(y), tornando-se o eixo de decisão numa escala de quocientes de verossimilhança. Este eixo de decisão manterá as suas características essenciais se, em vez de se usar o eixo para mapear diretamente ʎ(y), usar uma transformação monótona de ʎ(y), uma transformação que, por exemplo, traduza os valores de ʎ(y) nos desvios correspondentes da curva normal reduzida (transformação justificada pelo pressuposto de normalidade). Esta utilização do eixo dos x como uma dimensão que escala quocientes de verossimilhança ou uma transformação monótona desses quocientes permite, simultaneamente, representar informação multidimensional de partida numa única dimensão de resposta e dispensar a utilização de uma dimensão fisicamente mensurável como dimensão de resposta.</p>
+<p>Mesmo assim, a tarefa dos participantes é menos simples do que parece porque quer as palavras-alvo quer as distratoras variam no sentimento de familiaridade que produziriam se fossem apresentadas antes dos participantes lerem a lista de estudo. Daí que, apesar de, em média, as palavras-alvo produzirem nos participantes um sentimento de familiaridade mais forte do que as distratoras, muitas vezes, as palavras distratoras mais familiares <em>a priori</em> podem transmitir um sentimento de familiaridade durante o teste de reconhecimento mais forte do que os palavras apresentadas de menor familiaridade <em>a priori</em>. Por isso, os participantes não podem cingir as suas respostas ao componente mnésico (o sentimento de familiaridade), têm também de escolher um critério de resposta acima do qual decidem reconhecer as palavras como tendo sido apresentadas e abaixo do qual decidem rejeitar como distratoras as palavras apresentadas no teste. O estabelecimento desse critério é chamado de componente decisório subjacente ao desempenho dos participantes num teste de reconhecimento. Note-se que, qualquer que seja o critério escolhido, o participante cometerá sempre erros desde que as palavras-distratoras mais familiares sejam mais familiares do que as palavras-alvo menos familiares. Esta situação leva os indivíduos a regular o seu desempenho estabelecendo um compromisso entre memórias verídicas e falsas sob a forma de um critério de resposta que pode ser mais liberal ou conservador consoante o contexto e os objetivos. Assim, numa investigação que contemple o reconhecimento de informação, torna-se necessário ter em conta tanto os processos mnésicos como os processos decisórios. A negligência desta distinção pode levar a interpretações distorcidas dos dados e, consequentemente, a conclusões erradas.</p>
+<p>Na Figura 26 pode consultar as ocorrências possíveis deste caso presente, mas vejamos também o exemplo de um participante (Figura 27):</p>
+<p><strong>Figura 26</strong></p>
+<p><em>Casos Possíveis</em></p>
+<p><img src="images/ch5/figura26.png" class="img-fluid" style="width:53.0%"></p>
+<p><strong>Figura 27</strong></p>
+<p><em>Distribuição da Frequência de Palavras no Teste de Reconhecimento</em></p>
+<p><img src="images/ch5/figura27.png" class="img-fluid" style="width:75.0%"></p>
+<p>Novamente, os índices de sensibilidade discriminativa, critério e enviesamento de resposta são os mesmos que anteriormente:</p>
+<div class="lista-compacta">
+<p><strong>Sensibilidade discriminativa</strong>:</p>
+<p><em>d</em>’ = <em>z</em>Acertos – <em>z</em>Falsos Alarmes</p>
+<p><strong>Critério:</strong></p>
+<p>Critério = -<em>z</em>Falsos Alarmes</p>
+<p><strong>Enviesamento do critério</strong>:</p>
+<p><em>C</em></p>
+<p><em>C</em> = -z(Falsos Alarmes) – 1/2<em>d</em>’ ou <em>C</em> = -.5 (<em>z</em>Falsos Alarmes + <em>z</em>Acertos)</p>
+<p>β</p>
+<p>β = <em>f</em><sub>alvos</sub> (x) / <em>f</em><sub>distratores</sub> (x)</p>
+<p>(para calcular: β = e<sup><em>cd</em>’</sup>)</p>
+<p>logn(β)</p>
+<p>logn(β)= <em>d</em>’* <em>c</em></p>
+</div>
+<p>Na Figura 28, podemos encontrar um outro exemplo. Aqui, teríamos:</p>
+<div class="lista-compacta">
+<p><strong>Sensibilidade discriminativa</strong>:</p>
+<p><em>d</em>’ = <em>z</em>(.50)– <em>z</em>(.10) = 1.28</p>
+<p><strong>Critério</strong>:</p>
+<p>Critério = -<em>z</em>(.10) = 1.28</p>
+<p><strong>Enviesamento do critério</strong>:</p>
+<p><em>C</em></p>
+<p>C = -z(.10) - z(.64) = 1.28 - .64 =.64 ou C = -.5 (-1.28 + 0) = .64</p>
+<p>(enviesamento conservador)</p>
+<p>β</p>
+<p>β = f<sub>alvos</sub> (x) / f<sub>distratores</sub> (x)</p>
+<p>(para calcular: β=e<sup>cd’</sup>) β=e<sup>.64*1.28</sup>=2.27</p>
+<p>logn(β)</p>
+<p>logn(β)= d’* c = 1.28 * .64 = .82</p>
+</div>
+</section>
+<section id="sec-5-isosensibilidade-e-curvas-roc" class="level4">
+<h4 class="anchored" data-anchor-id="sec-5-isosensibilidade-e-curvas-roc">Isosensibilidade e Curvas ROC</h4>
+<p>Como foi visto anteriormente, o mesmo nível de sensibilidade pode levar a diferentes proporções de acertos e falsos alarmes em função do critério escolhido. Esta realidade pode ser representada por curvas de isosensibilidade, tipicamente designadas por curvas ROC (Características Operantes do Recetor, em inglês, <em>Receiver Operating Characteristics</em>) que assumem todas as proporções de acertos (hits) e falsos alarmes diferentes compatíveis com um determinado valor <em>d’</em>, sendo a proporção de acertos representada pelo eixo X e a proporção de falsos alarmes pelo eixo Y, como se pode verificar na Figura 27. Estas curvas permitem assim compreender o modo como a variação do critério de resposta afeta a proporção de acertos e falsos alarmes, permanecendo constante, o valor de sensibilidade.</p>
+<p><strong>Figura 28</strong></p>
+<p><em>Curvas ROC Para Diferentes Sensibilidades de Discriminação. Todos os Pontos da Curva Têm a Mesma Sensibilidade Descriminativa (São Isosensíveis)</em></p>
+<p><img src="images/ch5/figura28.png" class="img-fluid" style="width:71.0%"></p>
+<p>Como vemos na Figura 28, a diagonal correspondente a <em>d</em>’ = 0 é a diagonal da identidade: aqui, a proporção de acertos é igual à proporção de falsos alarmes em cada um dos pontos da diagonal, ou seja, a sensibilidade discriminativa é zero. As curvas ROC seguintes representam sensibilidades discriminativas cada vez maiores e as áreas sob cada uma dessas curvas são também cada vez maiores. A proporção da área sob a curva é também uma medida de sensibilidade discriminativa ASC (área sob a curva, em inglês <em>area under the curve</em>, AUC) com a vantagem de a representar independentemente de qualquer enviesamento e independentemente também de pressupostos distribucionais (a ASC aplica-se qualquer que seja a distribuição das respostas aos episódios de ruído e de ruído+sinal e mesmo que as duas distribuições não possuam variância igual). A única desvantagem do uso das curvas ROC é a de termos de submeter o desempenho na tarefa em diferentes condições que afetem a colocação do critério (<em>base-rates</em>, expetativa matemática, etc.), o que é muito inconveniente ou fazê-lo indiretamente através do uso de uma escala de confiança ou certeza, mas que volta a acrescentar pressupostos necessários para a interpretação dos resultados (ver Kellen &amp; Klauer, 2015; 2018).</p>
+<p>Como vemos, a teoria da deteção de sinais é aplicada em psicologia experimental em variadas áreas, mas encontramos também aplicações, por exemplo, em diagnósticos médicos, em controlo de qualidade e em inteligência artificial. E creio, tendo discutindo os seus conceitos essenciais ao longo dos vários exemplos, já seremos capazes de a aplicar numa série de problemas do dia a dia (Por exemplo, pensem no preço máximo que estão dispostos a pagar por um vinho para garantir a melhor relação qualidade-preço).</p>
+<p>A seguir, desenvolverei este capítulo com um exemplo de aplicação da teoria da deteção de sinais à teoria estatística de teste de Neyman-Pearson. Com isto, estamos a perverter a cronologia, já que a teoria da deteção de sinais pode ser considerada uma aplicação da teoria de Neyman-Pearson (em especial, o seu lema matemático de 1933). Mas optei por inverter a sequência porque creio que é muito mais fácil de perceber desta forma.</p>
+</section>
+</section>
+<section id="sec-5-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-5-2">5.2 A Teoria de Teste em Estatística (Fisher e Neyman &amp; Pearson) como uma aplicação da Teoria de Deteção de Sinais</h3>
+<p>O trabalho de Fisher e do duo Jerzy Neyman &amp; Egon Pearson ficou inelutavelmente associado, na história da estatística, à definição da teoria de teste da escola de pensamento frequencista.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> Neyman e Pearson sempre viram o seu contributo como um desenvolvimento das ideias de Fisher, mas Fisher considerou que as ideias de Neyman e Pearson eram piores do que inúteis, tendo afirmado acerca da teoria de teste de Neyman-Pearson: “Corremos o risco de enviar para o mundo com tabelas de números erróneos debaixo dos braços, jovens altamente treinados e inteligentes, mas com um denso nevoeiro no lugar onde os seus cérebros deveriam estar.” (Fisher, 1958, p.&nbsp;274).</p>
+<p>Mas comecemos pelas contribuições mais óbvias de Fisher para a teoria de teste: Fisher (1922) argumentou que se φ representar uma hipótese, e <em>X</em> os dados, um destes componentes ou ambos podem ser multidimensionais. Fisher (1922) definiu a função de probabilidade como uma função de verossimilhança <em>L</em>(φ | <em>X</em>), a função de verossimilhança dos dados observados <em>X</em> considerados como uma função de φ<em>;</em> tomando <em>X</em> como fixado por observação, então <em>L</em>(φ) = <em>L</em>(φ | <em>X</em>). Fisher tomou o valor de φ que maximizasse <em>L</em>(φ), um valor que tornasse os dados observados <em>X</em> no mais provável entre os valores possíveis considerados, e descreveu esta escolha como a estimativa de probabilidade máxima de φ.</p>
+<p>Imaginemos um experimentador que pretende testar o efeito do exercício físico na memória. Os participantes são atribuídos aleatoriamente a dois grupos, o grupo de controlo e um grupo experimental. No grupo de controlo, os participantes andam de bicicleta estática durante 30m, mantendo os batimentos cardíacos entre 80 e 100 batimentos. No grupo experimental passa-se o mesmo, mas os participantes têm de manter os batimentos entre 100 e 120. Durante este período, ambos os grupos de participantes ouvem uma lista de palavras que terão de reconhecer mais tarde num teste de reconhecimento. Teríamos então a seguinte situação segundo a perspetiva de Fisher (1925): X é uma medida aleatória de desempenho no teste de memória dos participantes dos grupos experimental e de controlo.</p>
+<p>Para Fisher, uma proposição estatística fundamental é a de que quando uma quantidade é normalmente distribuída com variação a 2σ, então a média de uma amostra aleatória <em>n</em> de tais quantidades é normalmente distribuída com variação 2σ/<em>n</em>. Tal permite testar hipóteses sobre o valor da média da população de onde foi extraída a amostra.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> Se conhecermos a variância de uma população, então podemos calcular a variação da média de uma amostra aleatória de qualquer dimensão e, assim, testar se esta média difere significativamente de qualquer valor fixo. Se a diferença é muitas vezes maior do que o erro padrão, tal resultado tomar-se-á como significativo, e podemos decidir rejeitar a hipótese de que a média da população é igual a esse valor fixo (quando se testa a hipótese nula, convencionalmente esse valor é 0) e é uma convenção conveniente tomar o dobro do erro padrão como o limite aceitável de afastamento do ponto médio para a não rejeição de <span class="math inline">\(H_{0}\)</span>.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> No exemplo em apreço temos duas amostras (o grupo experimental e o de controlo) mas podemos tomar a diferença entre as amostras como hipótese nula porque o erro padrão de uma diferença entre médias (Δ = 0) também segue uma distribuição normal.</p>
+<p>A hipótese nula seria assim a de que não existia diferença entre as médias das populações de onde foram extraídas as amostras experimental e de controlo, ou seja, que as populações eram idênticas ou, dizendo de outro modo, que foram extraídas da mesma população. Na verdade, em desvio da normal reduzida, o resultado obtido na diferença entre as duas amostras foi Δ = 2.75.</p>
+<p>Consideremos a Figura 29. Reparemos que, se a hipótese nula for verdadeira, podemos estimar a função de verossimilhança para a diferença média obtida entre as amostras (Δ = 2.75).<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> e a probabilidade de obter essa diferença ou uma maior (assumindo que <span class="math inline">\(H_{0}\)</span> é verdadeira). No nosso caso, a diferença média entre os grupos na normal reduzida é 2.75 e a probabilidade acumulada é de .03. Como essa probabilidade é muito pequena, deveríamos, segundo Fisher (1925) rejeitar, <span class="math inline">\(H_{0}\)</span>. A probabilidade de .05 foi usada por Fisher como nível de significância e continua a ser usada convencionalmente. Reparemos que, para Fisher, o importante do teste de hipótese era a estimação da função de verossimilhança e da probabilidade acumulada de uma dada diferença entre grupos, assumindo-se a validade de <span class="math inline">\(H_{0}\)</span>. Este é um método verdadeiramente flexível, não exige especificações de parâmetros que acabam muitas vezes por ser arbitrários ou prematuros, mas será informativo apenas numa rede de experimentos que especifiquem cada vez melhor as condições experimentais dos grupos em teste. A cada momento, só nos permite saber quão improvável é que a(s) diferença(s) obtidas resultem de erro de amostragem e que as amostras pertençam à mesma distribuição.</p>
+<p><strong>Figura 29</strong></p>
+<p><em>Hipótese Nula: Diferença Entre Médias (</em>µ<em>Controlo =</em> µ<em>Experimental,</em> Δ <em>= 0). Diferença Obtida = 2.75, a Probabilidade de se Obter Essa Diferença ou Uma Mais Extrema é 0.03</em></p>
+<p><img src="images/ch5/figura29.png" class="img-fluid" style="width:65.0%"></p>
+<p>Para Neyman &amp; Pearson 1928; 1933), a questão põe-se de modo diferente. Pareceu-lhes pouco razoável só se lidar com o potencial erro cometido quando se rejeita <span class="math inline">\(H_{0}\)</span> e não se levar em consideração os erros potenciais que se podem cometer quando se não rejeita <span class="math inline">\(H_{0}\)</span>. Assim, Neyman e Pearson propuseram que <span class="math inline">\(H_{0}\)</span> fosse testada por comparação com outra hipótese (<span class="math inline">\(H_{1}\)</span>). Assim sendo, o testador de hipótese encontra-se numa situação conhecida:</p>
+<p><img src="images/ch5/tabela-h0-h1.png" class="img-fluid" style="width:50.0%"></p>
+<p>Reparemos que para podermos estimar Erros de Tipo II temos necessariamente de especificar a diferença correspondente a <span class="math inline">\(H_{1}\)</span> (partindo do princípio que a distribuição de respostas dos grupos de controlo e experimental seguem uma distribuição normal de variância igual). Imaginemos então as nossas hipóteses em teste seriam (ver também Figura 30):</p>
+<p><span class="math inline">\(H_{0}\)</span> = µ<sub>experimental</sub> = µ<sub>controlo</sub>, ou seja, Δ = 0 e</p>
+<p><span class="math inline">\(H_{1}\)</span> = µ<sub>experimental</sub> - µ<sub>controlo</sub> = 3, ou seja, Δ = 3</p>
+<p><strong>Figura 30</strong></p>
+<p><em>Distribuição de Probabilidades da H e</em> <span class="math inline">\(H_{1}\)</span></p>
+<p><img src="images/ch5/figura30.png" class="img-fluid" style="width:64.0%"></p>
+<p>Segundo Neyman e Pearson (1933) nesta situação, deveríamos tomar uma das hipóteses como principal e determinar o nível máximo de erros que estamos dispostos a cometer usando a função de verossimilhança da normal, calculando o ponto que ocupa na curva de <span class="math inline">\(H_{0}\)</span> (L0). Lembremo-nos de que em teoria de deteção de sinais, os erros de tipo I são falsos alarmes. Portanto, tal como na teoria de deteção de sinais, selecionamos um critério pelo limite dos falsos alarmes ou erros de tipo I que estamos dispostos a cometer e depois vamos encontrar o ponto da distribuição <span class="math inline">\(H_{1}\)</span> que coincida com o critério (o ponto de maior probabilidade acumulada de <span class="math inline">\(H_{1}\)</span>). Esse ponto é obtido pela função de verossimilhança de <span class="math inline">\(H_{1}\)</span> (L1). A escolha do ponto que na distribuição <span class="math inline">\(H_{0}\)</span> corresponde à probabilidade acumulada fixada por nós e que na distribuição <span class="math inline">\(H_{1}\)</span> tem a mesma abscissa (valor do eixo do x), corresponde ao famoso lema de Neyman e Pearson (1933) – fixando os erros de tipo I, o teste uniformemente mais potente é aquele que maximizar a potência de teste (aceitar <span class="math inline">\(H_{1}\)</span> sempre que <span class="math inline">\(H_{1}\)</span> for verdadeiro). Dizendo de outro modo, temos de dividir o espaço de teste de hipótese em duas regiões, uma que leva à aceitação de <span class="math inline">\(H_{0}\)</span> e outra que leva à aceitação de <span class="math inline">\(H_{1}\)</span>, e fazêmo-lo a partir do ponto que corresponde ao quociente de verossimilhança: ɑ f(L0/L1). Um resultado obtido à direita deste ponto leva à rejeição de <span class="math inline">\(H_{0}\)</span> e à aceitação de <span class="math inline">\(H_{1}\)</span>; à esquerda, leva à aceitação de <span class="math inline">\(H_{0}\)</span> e rejeição de <span class="math inline">\(H_{1}\)</span>. Uma forma interessante de vermos este problema, é usando uma curva ROC:</p>
+<p><img src="images/ch5/roc-1.png" class="img-fluid" style="width:54.0%"></p>
+<p>Suponhamos que estávamos a comparar o desempenho de um grupo de controlo (sem a manipulação x) e um grupo experimental (sujeito à manipulação x), ambos com 10 participantes. Estabelecíamos o nível de significância do teste em α = .05 e obtínhamos um <em>t</em>(18) = 5.57, <em>p</em> &lt; .001. Poderíamos mapear os resultados desse estudo numa curva ROC. Reparemos que <em>d</em>’ ou a área sob a curva (AUC) correspondem à magnitude do efeito<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a>, a proporção de falsos alarmes (FA) aos erros de Tipo I e os acertos (Hits) à potência de teste (1-β). Na curva ROC que possui o valor de ɑ no eixo das abcissas (eixo) que correspondeu aos falsos alarmes do nosso estudo, ou seja FA = .05. Seguidamente, poderíamos ver qual a correspondência nas ordenadas para obtermos a potência de teste (Hits), nesse caso, Hits = .80. Esse ponto corresponde ao quociente de verossimilhança nesse critério (Green &amp; Swets, 1966) e ao teste uniformemente mais potente ao nível deste critério, segundo o lema de Neyman e Pearson (1933).<a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a> No nosso caso, queremos decidir se aceitamos <span class="math inline">\(H_{0}\)</span> ou <span class="math inline">\(H_{1}\)</span>. Sabemos que o critério foi fixado em .05 (FA = .05, <em>z</em> = 1.65) e que a distância entre as médias das distribuições é de <em>d</em>´=2.56 e a AUC = .96.<a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a>. Considerando que o <em>d</em>’ mínimo para rejeitar <span class="math inline">\(H_{0}\)</span> a nível de α &lt; .05 seria de <em>d</em>’=.48<a href="#fn12" class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a>, então rejeitaríamos <span class="math inline">\(H_{0}\)</span>.</p>
+<p>Repararemos que, no teste de hipótese, limitamo-nos a verificar se FA &lt; .05 segundo a abordagem de Fisher. Mas imaginemos um caso em que os FA = .049 e que, nesse ponto, os acertos eram também de .049. Faria sentido rejeitar <span class="math inline">\(H_{0}\)</span> e não rejeitar <span class="math inline">\(H_{1}\)</span> quando a curva ROC corresponde à diagonal do desempenho aleatório e as distribuições de ruído e ruído+sinal coincidem (<em>d</em>’ = 0)? Por aqui se verifica um problema paradoxal do teste da hipótese nula segundo Fisher.</p>
+<p>Segundo a abordagem de Neyman e Pearson o problema é evitado quando garantimos um dado nível de potência de teste ou, pelo menos, quando a potência de teste é muito superior ao nível de α. Mas contemplemos outra veza mesma ROC, agora com 3 pontos assinalados: primeiro, o ponto correspondente ao nosso estudo e assinalado anteriormente (FA = .05, Hits = .80), mas também outro ponto à esquerda em baixo (FA = .01, Hits = .56) e à direita, em cima (FA = .17, Hits = .94), correspondendo a dois outros estudos. Os três pontos pertencem à mesma ROC (que como sabemos é uma curva de isosensibilidade) e, portanto, correspondem ao mesmo <em>d</em>’ e à mesma AUC (<em>d</em>´= 2.56 e AUC = .96). Apesar de outros pontos da ROC apresentarem diferentes proporções de Acertos (e Falsos Alarmes), o que interessa para o teste de hipótese é ponto de curva que corresponde a FA = .05 e aqui o nível de acertos é .80. Portanto a curva ROC obedece às exigências do teste e como <em>d</em>´= 2.56 tem uma probabilidade de <em>p</em> = .005 (AUC), rejeitaríamos a hipótese nula. Este processo corresponde à teoria de teste de Fisher.</p>
+<p><img src="images/ch5/roc-2.png" class="img-fluid" style="width:51.0%"></p>
+<p>Mas suponhamos que o nosso estudo gera uma ROC correspondente a <em>d</em>’= .05.</p>
+<p><img src="images/ch5/roc-3.png" class="img-fluid" style="width:55.0%"></p>
+<p>Neste caso, com FA = .05, a proporção de Hits era de .13 e a <em>d</em>’ tinha uma probabilidade de .64 (AUC). Neste caso, aceitaríamos <span class="math inline">\(H_{0}\)</span>. Mas reparem como a potência de teste é baixa (Hits = .13 para FA = .05). Segundo a teoria de teste, deveríamos aumentar o tamanho da amostra até garantir H = .80. Reparem que o <em>d</em>’ é um índice padronizado, que compara acertos e falsos alarmes em unidades de desvio-padrão. Os índices padronizados não dependem, mas com a agregação de várias observações independentes e pertencentes à mesma distribuição, o caso é diferente. Assim, o <em>d</em>’conjunto ou <em>d</em>’<em>n</em> +<em>e</em> função de √<em>n</em>, ou seja, <em>d</em>’conj = √<em>n</em> <em>d</em>’. Assim, podemos aumentar a potência de teste (proporção de Hits a FA=.05) até .80 agregando novas observações e calculando o <em>d</em>’conj. Abaixo, vemos uma figura que representa uma curva ROC relativa a vários <em>d</em>’conj resultantes da agregação de observações independentes.</p>
+<p><img src="images/ch5/roc-4.png" class="img-fluid" style="width:66.0%"></p>
+<p>Voltando à comparação com a teoria de teste de Newman-Pearson, reparemos que os erros de Tipo II e a potência de teste dependem da magnitude do efeito (distância entre as médias das distribuições <span class="math inline">\(H_{0}\)</span> e <span class="math inline">\(H_{1}\)</span>), do nível ɑ fixado e da dimensão da amostra. Neste caso, fixámos ɑ, hipotetizámos uma dada magnitude do efeito (a magnitude do efeito é pressuposta, não manipulada) e agregámos os dados relativos às duas amostras que recolhemos. Mas se determinarmos a dimensão da amostra, podemos fixar simultaneamente <em>a priori</em> ɑ e β (por exemplo, em .05 e .20, com potência de teste de 1-β de .80) e determinar a dimensão necessária da amostra para cumprir estes níveis de erro para uma dada magnitude do efeito. Tal é possível porque as amostras pequenas sobrestimam a variância da população por um valor <em>n</em> / <em>n</em> - 1. Por isso, quanto menores as amostras, maior a sua variabilidade.</p>
+<p>A Figura 31 mostra precisamente que mesmo que a diferença entre as médias de duas amostras se mantenha constante, o seu grau de sobreposição diminui em função da variância das distribuições.</p>
+<p><strong>Figura 31</strong></p>
+<p><em>Relação entre Variância e Sobreposição das Distribuições</em></p>
+<p><img src="images/ch5/figura31.png" class="img-fluid" style="width:79.0%"></p>
+<p>Como vimos, o teste de hipótese segundo Neyman e Pearson (1933) segue os mesmos princípios dos outros problemas de deteção de sinais que discutimos. Face a um episódio potencialmente informativo (no caso, por exemplo, a diferença entre as médias de dois grupos, um de controlo e um experimental), temos de decidir tomá-lo como instância de uma de duas populações. Sabemos que as duas distribuições têm valores médios diferentes e que existe variabilidade à volta desses valores médios (e assumimos frequentemente que esses valores se distribuem normalmente e que as duas distribuições possuem igual variância). A dificuldade é que as duas distribuições se sobrepõem e, por isso, é impossível evitar o risco (cometer erros com uma certa probabilidade). No caso do teste de hipótese isto é ainda mais grave porque não temos ninguém (Deus talvez?) a quem pedir feedback - não temos um emissor que sabe que sinais enviou ou um experimentador de memória que sabe quais foram as palavras que apresentou. Resta então aos testadores de hipóteses, fixarem os erros de tipo I e de tipo II no mais baixo possível, levando em consideração, se possível, os custos relativos de cada tipo de erro ou de aumentar a amostra. Em abordagens Neyman-Pearson contemporâneas (Cohen, 1988), no cálculo da potência de teste utiliza-se o parâmetro de não-centralidade<a href="#fn13" class="footnote-ref" id="fnref13" role="doc-noteref"><sup>13</sup></a> e ∂ é equivalente a <em>d</em>’conj, no caso normal de igual variância, e também varia com √<em>n</em>, do mesmo modo que <em>d</em>’conj. Em ambos os casos, aumentar não modifica a magnitude do efeito ou <em>d</em>’ padronizado, apenas afeta a incerteza associada à tomada de decisão a partir de α e β ou a partir dos mínimos de acertos e falsos alarmes requeridos.<a href="#fn14" class="footnote-ref" id="fnref14" role="doc-noteref"><sup>14</sup></a></p>
+<p>Até agora discutimos apenas as perspetivas de Fisher e de Neyman e Pearson sobre a teoria estatística de teste. Falta-nos incluir nesta discussão a perspetiva Bayesiana. A perspetiva Bayesiana de teste estatístico é baseada na aplicação do teorema de Bayes ao problema de teste estatístico de hipótese.</p>
+<p>Se pensarmos no teste da hipótese nula, ao invés de rejeitar ou não <span class="math inline">\(H_{0}\)</span> (e <span class="math inline">\(H_{1}\)</span>), a perspetiva bayesiana pretende atualizar as probabilidades de <span class="math inline">\(H_{0}\)</span> e <span class="math inline">\(H_{1}\)</span> em função dos resultados de um dado experimento em que a probabilidade de um determinado resultado D poderia ser estimada partindo do princípio de que <span class="math inline">\(H_{0}\)</span> é verdadeira e partindo do princípio de que <span class="math inline">\(H_{1}\)</span> é verdadeira. Quer dizer, queremos estimar as probabilidades posteriores, P(H/D) e P(<span class="math inline">\(H_{1}\)</span>/D), a partir das probabilidades prévias, P(<span class="math inline">\(H_{0}\)</span>) e P(<span class="math inline">\(H_{1}\)</span>) e P(<span class="math inline">\(H_{0}\)</span>/D) e P(<span class="math inline">\(H_{0}\)</span>/D). Sabendo que, tipicamente, fixamos o nível α a .05, sabemos que a probabilidade de cometermos um erro quando rejeitamos <span class="math inline">\(H_{0}\)</span>, ou seja <span class="math inline">\(H_{0}\)</span> quando um resultado D<sub>r</sub> ocorre, tal que P(D/<span class="math inline">\(H_{0}\)</span>) ≤ .05 corresponde no máximo a .05. E se fixarmos a potência de teste a 1-β ≥ .80, sabemos que quando ocorre D<sub>r</sub>, tal que P(D/<span class="math inline">\(H_{0}\)</span>) ≤ .05, a probabilidade de mínima de corroborarmos <span class="math inline">\(H_{1}\)</span> é de P(D/<span class="math inline">\(H_{1}\)</span>) ≥.80. O inverso aconteceria se o resultado do teste fosse D<sub>nr</sub> ou seja, P(D<sub>nr</sub>) ≥.95 e P(D<sub>nr</sub>/<span class="math inline">\(H_{1}\)</span>) ≤.20 (para facilitar o argumento, vou-me referir aos limites das probabilidades condicionais: .05 e .80, .95 e .20.</p>
+<p>Assim, se quisessemos saber como atualizamos, por exemplo, <span class="math inline">\(H_{1}\)</span> após a ocorrência de D, assumindo que P(D/<span class="math inline">\(H_{0}\)</span>) + P(D/<span class="math inline">\(H_{1}\)</span>) = 1 (ou seja, que <span class="math inline">\(H_{0}\)</span> e <span class="math inline">\(H_{1}\)</span> são complementares), o teorema de Bayes dar-nos-ia:</p>
+<div class="centro">
+<p>P(<span class="math inline">\(H_{1}\)</span>/D) = <span class="math inline">\(\frac{P(H1/D)*P(H)}{P(H0/D) + P(H1/D)}\)</span></p>
+</div>
+<p>Mas é mais fácil perceber a situação em quocientes (Odds):</p>
+<div class="centro">
+<p><span class="math inline">\(\frac{P(H1/D)}{P(H0/D)}\ \)</span>=<span class="math inline">\(\ \frac{P(D/H1)}{P(D/H0)}\ \)</span> x <span class="math inline">\(\frac{P(H1)}{P(H0)}\)</span></p>
+</div>
+<p>Se ocorrer D<sub>r</sub> (o resultado correspondente a uma estatística de teste que com um <em>p</em> &lt; .05), então com α = .05 e 1 – β = .80 e partindo de probabilidades prévias não informativas (ou do chamado princípio de indiferença, Keynes, 1921), P(<span class="math inline">\(H_{0}\)</span>) = P(<span class="math inline">\(H_{1}\)</span>):</p>
+<div class="centro">
+<p><span class="math inline">\(\frac{P(H1/Dr)}{P(H0/Dr)}\ \)</span>=<span class="math inline">\(\ \frac{P(.8)}{P(.05)}\ \)</span> x <span class="math inline">\(\frac{P(.5)}{P(.5)}\)</span> = 16</p>
+</div>
+<p>Querendo isto dizer que, após a ocorrência de D<sub>r</sub>, <span class="math inline">\(H_{1}\)</span> torna-se 16 vezes mais provável do que <em>H</em><sub>0</sub>.</p>
+<p>Mas, se ocorrer D<sub>nr</sub> (o resultado correspondente a uma estatística de teste que com um p &gt; .05), então, com α = .05 e 1 – β = .80 e partindo de probabilidades prévias não informativas, P(<span class="math inline">\(H_{0}\)</span>) = P(<span class="math inline">\(H_{1}\)</span>):</p>
+<div class="centro">
+<p><span class="math inline">\(\frac{P(H1/Dnr)}{P(H0/Dnr)}\ \)</span>=<span class="math inline">\(\ \frac{P(.2)}{P(.95)}\ \)</span> x <span class="math inline">\(\frac{P(.5)}{P(.5)}\)</span> = .21</p>
+</div>
+<p>Querendo isto dizer que, após a ocorrência de D<sub>nr</sub>, <span class="math inline">\(H_{1}\)</span> torna-se aproximadamente 5 vezes menos provável do que <em>H</em>0.</p>
+<p>Reparemos que se abandonássemos o princípio da indiferença e estimássemos, por exemplo, que existem muito menos hipóteses causais ou não-aleatórias verdadeiras do que aleatórias (ver Clayton, 2021), de modo que à partida <span class="math inline">\(H_{0}\)</span> seria mais provável do que <span class="math inline">\(H_{1}\)</span>, por exemplo, 10 vezes mais, teríamos no caso de ocorrência de D:</p>
+<div class="centro">
+<p><span class="math inline">\(\frac{P(H1/Dr)}{P(H0/Dr)}\ \)</span>=<span class="math inline">\(\ \frac{P(.8)}{P(.05)}\ \)</span> x <span class="math inline">\(\frac{P(.1)}{P(.9)}\)</span> = 1.78</p>
+</div>
+<p>Querendo isto dizer que, agora, após a ocorrência de D<sub>r</sub>, <span class="math inline">\(H_{1}\)</span> torna-se aproximadamente 2 vezes mais provável do que HO. Ou no caso de ocorrência de D<sub>nr</sub>:</p>
+<div class="centro">
+<p><span class="math inline">\(\frac{P(H1/Dnr)}{P(H0/Dnr)}\ \)</span>=<span class="math inline">\(\ \frac{P(.2)}{P(.95)}\ \)</span> x <span class="math inline">\(\frac{P(.1)}{P(.9)}\)</span> = .02</p>
+</div>
+<p>Querendo isto dizer que, agora, após a ocorrência de D<sub>r</sub>, <span class="math inline">\(H_{1}\)</span> torna-se 50 vezes menos provável do que <em>H</em><sub>O</sub>.</p>
+<p>Como já explicamos acima, a perspetiva bayesiana admite perfeitamente diferenças nas probabilidades prévias e não o encara como uma especial dificuldade. O que é importante compreender é que o processo bayesiano é um processo de estimação e atualização em função dos novos dados e que probabilidades prévias divergentes tendem a convergir ao longo do processo de atualização dessas probabilidades prévias em probabilidades posteriores, desde que as diferentes estimativas sejam atualizadas em função dos dados pela mesma regra (isto é, o teorema de Bayes).</p>
+<p>Seja como for, o problema da divergência das probabilidades prévias tem sido abordado incorporando conhecimentos prévios, como meta-análises ou dados piloto, para fundamentar a estimativa das probabilidades prévias e obter estimativas mais robustas, precisas e mais consensuais, especialmente em estudos com amostras de dimensões limitadas (Gerß &amp; Vonthein, 2025).</p>
+</section>
+<section id="sec-5-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-5-3">5.3 A Comparação Entre As Perspetivas de Neyman &amp; Pearson e Bayesiana na Análise de um Estudo Hipotético</h3>
+<section id="sec-5-os-pressupostos-dos-testes-parametricos" class="level4">
+<h4 class="anchored" data-anchor-id="sec-5-os-pressupostos-dos-testes-parametricos">Os Pressupostos dos Testes Paramétricos</h4>
+<p>Segundo a perspetiva de Neyman-Pearson, planeamos um estudo da seguinte forma (ver Figuras 32a, 32b e 32c):</p>
+<ol type="1">
+<li><p>Pressupor que <span class="math inline">\(H_{0}\)</span> é verdadeira: <em>M</em>1 = <em>M</em>2</p></li>
+<li><p>Selecionar uma probabilidade máxima de erros na rejeição de <span class="math inline">\(H_{0}\)</span> (habitualmente, <em>p</em> = .05)</p></li>
+<li><p>Estimar a magnitude esperada do efeito (habitualmente apenas classificando o efeito como pequeno, médio ou grande e usar os valores convencionais correspondentes)</p></li>
+<li><p>Selecionar a potência de teste a partir de uma distribuição <em>t</em> não-central (habitualmente, <em>p</em> = .80)</p></li>
+<li><p>Verificar a dimensão da amostra necessária a partir do nível de significância, magnitude do efeito e da potência de teste desejada.</p></li>
+<li><p>Calcular a estatística do teste.</p></li>
+<li><p>Se o valor da estatística (por exemplo, teste <em>t</em>) pertencer à região crítica definida pelo nível de significância, rejeitar a hipótese nula. Caso contrário, não rejeitar a hipótese nula.</p></li>
+</ol>
+<p><strong>Figura 32a</strong></p>
+<p><em>Planeamento de um Estudo Segundo a Perspetiva de Neyman e Pearson</em></p>
+<p><img src="images/ch5/figura32a.png" class="img-fluid" style="width:58.0%"></p>
+<p><strong>Figura 32b</strong></p>
+<p><em>Planeamento de um Estudo segundo a Perspetiva de Neyman e Pearson (Comparar</em> <span class="math inline">\(H_{0}\)</span> <em>com</em> <span class="math inline">\(H_{1}\)</span> <em>em Dois Casos com Diferente Variabilidade (v = 1 vs.&nbsp;v = 4). A Distribuição de</em> <span class="math inline">\(H_{0}\)</span> <em>é uma Distribuição t central (µ=0), Enquanto a Distribuição</em> <span class="math inline">\(H_{1}\)</span> <em>é t não-central (Porque µ&gt;0).</em></p>
+<p><img src="images/ch5/figura32b.png" class="img-fluid" style="width:61.0%"></p>
+<p><strong>Figura 32c</strong></p>
+<p><em>Identificar o Valor Crítico Correspondente ao Nível de Significância Pretendido e aos Graus de Liberdade Usados. Se a Estatística do Teste &gt; Valor Crítico, Então Rejeitamos</em> <span class="math inline">\(H_{0}\)</span> <em>e Reportamos Apenas a Decisão. Se a Estatística do Teste &lt; Valor Crítico, Então Não Rejeitamos</em> <span class="math inline">\(H_{0}\)</span> <em>e Reportamos Apenas a Decisão.</em><a href="#fn15" class="footnote-ref" id="fnref15" role="doc-noteref"><sup>15</sup></a></p>
+<p><img src="images/ch5/figura32c.png" class="img-fluid" style="width:72.0%"></p>
+<p>Já segundo a perspetiva bayesiana, planeamos um estudo da seguinte forma (ver Figuras 32a, 32b e 32c).</p>
+<div class="recuo">
+<ol type="1">
+<li><p>Identificar 2 hipóteses alternativas: <span class="math inline">\(H_{0}\)</span> = (<em>M</em>1 = <em>M</em>2) versus <span class="math inline">\(H_{1}\)</span> = (<em>M</em>1 &gt; <em>M</em>2).</p></li>
+<li><p>Estimar a magnitude do efeito (<em>M</em>1 - <em>M</em>2, se <span class="math inline">\(H_{1}\)</span>).</p></li>
+<li><p>Estimar P(D=0/<span class="math inline">\(H_{0}\)</span>) e P(D&gt;0/<span class="math inline">\(H_{0}\)</span>) a partir da distribuição central de <em>t</em> e P(D=0/<span class="math inline">\(H_{1}\)</span>) e P(D&gt;0/<span class="math inline">\(H_{1}\)</span>) a partir da distribuição não-central de <em>t</em> (a partir dos graus de liberdade e da magnitude do efeito).</p></li>
+<li><p>Estimar as probabilidades prévias (<em>default</em> ou informativas)</p></li>
+<li><p>Calcular os Fator de Bayes (BF - Bayes Factors)</p></li>
+<li><p>Atualizar a probabilidade das hipóteses em função das probabilidades condicionais dos dados obtidos.</p></li>
+</ol>
+</div>
+<p><strong>Figura 33a</strong></p>
+<p><em>Esquema de Classificação da Evidência Obtida no Experimento a Partir dos Fator de Bayes</em>.</p>
+<p><img src="images/ch5/figura33a.png" class="img-fluid" style="width:48.0%"></p>
+<p><strong>Figura 33b</strong></p>
+<p><em>Fator de Bayes (em Odds), π0 e π1 são as Probabilidades Prévias de</em> <span class="math inline">\(H_{0}\)</span> <em>e</em> <span class="math inline">\(H_{1}\)</span><em>. BF10 e BF01 Designam a Construção do Quociente (Odds), tal que o Primeiro Número Corresponde à Hipótese no Numerador e o Segundo Corresponde à Hipótese no Denominador. As Probabilidades Condicionais São Calculadas a Partir das Funções Cumulativas de Densidade das Distribuições t-centrais e t-não-centrais.</em></p>
+<p><img src="images/ch5/figura33b.png" class="img-fluid" style="width:72.0%"></p>
+</section>
+<section id="sec-5-a-questao-das-probabilidades-previas-seg" class="level4">
+<h4 class="anchored" data-anchor-id="sec-5-a-questao-das-probabilidades-previas-seg">A Questão Das Probabilidades Prévias Segundo As Duas Abordagens</h4>
+<p>A questão mais espinhosa da abordagem bayesiana é a escolha das probabilidades prévias que, como já vimos, podem ter um impacto enorme na estimativa das probabilidades finais. A opção pelo princípio da indiferença em que estimamos a <span class="math inline">\(H_{0}\)</span> e <span class="math inline">\(H_{1}\)</span> com iguais probabilidades de partida é muito discutível e leva a resultados inconsistentes. O problema é que o princípio da indiferença afirma que, na ausência de informação, todos os valores possíveis devem receber a mesma probabilidade. Por exemplo, se um parâmetro θ está em ℝ, poderíamos escolher probabilidades prévias iguais para todas as hipóteses:</p>
+<p><span class="math display">\[p(\theta) \propto \text{constante}
+\]</span></p>
+<p>Se, por exemplo, θ tem probabilidades prévias uniformes → <span class="math inline">\(p(\theta) = const\)</span> mas se φ = log(θ), então as probabilidades prévias em φ deixam de ser uniformes. Mas os dois parâmetros θ e φ = log(θ) são o mesmo parâmetro porque definem a mesma variável; apenas se modificou a escala em que o parâmetro é descrito. Isso cria uma inconsistência lógica: a ignorância não deveria depender da escala em que se descreve o parâmetro.</p>
+<p>O caso agrava-se quando passamos a outro problema clássico do princípio da indiferença, descrito por Keynes no seguinte exemplo: “Não tendo nós qualquer informação sobre a área ou a população dos vários países do mundo, uma pessoa é tão provável ser habitante da Grã-Bretanha como de França, não existindo razão para preferir uma alternativa à outra. É também tão provável que seja habitante da Irlanda como de França. E, pelo mesmo princípio, é tão provável que seja habitante das Ilhas Britânicas como de França mas estas conclusões são claramente inconsistentes. Para os nossos dois primeiros as proposições juntas levam à conclusão de que ele tem o dobro da probabilidade de ser habitante das Ilhas Britânicas do que de França” (Keynes, 1921, pp.&nbsp;47-48).</p>
+<p>Pior, vários autores (e.g., Clayton, 2021; Colquhoun, 2014; Ioannidis, 2005) defendem que em muitos contextos científicos a probabilidade prévia da hipótese alternativa (<span class="math inline">\(H_{1}\)</span>) é inferior a 0,50, isto é, que a hipótese nula (<span class="math inline">\(H_{0}\)</span>) é mais provável à partida. Ioannidis (2005) argumenta que a maioria das hipóteses testadas na investigação científica é especulativa e, portanto, falsa. Os investigadores exploram muitas possibilidades, mas apenas uma pequena fração corresponde a efeitos reais. Como resultado, a probabilidade prévia de <span class="math inline">\(H_{1}\)</span> é frequentemente baixa, enquanto a probabilidade de <span class="math inline">\(H_{0}\)</span> é superior a 0,50. Ioannidis (2005) sugere que, mesmo quando um resultado é estatisticamente significativo (por exemplo, <em>p</em> &lt; .05), a probabilidade desse resultado ser verdadeiro pode ser limitada se a probabilidade prévia de <span class="math inline">\(H_{1}\)</span> for baixa. Esta estrutura ajuda a explicar por que razão muitos resultados publicados não se replicam. Colquhoun (2014; 2016) desenvolve este argumento analisando o chamado “risco de falso positivo”, isto é, a probabilidade de a hipótese nula ser verdadeira, apesar de um resultado significativo. Colquhoun defende que valores de <em>p</em> convencionais, como <em>p</em> = .05, frequentemente correspondem a uma probabilidade substancial de erro, especialmente quando a probabilidade prévia de <span class="math inline">\(H_{1}\)</span> é inferior a 0,50. O seu argumento central é que muitos dos efeitos testados são implausíveis à partida, pelo que <span class="math inline">\(H_{0}\)</span> deve frequentemente ser considerada mais provável do que <span class="math inline">\(H_{1}\)</span> antes de observar os dados.</p>
+<p>Reparemos que, se estes argumentos representam um problema para a estimativa de probabilidades prévias seguindo o princípio da indiferença [P(<span class="math inline">\(H_{0}\)</span>)=P(<span class="math inline">\(H_{1}\)</span>)], pode considerar-se que, para a perspetiva do teste da hipótese nula ou de Neyman-Pearson, representam ainda um maior desafio porque tais perspetivas não contemplam sequer a possibilidade de considerar probabilidades prévias. Dizendo, de outro modo, não contemplam a possibilidade de usar base-rates.<a href="#fn16" class="footnote-ref" id="fnref16" role="doc-noteref"><sup>16</sup></a></p>
+<p>Para os bayesianos, as probabilidades de partida devem, sempre que possível, ser baseadas em dados empíricos anteriores ou, pelo menos, em bons argumentos. Estas probabilidades de partida são consideradas informativas. Mas quando não possuímos os conhecimentos para utilizar probabilidades de partida informativas, temos de recorrer às chamadas probabilidades de partida por defeito (<em>default</em>) ou convencionais. Neste caso, o que se pretende é que essas probabilidades convencionais condicionem o menos possível o processo de atualização de probabilidades das hipóteses a partir da evidência que se vai adquirindo. Existem várias propostas para a especificação destas probabilidades. Iremos aqui discutir as duas mais populares: a de Jeffreys que é a proposta clássica e a proposta baseada na distribuição de Cauchy, a mais popular no software estatístico.</p>
+</section>
+<section id="sec-5-probabilidades-previas-jeffreys" class="level4">
+<h4 class="anchored" data-anchor-id="sec-5-probabilidades-previas-jeffreys">- As probabilidades prévias (não-informativas) de Jeffreys (1939).</h4>
+<p>As probabilidades prévias de Jeffreys remetem-nos para uma distribuição prévia não informativa para qualquer espaço definido por parâmetros.<a href="#fn17" class="footnote-ref" id="fnref17" role="doc-noteref"><sup>17</sup></a> As probabilidades prévias de Jeffreys são definidas como:</p>
+<p><span class="math display">\[p(\theta) \propto \sqrt{I(\theta)}
+\]</span></p>
+<p>Onde a informação de Fisher é <span class="math inline">\(I(\theta)\)</span>. A informação de Fisher é uma forma de medir a quantidade de <a href="https://en.wikipedia.org/wiki/Information">informação</a> que uma <a href="https://en.wikipedia.org/wiki/Random_variable">variável aleatória</a>&nbsp;observável X transporta sobre um parâmetro desconhecido <em>θ</em> de uma distribuição que modela X. Formalmente, é o <a href="https://en.wikipedia.org/wiki/Expected_value">valor esperado</a> da <a href="https://en.wikipedia.org/wiki/Observed_information">informação observada</a> relativa à variável aleatória X. A informação de Fisher pode ser usada como medida <a href="https://en.wikipedia.org/wiki/Relative_entropy">da entropia relativa</a> (<a href="https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence">divergência de Kullback–Leibler</a>).<a href="#fn18" class="footnote-ref" id="fnref18" role="doc-noteref"><sup>18</sup></a> A sua vantagem principal é a invariância relativamente à reparametrização.</p>
+<p>Se mudarmos a escalonamento de uma variável <span class="math inline">\(\theta\)</span> tal que <span class="math inline">\(\phi = f(\theta)\)</span> as probabilidades de partida mantêm-se constantes. Isso significa que a inferência não depende da escolha arbitrária da parametrização e, como medida de entropia relativa, pode considerar-se como uma definição objetiva de ignorância com um efeito mínimo na atualização de probabilidades.</p>
+<p>Para percebermos a forma como funcionam as probabilidades prévias de Jeffreys no teorema de Bayes, é talvez mais fácil pensar essas probabilidades como uma medida de entropia relativa. A entropia mede o grau de incerteza sobre que acontecimento se irá verificar de entre uma gama de acontecimentos possíveis. A entropia <em>relativa</em> (divergência de Kullback–Leibler) mede a diferença entre a incerteza sobre qual de duas distribuições se aplica antes de se receber qualquer informação e depois de se ter recebido alguma informação - quanto mais próximas forem as duas distribuições, menor é a redução da entropia (quer dizer a mesma informação é mais informativa quanto mais as duas distribuições diferirem, por exemplo, no parâmetro da tendência central). Assim, as probabilidades de partida de Jeffreys têm mais impacto nas probabilidades posteriores quando as tendências centrais das distribuições das hipóteses em teste estão mais distantes do que quando estão mais próximas.</p>
+<p>No entanto, se usarmos simplesmente: <span class="math inline">\(p(\mu) \propto 1\)</span> sob <span class="math inline">\(H_{1}\)</span>, a função pode ser imprópria (quer dizer, não é uma distribuição válida de probabilidades) e o Fator de Bayes pode ficar indefinido (problema clássico de Lindley, ver à frente). Por isso, Jeffreys (1939) propôs a utilização da magnitude padronizada do efeito (conhecida atualmente como <em>d</em> de Cohen):</p>
+<p><span class="math display">\[\delta = \frac{\mu}{\sigma}
+\]</span></p>
+</section>
+<section id="sec-5-probabilidades-previas-cauchy" class="level4">
+<h4 class="anchored" data-anchor-id="sec-5-probabilidades-previas-cauchy">- As Probabilidades Prévias (Não-Informativas) de Cauchy</h4>
+<p>Ora, em muitos casos<a href="#fn19" class="footnote-ref" id="fnref19" role="doc-noteref"><sup>19</sup></a>, quando padronizamos (ou normalizamos) <span class="math inline">\(\theta\)</span> em</p>
+<p><span class="math display">\[p(\theta) \propto \sqrt{I(\theta)}
+\]</span>a informação de Fisher (isto é, as propriedades prévias de Jeffreys) torna-se em:</p>
+<p><span class="math display">\[p(\theta) \propto \frac{1}{1 + \theta^{2}}\]</span> que é exatamente uma distribuição de Cauchy (0,1). Os parâmetros da distribuição (designados entre parênteses na frase anterior) são a localização (parâmetro θ) que determina onde o pico (ou centro) da distribuição se encontra no eixo x (no caso, 0) e a escala que mede a dispersão (parâmetro <em>r</em>) a partir de metade da largura total da distribuição à meia-altura (no caso, 1).</p>
+<p>Como tal, faz todo o sentido estimar a probabilidade prévia projetando-a numa distribuição de Cauchy centrada em 0 com o parâmetro <em>r</em> (ver figura 33c). A distribuição de Cauchy<a href="#fn20" class="footnote-ref" id="fnref20" role="doc-noteref"><sup>20</sup></a> pode ser simulada como a razão entre duas&nbsp;distribuições e difere das distribuições normal ou uniforme porque permite valores extremos plausíveis, não penaliza excessivamente valores extremos é mais robusta tanto a <em>outliers</em> como a más especificações das probabilidades prévias porque não concentra uma excessiva área de probabilidade na sua distribuição demasiado perto do ponto zero.</p>
+<p><strong>Figura 33c</strong></p>
+<p><em>A Distribuição de Cauchy em Função do Parâmetro de Dispersão r</em></p>
+<p><img src="images/ch5/figura33c.png" class="img-fluid" style="width:54.0%"></p>
+<p>Recordemos que as probabilidades prévias de Cauchy são uma projeção do estimador de magnitude do efeito <em>d</em> de Cohen numa distribuição Cauchy. Sabemos que os efeitos em Psicologia raramente ultrapassam o <em>d</em> = .80 e tipicamente encontram-se no intervalo entre .40 e .60. Queremos escolher um <em>r</em> com maior concentração de probabilidades na distribuição de Cauchy na zona em que um efeito potencial seja mais provável, mas que ainda permita a obtenção de efeitos de maior magnitude sem que a distribuição se torne demasiado dispersa. Quer dizer, não queremos atribuir valores demasiado altos a <em>r</em> (por exemplo, 1 ou &gt;1) que levem a uma excessiva dispersão que favoreça indevidamente <span class="math inline">\(H_{0}\)</span> (paradoxo de Lindley, ver Caixa 9) ou valores muito baixos de <em>r</em> que penalizem excessivamente efeitos de maior magnitude. A prática levou à opção por defeito no software estatístico ao <em>r</em> = .707.</p>
+<div class="topico-box">
+<p><strong>CAIXA 9 - O Paradoxo de Lindley</strong></p>
+<p>O Paradoxo de Lindley é a situação em que num teste clássico de Neyman-Pearson se rejeita <span class="math inline">\(H_{0}\)</span> mas, usando exatamente os mesmos dados, o Fator Bayes favorece <span class="math inline">\(H_{0}\)</span>. Isto pode acontecer porque, à medida que o tamanho da amostra <span class="math inline">\(n\ \)</span>cresce, o erro padrão diminui, pequenas diferenças tornam-se estatisticamente significativas e <em>p</em> pode ficar &lt; 0.05. Mas quando um efeito observado é pequeno, o Fator de Bayes pode favorecer <span class="math inline">\(H_{0}\)</span>. Por exemplo, imaginemos um <span class="math inline">\(n = 10\text{ }000\)</span>, com uma diferença média = 0.01 e <em>p</em> &lt; .001. Num teste de Neyman-Pearson, tais resultados levariam a uma rejeição de <span class="math inline">\(H_{0}\)</span>, mas num teste Bayesiano a presença de um efeito muito pequeno não favorece necessariamente <span class="math inline">\(H_{0}\)</span>. Isto porque, se as probabilidades prévias de <span class="math inline">\(H_{1}\ \)</span>permitem efeitos muito grandes, o modelo alternativo (<span class="math inline">\(H_{0}\)</span>) partilha probabilidade em muitos valores possíveis. E como os dados observados (isto é, o efeito minúsculo) não são muito frequentes sob <span class="math inline">\(H_{1}\)</span>, então <span class="math inline">\(BF_{01} &gt; 1\)</span> sugerindo evidência para <span class="math inline">\(H_{0}\)</span>. Tal é possível porque o valor <em>p</em> estima <span class="math inline">\(P(\text{resultados extremos} \mid H_{0})\)</span> e o Fator de Bayes estima <span class="math inline">\(\frac{P(\text{dados} \mid H_{1})}{P(\text{dados} \mid H_{0})}\)</span>. Respondem, por isso, a perguntas completamente diferentes, sobretudo quando se usam probabilidades prévias difusas (<em>r</em> ≥ 1). Este paradoxo mostra que "significância estatística" não é o mesmo que "evidência contra <span class="math inline">\(H_{0}\)</span>" e ilustra as diferenças entre o teste de hipótese segundo as perspetivas de Neyman-Pearson e Bayesianas.</p>
+<p>Agora que refletimos sobre as diferenças entre as perspetivas de Neyman-Pearson e Bayesianas, vem a propósito referir uma estranha atração pela hibridização (ver Caixa 10).</p>
+</div>
+<div class="topico-box">
+<p><strong>CAIXA 10 - A hibridização das diferentes perspetivas de teste de hipóteses na prática estatística em Psicologia e noutras disciplinas</strong></p>
+<p>Gerd Gigerenzer (1993; 2004a; 2004b) usa a expressão “hibridização” da teoria de teste para criticar a mistura conceitualmente incoerente entre duas tradições estatísticas distintas, nomeadamente, a teoria de teste de hipóteses de Neyman–Pearson e os testes de significância de Fisher. Segundo Gigerenzer, muitos manuais e pesquisadores criaram um procedimento híbrido (NHST – Null Hypothesis Significance Testing) que combina partes incompatíveis dessas abordagens, como se fossem uma só teoria. De facto, em Fisher, o enfoque está no valor de <em>p</em> que mede o grau de evidência contra a hipótese nula. Não envolve qualquer decisão automática e não trabalha com hipóteses alternativas formalmente especificadas nem com erros de tipo II. Na teoria de teste de Neyman–Pearson, o enfoque está na decisão: define a Hipótese Nula (<span class="math inline">\(H_{0}\)</span>), a Hipótese Alternativa (<span class="math inline">\(H_{1}\)</span>), o nível de significância (α) e considera erros de tipo I, de tipo II e o poder de teste. É um modelo de decisão repetitiva (que só cumpre o que promete a longo prazo).</p>
+<p>Apesar das diferenças entre as duas perspetivas, Gigerenzer (1993; 2004a; 2004b) argumenta que, na prática científica, usamos valores-<em>p</em> de Fisher, interpretando-os como se fossem um critério de decisão de Neyman-Pearson. Refere-se à decisão como em “aceitar ou rejeitar <span class="math inline">\(H_{0}\)</span>” mas sem estimativa real do poder de teste (este aspeto é menos frequente nos nossos dias) e sem hipóteses alternativas bem definidas. Ou seja: criou-se um “monstro lógico” que não é nem Fisher nem Neyman–Pearson. Gigerenzer apelidou esse monstro de “teoria híbrida” ou “ritual da significância”. Gigerenzer (1993; 2004a; 2004b) afirma que essa hibridização gera confusão conceitual, conduz a interpretações erradas do valor-<em>p</em>, incentiva o pensamento acrítico e contribui para a crise de replicação.</p>
+<p>Atualmente está em causa uma hibridização ainda mais inconsistente porque se têm multiplicado os investigadores que utilizam indiferenciadamente a perspetiva de Newman-Pearson e a Bayesiana (às vezes, em função da dimensão requerida das amostras) ou, no mesmo artigo, apresentam-se análises de ambos os tipos para os mesmos dados e a testar a mesmas hipóteses (?!). Gigerenzer (1989) apontava a ausência de conhecimentos em estatística para a emergência da hibridização; hoje, acresce ao magro conhecimento e à reflexão apressada, a disponibilidade de algoritmos poderosos (que subjazem um sem número de pressuposições irrealistas<a href="#fn21" class="footnote-ref" id="fnref21" role="doc-noteref"><sup>21</sup></a> que os utilizadores desconhecem ou aceitam convencionalmente) que dispensam grandes saberes. Quer dizer, passámos da <em>fast-food</em> estatística à <em>fast-food</em> estatística ultraprocessada.</p>
+</div>
+<div class="sumario-box">
+<p><strong>Sumário do Capítulo 5</strong></p>
+<ol type="1">
+<li><p>O conhecimento científico não é só explicação: também envolve descobrir regularidades/padrões nos dados (à la Hempel) e integrá-los em teorias mais abrangentes.</p></li>
+<li><p>A aceitação provisória de teorias exige testes severos: uma teoria precisa de gerar previsões novas, ser testada de forma exigente e sobreviver a esses testes.</p></li>
+<li><p>Os experimentos têm dupla função: servem para testar teorias, mas também para produzir generalizações empíricas “com vida própria” que passam a restringir teorias futuras.</p></li>
+<li><p>Princípios de teste de hipótese orientam o desenho experimental: técnicas e procedimentos científicos incorporam (muitas vezes implicitamente) a lógica de decisão sob incerteza.</p></li>
+<li><p>A Teoria da Deteção de Sinais (TDS) é uma porta de entrada intuitiva para compreender o teste estatístico (especialmente o de Neyman e Pearson), porque torna visível a estrutura “duas hipóteses + critério + erros”.</p></li>
+<li><p>Os problemas de decisão estatística têm uma estrutura e objetivo comuns que envolvem distinguir dois estados do mundo (por exemplo, ruído vs.&nbsp;ruído+sinal ou hipótese nula e hipótese alternativa), a partir de evidência relevante para ambos os estados. Essa evidência inclui sempre erro e, quase sempre, não favorece inequivocamente nenhum dos estados (porque as distribuições de probabilidade de ambos os estados se sobrepõem).</p></li>
+<li><p>Existe um <em>trade-off</em> inevitável: por causa da sobreposição das distribuições, reduzir falsos alarmes (erro de tipo I) costuma aumentar omissões (erro de tipo II), e vice-versa.</p></li>
+<li><p>A Teoria da Deteção de Sinais separa dois componentes do desempenho:</p>
+<ul>
+<li><p>Sensibilidade (capacidade discriminativa; ex.: <em>d</em>’)</p></li>
+<li><p>Critério/viés (estratégia de decisão; ex.: C, β, log β)</p></li>
+</ul></li>
+<li><p>O <em>d</em>’ mede distância entre distribuições (assumindo normalidade e variâncias iguais) e corresponde à diferença entre os <em>z</em>-scores de acertos e falsos alarmes.</p></li>
+<li><p>O critério pode ser liberal ou conservador: mudanças de critério alteram o nível de acertos (hits) e de falsos alarmes, mas não altera <em>d</em>’ (a separação entre distribuições permanece).</p></li>
+<li><p>A TDS aplica-se sem escala física mensurável: decisões como “reconhecer um ex-aluno” ou “reconhecer uma palavra” podem ser modeladas por uma dimensão interna (ex.: familiaridade) + critério.</p></li>
+<li><p>A modelização pode reduzir informação multidimensional a um eixo decisional via quociente de verossimilhança (ou de transformações monótonas desse quociente), permitindo aplicar TDS mesmo em espaços m-dimensionais.</p></li>
+<li><p>Curvas ROC representam isosensibilidade: para o mesmo d’, diferentes critérios geram pares diferentes (Hits, Falsos Alarmes). A Área Sob a Curva (AUC) mede a sensibilidade, independentemente do critério e com menos pressupostos distribucionais.</p></li>
+<li><p>Fisher versus Neyman e Pearson diferem no “propósito” do teste:</p>
+<ul>
+<li><p>Fisher: foco em <em>p</em>-value como medida (aproximada) de incompatibilidade dos dados com <span class="math inline">\(H_{0}\)</span>.</p></li>
+<li><p>Neyman–Pearson: foco em decisão entre <span class="math inline">\(H_{0}\)</span> e <span class="math inline">\(H_{1}\)</span>, controlando erro Tipo I (α) e Tipo II (β) e maximizando potência.</p></li>
+</ul></li>
+<li><p>A teoria de teste de Neyman–Pearson exige especificar <span class="math inline">\(H_{1}\)</span> (efeito esperado) para falar de potência/erro tipo II; isso liga diretamente ao raciocínio da TDS: α ≈ falsos alarmes; potência ≈ hits.Críticas e alternativas contemporâneas: há problemas práticos e paradoxos (ex.: significância sem evidência forte; dependência do critério), motivando recomendações de tamanhos de efeito + IC e/ou abordagem bayesiana (atualização de probabilidades e Fator de Byes), além da crítica à “hibridização” NHST como mistura incoerente de Fisher e Neyman–Pearson e à “estatística ritualizada”.</p></li>
+</ol>
+</div>
+
+
+</section>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Uma estratégia bastante diferente seria escolher dois limiares de decisão: um relativo às somas mais baixas, aqui, abaixo de 5 responderíamos necessariamente “dado especial com 0” porque, como vemos na Tabela 2 e na Figura 1, é impossível de ocorrer uma soma abaixo de 5 quando no dado especial sai 3. No mesmo modo, se a soma for acima de 12, a resposta seria naturalmente “dado especial com 3” porque a soma dos três dados nunca pode chegar a um número superior a 12 quando no dado especial sai 0. Entre 5 e 12 limitar-nos-íamos a responder aleatoriamente. A estratégia corresponde a um modelo de deteção diferente do que discutiremos aqui, o chamado modelo de 2-limiares de deteção (ver Swets, 1961; ou McNicol, 2005; MacMillan &amp; Creelman, 2005).<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>De notar que a tarefa do recetor não se esgota na discriminação entre ruído e ruído+sinal. No caso de decidir pela última alternativa, o recetor terá de discriminar entre os vários tipos de sinal possíveis (ponto ou traço). A presente discussão só se aplica à discriminação entre ruído e ruído+sinal.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Critério é ponto da distribuição de frequências de intensidade do estímulo sonoro, a partir do qual se muda a resposta de ruído para ruído+sinal.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Para este argumento, não é crucial que a resposta ao teste de reconhecimento se baseie num sentimento de familiaridade, é concebível que essa resposta se possa basear noutro tipo informação. Informação essa que, por exemplo, pode incluir detalhes percetivos ou pensamentos que coocorreram durante a apresentação da lista de estudo. Por isso, em vez de familiaridade, é muitas vezes usado o termo, mais abstrato e menos teoricamente vinculativo, “evidência”. Notemos que, quer a dimensão de resposta seja familiaridade, quer seja evidência, a dimensão de resposta continua a não ser mensurável fisicamente.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>O frequencismo é uma interpretação do conceito de probabilidade. Define a probabilidade de um evento como o limite da sua frequência relativa em muitos ensaios (a probabilidade a longo prazo). As probabilidades podem ser encontradas (em princípio) por um processo objetivo repetível (e são, portanto, idealmente desprovidas de subjetividade).<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>Para caracterizar a distribuição só precisamos de dois parâmetros σ e µ. Conhecendo é fácil estimar µ por um critério de máxima verossimilhança.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>A área da curva normal que está contida entre 2 desvios-padrão à esquerda e 2 desvios-padrão à direita da média corresponde aproximadamente a 95% da área dessa curva.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p>A função de verossimilhança dá-nos a altura desse ponto na distribuição. A função de probabilidade acumulada dá-nos a proporção da curva até esse ponto.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn9"><p>O <em>d</em>´é a distância entre a distribuição ruído e a distribuição de sinal em unidades de desvio-padrão e AUC é probabilidade de discriminação entre as duas distribuições.<a href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn10"><p>Segundo a perspetiva de Fisher, só os falsos alarmes contam e assim, as curvas ROC não fariam sentido.<a href="#fnref10" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn11"><p>AUC = Φ(d′/√2), onde Φ é a função normal acumulada.<a href="#fnref11" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn12"><p><em>d</em>′ = tcrit / √n<a href="#fnref12" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn13"><p>Isto porque se <span class="math inline">\(H_{1}\)</span> é válida, a distribuição já não está centrada a 0 e varia com d (a distância de 0) e os graus de liberdade, quanto maior o número de graus de liberdade, menos pesadas são as caudas de <span class="math inline">\(H_{1}\)</span> e menor a sobreposição com <span class="math inline">\(H_{0}\)</span>.<a href="#fnref13" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn14"><p>Note-se que aumentar o <em>n</em>, não terá efeito se <span class="math inline">\(H_{0}\)</span> for válida o parâmetro de não-centralidade for ∂ = 0.<a href="#fnref14" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn15"><p>Atualmente é recomendado que, independentemente da decisão tomada, se reporte igualmente o <em>p</em> exato e a magnitude do efeito verificada.<a href="#fnref15" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn16"><p>Se recordarmos o exemplo de uma mamografia positiva, tal negligência correspondia a estimar a probabilidade de cancro, dada uma mamografia positiva, a tomar probabilidade de obter um verdadeiro positivo no teste sem ponderar pela incidência do cancro na mama. Ou seja, a uma grande inflação da probabilidade de cancro, dado uma mamografia positiva. Outro tanto, acontecerá quando rejeitamos <span class="math inline">\(H_{0}\)</span> e <span class="math inline">\(H_{1}\)</span> possui uma baixa probabilidade prévia.<a href="#fnref16" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn17"><p>A sua função de densidade é proporcional à raiz quadrada do determinante da matriz de informação de Fisher: p(θ) ∝ |I(θ)|<sup>1/2</sup><a href="#fnref17" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn18"><p>A divergência de Kullback–Leibler mede quanto duas distribuições do mesmo modelo diferem no logaritmo da verossimilhança.<a href="#fnref18" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn19"><p>Por exemplo, quando θ é uma reparametrização por tangente de um parâmetro ϕ cuja informação de Fisher é constante.<a href="#fnref19" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn20"><p>A distribuição de Cauchy é a distribuição de probabilidades dada pela&nbsp;função densidade de probabilidade <span class="math inline">\(f(x) = \frac{1}{\pi(1 + x^{2})}\)</span><a href="#fnref20" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn21"><p>Pearl e MacKenzie (2018) apelidam tais pressuposições como o País das Maravilhas Linear.<a href="#fnref21" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<div id="theme-panel">
+  <div id="theme-panel-options" role="dialog" aria-label="Opções de aparência">
+    <div class="theme-panel-section">
+      <span class="theme-panel-label">Cores</span>
+      <div class="theme-swatches">
+        <button class="theme-swatch active" data-theme="default" title="Predefinido" aria-label="Tema predefinido"></button>
+        <button class="theme-swatch" data-theme="terra" title="Terra" aria-label="Tema terra-cota"></button>
+        <button class="theme-swatch" data-theme="dark" title="Escuro" aria-label="Tema escuro"></button>
+      </div>
+    </div>
+    <div class="theme-panel-section">
+      <span class="theme-panel-label">Tipo de letra</span>
+      <div class="font-options">
+        <button class="font-btn active" data-font="sans" title="Sans-serif">Aa</button>
+        <button class="font-btn" data-font="serif" title="Serifado">Aa</button>
+      </div>
+    </div>
+  </div>
+  <button id="theme-panel-toggle" title="Aparência" aria-label="Abrir opções de aparência" aria-expanded="false">
+    <i class="bi bi-palette"></i>
+  </button>
+</div>
+
+<script>
+(function () {
+  var THEME_KEY = 'hcgce-theme';
+  var FONT_KEY  = 'hcgce-font';
+
+  var panel   = document.getElementById('theme-panel-options');
+  var toggle  = document.getElementById('theme-panel-toggle');
+  var swatches = document.querySelectorAll('.theme-swatch');
+  var fontBtns = document.querySelectorAll('.font-btn');
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-terra', 'theme-dark');
+    if (theme !== 'default') document.body.classList.add('theme-' + theme);
+    swatches.forEach(function (s) {
+      s.classList.toggle('active', s.dataset.theme === theme);
+    });
+    localStorage.setItem(THEME_KEY, theme);
+  }
+
+  function applyFont(font) {
+    document.body.classList.toggle('font-serif', font === 'serif');
+    fontBtns.forEach(function (b) {
+      b.classList.toggle('active', b.dataset.font === font);
+    });
+    localStorage.setItem(FONT_KEY, font);
+  }
+
+  function openPanel() {
+    panel.classList.add('open');
+    toggle.setAttribute('aria-expanded', 'true');
+  }
+
+  function closePanel() {
+    panel.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+
+  toggle.addEventListener('click', function (e) {
+    e.stopPropagation();
+    panel.classList.contains('open') ? closePanel() : openPanel();
+  });
+
+  document.addEventListener('click', function (e) {
+    if (!document.getElementById('theme-panel').contains(e.target)) closePanel();
+  });
+
+  swatches.forEach(function (s) {
+    s.addEventListener('click', function () { applyTheme(s.dataset.theme); });
+  });
+
+  fontBtns.forEach(function (b) {
+    b.addEventListener('click', function () { applyFont(b.dataset.font); });
+  });
+
+  // Restore saved preferences
+  applyTheme(localStorage.getItem(THEME_KEY) || 'default');
+  applyFont(localStorage.getItem(FONT_KEY)  || 'sans');
+
+  // Open PDF links in a new tab
+  document.querySelectorAll('a[href]').forEach(function (a) {
+    var href = a.getAttribute('href');
+    if (href && (href.match(/\.pdf$/i) || href.includes('pdf-viewer'))) {
+      a.setAttribute('target', '_blank');
+      a.setAttribute('rel', 'noopener');
+    }
+  });
+})();
+</script>
+
+<script>
+(function () {
+  function buildMobileToc() {
+    var toc = document.getElementById('TOC');
+    var content = document.getElementById('quarto-document-content');
+    if (!toc || !content) return;
+    var srcList = toc.querySelector('ul');
+    if (!srcList || !srcList.querySelector('a')) return;
+    if (document.getElementById('mobile-toc')) return;
+
+    var wrap = document.createElement('nav');
+    wrap.id = 'mobile-toc';
+    wrap.setAttribute('aria-label', 'Neste capítulo');
+
+    var btn = document.createElement('button');
+    btn.id = 'mobile-toc-toggle';
+    btn.type = 'button';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.innerHTML = '<i class="bi bi-chevron-right mtoc-chev" aria-hidden="true"></i>' +
+                    '<i class="bi bi-list-ul mtoc-ico" aria-hidden="true"></i>Neste capítulo';
+
+    var listWrap = document.createElement('div');
+    listWrap.id = 'mobile-toc-list';
+    listWrap.appendChild(srcList.cloneNode(true));
+
+    wrap.appendChild(btn);
+    wrap.appendChild(listWrap);
+    content.insertBefore(wrap, content.firstChild);
+
+    btn.addEventListener('click', function () {
+      var open = wrap.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    listWrap.addEventListener('click', function (e) {
+      if (e.target.closest('a')) {
+        wrap.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', buildMobileToc);
+  } else {
+    buildMobileToc();
+  }
+})();
+</script>
+
+<script>
+(function () {
+  function enhance() {
+    document.querySelectorAll('.exemplo-box').forEach(function (box) {
+      var ps = box.querySelectorAll('p');
+      for (var i = 0; i < ps.length; i++) {
+        if (/^\s*Logo[,\s]/.test(ps[i].textContent)) { ps[i].classList.add('conclusao-line'); break; }
+      }
+    });
+    if (location.pathname.indexOf('00-prologo') >= 0) {
+      var next = document.querySelector('.nav-page-next');
+      if (next && !next.querySelector('a')) {
+        next.innerHTML = '<a class="pagination-link" href="./01-capitulo1.html"><span class="nav-page-text">Por que Precisamos da Ciência – e deste Livro?</span> <i class="bi bi-arrow-right-short"></i></a>';
+      }
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', enhance);
+  else enhance();
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./04-capitulo4.html" class="pagination-link" aria-label="Causas e Correlações e as Redes Bayesianas">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Causas e Correlações e as Redes Bayesianas</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./06-capitulo6.html" class="pagination-link" aria-label="Hipótese, Contraste, Generalização, Contra-Exemplo: A Gramática da Inferência Racional">
+        <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Hipótese, Contraste, Generalização, Contra-Exemplo: A Gramática da Inferência Racional</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

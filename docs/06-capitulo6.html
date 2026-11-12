@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt" xml:lang="pt"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.32">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>6&nbsp; Hipótese, Contraste, Generalização, Contra-Exemplo: A Gramática da Inferência Racional – Hipótese, Contraste, Generalização e Contra-Exemplo</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./07-capitulo7.html" rel="next">
+<link href="./05-capitulo5.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-6cee624203dab1cd20dcba35602447d7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+<script data-goatcounter="https://lgmsite.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Hipótese, Contraste, Generalização e Contra-Exemplo</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ler-livro" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Ler livro</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-ler-livro">    
+        <li>
+    <a class="dropdown-item" href="./00-agradecimentos.html"><i class="bi bi-book" role="img">
+</i> 
+ <span class="dropdown-text">Ler online</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./HCGCE.pdf"><i class="bi bi-filetype-pdf" role="img">
+</i> 
+ <span class="dropdown-text">Transferir PDF</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./pdf-viewer.html"><i class="bi bi-display" role="img">
+</i> 
+ <span class="dropdown-text">Ler PDF online</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:garcia_marques@sapo.pt"> <i class="bi bi-envelope-at" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01-capitulo1.html">—</a></li><li class="breadcrumb-item"><a href="./06-capitulo6.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Hipótese, Contraste, Generalização, Contra-Exemplo: A Gramática da Inferência Racional</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Hipótese, Contraste, Generalização e Contra-Exemplo</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-agradecimentos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Agradecimentos</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-prologo.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prólogo</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">—</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Alternar seção">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-capitulo1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Por que Precisamos da Ciência – e deste Livro?</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-capitulo2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Que Espécie de Bicho é a Ciência e como Separá-la do Joio da Pseudociência?</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03-capitulo3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Explicação Científica: A sua Evolução, os seus Obstáculos e os seus Trunfos</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-capitulo4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Causas e Correlações e as Redes Bayesianas</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-capitulo5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Teste de Hipótese em Ciência: As suas Funções e os seus Instrumentos</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-capitulo6.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Hipótese, Contraste, Generalização, Contra-Exemplo: A Gramática da Inferência Racional</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07-capitulo7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Conclusão: Cultivar a Ignorância</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-epilogo.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Epílogo</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09-coda.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Coda</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-referencias.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Referências Bibliográficas</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Índice</h2>
+   
+  <ul>
+  <li><a href="#sec-6-0" id="toc-sec-6-0" class="nav-link active" data-scroll-target="#sec-6-0">6 Uma divisão pouco frutífera</a>
+  <ul>
+  <li><a href="#sec-6-1" id="toc-sec-6-1" class="nav-link" data-scroll-target="#sec-6-1">6.1 A Zona Goldilocks Conceptual</a></li>
+  <li><a href="#sec-6-2" id="toc-sec-6-2" class="nav-link" data-scroll-target="#sec-6-2">6.2 Uma Arquitetura Comum: Cinco Domínios, Uma Lógica</a></li>
+  <li><a href="#sec-6-3" id="toc-sec-6-3" class="nav-link" data-scroll-target="#sec-6-3">6.3 O Par Mínimo</a></li>
+  <li><a href="#sec-6-4" id="toc-sec-6-4" class="nav-link" data-scroll-target="#sec-6-4">6.4 Pares Mal-Formados</a></li>
+  <li><a href="#sec-6-5" id="toc-sec-6-5" class="nav-link" data-scroll-target="#sec-6-5">6.5 Contra-Exemplos e Como Lidamos Com Eles</a></li>
+  <li><a href="#sec-6-6" id="toc-sec-6-6" class="nav-link" data-scroll-target="#sec-6-6">6.6 Um Ciclo Unificado da Inferência Racional</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01-capitulo1.html">—</a></li><li class="breadcrumb-item"><a href="./06-capitulo6.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Hipótese, Contraste, Generalização, Contra-Exemplo: A Gramática da Inferência Racional</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-6" class="quarto-section-identifier"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Hipótese, Contraste, Generalização, Contra-Exemplo: A Gramática da Inferência Racional</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="epigraph">
+<p><em>“Embora todas as formas, e, portanto, todos os universos sejam possíveis, e qualquer forma particular seja mutável, torna-se evidente que as leis relativas a tais formas são as mesmas em qualquer universo.”</em></p>
+<p>Spencer-Brown (1969, p.&nbsp;V)</p>
+</div>
+<div class="citacao-livre">
+<p><em>"Crie uma distinção.</em><br>
+<em>Chame-lhe a primeira distinção.</em><br>
+<em>Designe o espaço onde é desenhado o espaço separado ou balizado pela distinção.</em><br>
+<em>Designe as partes do espaço moldadas pela separação ou corte, os lados da distinção ou, alternativamente, os espaços, estados ou conteúdos distinguidos pela distinção.”</em></p>
+</div>
+<div class="direita esquema">
+<p>Spencer-Brown (1969, p.&nbsp;3)</p>
+</div>
+<p>Ao longo dos capítulos anteriores, percorremos um território vasto: do ceticismo grego e dos critérios de demarcação entre ciência e pseudociência, passámos pelas várias formas de explicação científica e pelas redes causais de Pearl, até chegarmos ao teste de hipóteses e à teoria da deteção de sinais. Em cada um destes temas, deparámo-nos com uma tensão recorrente: de um lado, a reflexão filosófica sobre o que é conhecer, justificar e explicar; do outro, os formalismos matemáticos e estatísticos de que a ciência empírica depende quotidianamente. Essa tensão é, como procurei mostrar, mais aparente do que real. Mas vale a pena, neste capítulo final, dar um passo atrás e perguntar: Porque é que essa ilusão de separação é tão persistente? Mais, o que podemos obter ao desfazê-la?</p>
+<p>Existe uma convicção amplamente partilhada, tanto nas instituições académicas como no senso comum, de que a filosofia e a matemática aplicada às ciências empíricas pertencem a universos não apenas distintos, mas hierarquicamente ordenados. A filosofia seria o domínio da reflexão livre, das intuições conceptuais e dos argumentos não formalizáveis; a estatística e a teoria da probabilidade seriam ferramentas técnicas e instrumentais, cujo valor residiria na aplicação rigorosa e não na reflexão sobre os seus fundamentos. Esta divisão reflete-se na organização universitária: salas diferentes, departamentos diferentes, por vezes faculdades diferentes e, raramente, qualquer diálogo sistemático entre os seus praticantes. No entanto, essa divisão é, em larga medida, artificial — e epistemicamente custosa, como pretendo mostrar-vos neste capítulo.</p>
+<section id="sec-6-0" class="level2">
+<h2 class="anchored" data-anchor-id="sec-6-0">6 Uma divisão pouco frutífera</h2>
+<p>A matemática e a filosofia da ciência partilham uma função essencial: ajudar-nos a formular, testar e criticar argumentos sobre o mundo. Mais do que isso, na minha opinião, partilham uma arquitetura profunda — uma estrutura lógica comum que emerge quando se analisam lado a lado o teste de hipóteses estatístico, a teoria da deteção de sinais, as redes Bayesianas e causais, os casos de Gettier da epistemologia analítica e as explicações contrastativas em filosofia da ciência. É essa arquitetura que gostaria de tentar aqui tornar explícita.</p>
+<p>A ideia que vos apresento não é a de que estes domínios se <em>parecem</em> de maneira engraçada, mas sim que tais domínios são <em>soluções para problemas colocados sob um mesmo conjunto de restrições abstratas, largamente sobreposto</em>. A semelhança não vem de uma ascendência comum nem de um assunto comum; vem de uma restrição comum — exatamente como o tubarão e o golfinho partilham a forma, não por parentesco, mas porque a água do mar impõe um único ótimo hidrodinâmico. O que a água do mar é para a forma dos nadadores, a restrição abstrata é para a forma da inferência. Algumas dessas restrições provêm da lógica; outras são impostas pelo mundo empírico — que está ele próprio sujeito à lógica, e lhe acrescenta ainda as suas. No entanto, esta formulação necessita de ser especificada quanto à força das restrições que impõe. Tomemos o caso das restrições derivadas da lógica no sentido estrito, quer dizer, a <u>não-contradição</u> (isto é, não podemos aceitar simultaneamente P ∧ ¬P), a <u>identidade</u> (isto é P→P), a <u>obrigatoriedade da consequência</u> (isto é, se aceitamos <span class="math inline">\(P\)</span> &amp; <span class="math inline">\(P \rightarrow Q\)</span>, temos de aceitar <span class="math inline">\(Q\)</span>) e a <u>não-trivialidade</u> (qualquer conjunto de afirmações deve, pelo menos, incluir uma possibilidade e excluir outra). Tal conjunto de restrições é fraco demais para enquadrar as estruturas específicas que encontramos: a mera consistência lógica permite muito mais do que a natureza instancia e não obriga, por si só, a quase nada, não carregando consigo informação, nem sendo passível de refutação. Por exemplo, estas restrições lógicas mínimas aplicam-se igualmente bem às alturas de 3 rapazes, João (a) &gt; Pedro (b) &gt; Gustavo (c), A saber, <u>não-contradição</u>: a &gt; b &gt; c &amp; c &gt; b &gt; a, não podendo ser ambas verdadeiras, <u>identidade</u>: se a &gt; b &gt; c → a &gt; b &gt; c, <u>obrigatoriedade da consequência</u>: se a &gt; b &gt; c → c &lt; a e <u>não-trivialidade</u>: se a &gt; b &gt; c → a &gt; c &amp; ¬ (c &gt; b). E aplicam-se igualmente às distâncias entre Lisboa-Madrid (a) Faro – Paris (b) e Munique – Oslo (c). Isso não corresponde a nenhuma semelhança escondida; corresponde, sim, a ambos poderem ser representados por uma estrutura ordenada, o que também acontece com qualquer vetor, medida, contagem, etc. Por isso, um conjunto de restrições diz-nos muito sobre a utilidade do conceito de estruturas ordenadas, mas pouco sobre as semelhanças intrínsecas ou profundas dos domínios em que são aplicados.</p>
+<p>Apesar de um conjunto de restrições nos dizer pouco sobre as semelhanças dos domínios em que são aplicados, se essas restrições forem fortes o suficiente para enquadrarem perfeitamente tais domínios, deixam em geral de serem apenas lógicas: passam a serem condições necessárias de ajustamento a cada domínio e serão sempre paroquiais ao seu domínio e não-generalizáveis. Tomemos como exemplo a equação de Drake que formaliza o número esperado de civilizações comunicativas atualmente existentes na Via Láctea:</p>
+<div class="centro">
+<p><em>N</em> = <em>R<sub>∗</sub></em> × <em>fp</em> × <em>ne</em> × <em>fl</em> × <em>fi</em> × <em>fc</em> × <em>L</em></p>
+</div>
+<p>Sendo <span class="math inline">\(N\)</span>, o número esperado de civilizações comunicativas existentes</p>
+<p><em>R</em><sub>∗</sub> ,o número médio de novas estrelas formadas por ano na galáxia</p>
+<p><em>fp</em> , a fração das estrelas que possuem planetas</p>
+<p><em>ne</em> , o número médio de planetas habitáveis por sistema planetário</p>
+<p><em>fl</em> , a fração dos planetas habitáveis onde a vida realmente surge</p>
+<p><em>fi</em> , a fração dos planetas com vida onde evolui inteligência</p>
+<p><em>fc</em> , a fração das espécies que desenvolvem tecnologia comunicativa</p>
+<p><em>L</em> , duração média da fase comunicativa</p>
+<p>A equação de Drake elenca e organiza de forma muito clara os componentes relevantes para estimar o número de civilizações extraterrestres. Mas praticamente nada da sua estrutura é útil para explicar a memória humana, o crescimento económico, a formação de espécies ou o comportamento eleitoral. Ou seja, formaliza bastante bem o seu domínio de aplicação, mas quase não generaliza para outros. De notar que Drake não pretendia realmente calcular <span class="math inline">\(N\)</span>. Na realidade, o objetivo principal era decompor um problema enorme em componentes investigáveis, funcionando a equação como uma agenda de investigação. Em vez de perguntar: "Existem extraterrestres?", Drake pretendia que se passasse a perguntar: “Quantos exoplanetas existem?”, “Com que frequência surge a vida?” ou “Quanto dura uma civilização tecnológica?”. No entanto, apesar da sua utilidade para o seu domínio de aplicação (continua a ser a equação mais importante da chamada <em>Search for Extraterrestrial Intelligence</em> (SETI), um domínio interdisciplinar que ambiciona tornar-se numa disciplina científica <em>per se</em>), dificilmente encarnará princípios generalizáveis a outros domínios.</p>
+<p>A generalidade das restrições conceptuais de diferentes domínios encontrar-se-á assim, num nível intermédio de abstração a que poderíamos chamar uma Zona Goldilocks conceptual de que falaremos a seguir.</p>
+<section id="sec-6-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-6-1">6.1 A Zona Goldilocks Conceptual</h3>
+<p>A Zona Goldilocks deve o seu nome ao famoso conto de fadas "A Caracóis Dourados (<em>Goldilocks</em>) e os Três Ursos". Na história, a protagonista prefere opções que estão entre os extremos (rejeitando uma cama muito dura e outra muito mole, ou uma papa muito quente e outra muito fria), escolhendo sempre a opção do meio que é "exatamente a certa". Analogamente, na astronomia, a Zona Goldilocks refere-se a planetas que orbitam à distância ideal da sua estrela para serem habitáveis, onde as temperaturas não são nem muito altas, nem muito baixas, permitindo a existência de água líquida na superfície desses planetas.</p>
+<p>Usando a mesma história como metáfora, designaria como Zona Goldilocks Conceptual a zona de abstração nem muito elevada, que se aplicaria a quase tudo, mas que não capturaria a essência de nenhum domínio, nem muito baixa, que poderia ser utilíssima na explicação/formalização de um domínio, mas que não se generalizaria a quase nenhum outro. Uma boa pista para a localização da Zona Goldiloks conceptual é a chamada proposta do Realismo Estrutural de John Worrall.</p>
+<p>Como vimos no Capítulo 3, um dos mais importantes debates da Filosofia da Ciência diz respeito ao estatuto ontológico das teorias científicas e que opõe duas grandes escolas. A primeira é o realismo científico, que sustenta que teorias bem-sucedidas são provavelmente verdadeiras (inclusive sobre entidades inobserváveis), e a segunda, a visão instrumentalista tradicional, que considera teorias científicas apenas instrumentos úteis para organizar fenómenos, sem pretensão de verdadeira descrição do mundo. Cada uma destas escolas apresenta um argumento difícil de rebater pela escola rival: Segundo Putnam, o realismo científico “(...) é a única filosofia que não faz do sucesso da ciência um milagre.” (Putnam, 1975, p.&nbsp;73). A ideia é a de que o extraordinário sucesso preditivo das teorias científicas seria um "milagre" se essas teorias não fossem pelo menos aproximadamente verdadeiras. Do outro lado, os instrumentalistas (ver Laudan, 1981) rejeitam tal conclusão, argumentando que o sucesso empírico não implica necessariamente verdade (uma teoria deveria ser capaz de produzir predições bem-sucedidas mas isso não implica que uma teoria com sucesso preditivo seja verdadeira). A história da ciência, aliás, parece fornecer apoio a esta objeção: muitas teorias do passado foram capazes de alcançar grandes sucessos preditivos e, no entanto, acabaram por ser refutadas. Laudan (1981) utilizou precisamente esta observação para formular o chamado argumento pessimista da meta-indução: se tantas teorias bem-sucedidas do passado se revelaram falsas, não há razão para acreditar que as teorias atuais terão um destino diferente. Quer dizer, os sucessos da ciência são facilmente explicados pelo realismo, mas a história da ciência parece mais compatível com o instrumentalismo.</p>
+<p>O ponto de partida de Worrall (1989) é a oposição entre dois argumentos igualmente poderosos. O argumento “sem milagres” diz que seria uma coincidência cósmica que uma teoria gerasse tantas predições corretas — como as equações de Fresnel para a reflexão e a refração da luz, ou a predição newtoniana de Neptuno — sem que houvesse algo de correto na sua descrição do mundo. O argumento da indução pessimista responde: a história da ciência mostra que teorias empiricamente bem-sucedidas são sistematicamente abandonadas e substituídas por outras que contradizem as suas hipóteses ontológicas fundamentais. Newton foi substituído por Einstein; o éter de Fresnel foi eliminado por Maxwell. O que justifica a nossa confiança nas teorias atuais, se as teorias passadas, igualmente bem-sucedidas, se revelaram falsas?</p>
+<p>Em 1989, John Worrall propôs o <em>realismo estrutural</em> como uma posição que pretende ter o melhor de dois mundos: aceitar o peso total do argumento das revoluções científicas sem cair no anti-realismo. A resposta de Worrall é elegante e, para os propósitos deste capítulo, reveladora. A transição de Fresnel para Maxwell é o caso paradigmático: Fresnel estava completamente errado sobre a natureza da luz — o comportamento ondulatório da luz não decorre da sua travessia através de um meio sólido elástico (o éter) — mas as suas equações que explicam as intensidades relativas dos feixes de luz refletidos e refratados são diretamente deduzíveis da teoria de Maxwell, quando se reinterpretam as amplitudes de vibração mecânica como amplitudes de um campo eletromagnético. A ontologia foi radicalmente substituída; a estrutura matemática foi integralmente preservada. O que a ciência acumula, portanto, não são descrições do que existe — mas sim relações formais entre fenómenos: as equações, as estruturas, os padrões. Este é exatamente o ponto em que o realismo estrutural ilumina a tese principal que tem animado este capítulo. Se a arquitetura comum entre a filosofia e a matemática da ciência não é apenas uma analogia didática, mas algo que o próprio progresso científico valida historicamente, então o argumento de Worrall fornece uma pista importante: o que sobrevive às revoluções não são as narrativas ontológicas — os éteres, os flogistos, os espaços absolutos — mas as <em>estruturas relacionais</em> que a matemática formaliza e a filosofia analisa.</p>
+<p>O argumento de Worrall estabelece que a estrutura sobrevive enquanto a ontologia é abandonada. Mas que <em>espécie</em> de semelhança é essa que é preservada quando dizemos que as equações de Fresnel "sobrevivem" em Maxwell? A biologia oferece, há mais de um século, uma taxonomia precisa das espécies de semelhança — e é essa taxonomia que nos vai permitir prosseguir na definição da Zona Goldilocks Conceptual.</p>
+<p>Na anatomia comparada distinguem-se dois tipos de semelhança que a aparência superficial não distingue. A <em>homologia</em> é a semelhança por ascendência comum: o membro dos tetrápodes — o mesmo plano esquelético no braço humano, na asa do morcego e na barbatana da baleia — é uma só estrutura herdada cujas funções divergiram. A <em>homoplasia</em> é a semelhança por convergência independente: a asa do inseto e a asa da ave, ou os olhos-câmara do polvo e do vertebrado, resolvem o mesmo problema a partir de origens distintas, sem herança comum. Reposta nestes termos, a tese de Worrall é uma aposta precisa: a continuidade estrutural entre teorias sucessivas é <em>homoplasia</em>. Fresnel e Maxwell não convergiram por acaso para as mesmas equações a partir de ontologias distintas — partilham o mesmo conjunto de restrições físicas, explica a coincidência, e essas restrições correspondem à estrutura relacional do mundo, independentemente da ontologia particular que cada uma desenvolve.</p>
+<p>Voltando à biologia tomemos o exemplo do trabalho de D’Arcy-Thompson, <em>On Growth and Form</em> (1917). Thompson observou que muitos organismos marinhos apresentam formas muito parecidas: tubarões (peixes cartilagíneos), atuns (peixes ósseos), ictiossauros (répteis extintos), golfinhos (mamíferos). A interpretação de Thompson é a de que um corpo que se mova rapidamente num fluido está sujeito a restrições físicas que favorecem determinadas geometrias. Assim, a forma fusiforme surge repetidamente porque é uma solução física eficiente. Dos muitos exemplos descritos por Thompson, talvez os mais impressionantes sejam os que encontram homoplasias entre organismos biológicos e formas produzidas por processos físicos não-biológicos. Para Thompson, estas semelhanças sugeriam que a biologia e a física partilhavam princípios organizadores comuns. Thompson observou que muitas medusas apresentam formas semelhantes às assumidas por gotas líquidas sujeitas à gravidade e à tensão superficial (e a esfericidade é a forma de minimizar a tensão superficial). A ideia era outra vez a de que uma gota de água, uma bolha ou uma medusa podem obedecer a equações matemáticas semelhantes de equilíbrio mecânico. A semelhança não exige ancestralidade nem adaptação específica; decorre das restrições físicas a que têm de obedecer.</p>
+<p>Mas, talvez, nenhum caso torne a questão tão nítida como um exemplo retirado da própria psicologia da aprendizagem. Em 1972, Rescorla e Wagner formularam um modelo do condicionamento clássico em que a força associativa se atualizaria em proporção ao <em>erro de predição</em> — a discrepância entre o resultado observado e a soma das expectativas ativas. Doze anos antes, em 1960, Widrow e Hoff tinham derivado, na engenharia dos filtros adaptativos (o ADALINE, a regra dos mínimos quadrados, LMS), exatamente a mesma equação de atualização, sem qualquer contacto entre os dois campos. Ao nível disciplinar, isto é o melhor exemplo possível de homoplasia: evolução convergente de uma ideia de matérias distintas. No caso, a restrição partilhada é a de que ambas as regras podem ser vistas como implementações iterativas do princípio dos mínimos quadrados de Gauss. A contribuição mais profunda de Gauss foi a noção de que a inferência científica pode ser formulada como um problema de otimização. Dado um conjunto de observações imperfeitas, a) define-se uma medida de discrepância entre teoria e observação; b) procura-se o conjunto de parâmetros que minimiza essa discrepância. Esta ideia atravessa praticamente toda a ciência moderna desde a regressão linear, aos modelos lineares generalizados, às redes neuronais, ao <em>machine learning</em>, etc. Todos estes modelos são procedimentos de estimação que procuram encontrar uma representação simplificada ou parametrizada dos padrões subjacentes a um conjunto de observações multidimensionais, escolhendo os parâmetros que minimizam a soma dos desvios quadráticos entre os dados observados e os valores previstos pelo modelo. Aliás, esta observação aproxima os mínimos quadrados de uma questão filosófica clássica. O método não decide qual é a teoria correta; decide apenas qual é a melhor instância de uma teoria previamente especificada. Em linguagem de filosofia da ciência, os mínimos quadrados são sobretudo um método de ajustamento de parâmetros, não um método de geração de hipóteses. Repare-se que esta é quase uma definição técnica de aprendizagem baseada em expectativas ou predições. O problema de minimização do erro<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> e de identificação do número mínimo de parâmetros ou variáveis que permitem atualizar o conhecimento anterior é um problema comum à aprendizagem humana, à aprendizagem animal e ao <em>machine learning</em>.</p>
+<p>Um último exemplo é o da entropia. A entropia termodinâmica de Gibbs, −k Σ <em>p</em>ᵢ <em>ln</em> <em>p</em>ᵢ mede a dispersão de probabilidade sobre os microestados de um sistema físico. A entropia informacional de Shannon, −Σ pᵢ log pᵢ, mede a incerteza de uma fonte de informação. Ambas são a mesma equação; foi, aliás, por conselho de von Neumann que Claude Shannon adotou o nome, precisamente porque a forma era idêntica. Para Jaynes (1957) a entropia de Gibbs e a entropia de Shannon são a mesma quantidade matemática interpretada como medida de informação incompleta. Se quisermos abstrair-nos completamente da física e da comunicação, tanto Gibbs como Shannon estão a medir o grau de dispersão de uma distribuição de probabilidade ou a medir a quantidade de distinções que permanecem por fazer entre várias possibilidades. Por isso, apesar de terem surgido em contextos muito diferentes — termodinâmica e teoria da comunicação — ambas são manifestações da mesma ideia matemática fundamental que é a de quantificar a multiplicidade efetiva de estados compatíveis com aquilo que sabemos.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<p>Resumindo, na minha opinião, a Zona Goldilocks Conceptual corresponde à generalização de estruturas abstratas de relações que refletem as restrições físicas e conceptuais a que têm de obedecer as teorias científicas e os métodos de inferência aplicados em domínios muito diferentes. No próximo ponto, desenvolvem-se mais especificamente estas ideias aplicadas aos temas que têm vindo a ser discutidos no presente livro.</p>
+</section>
+<section id="sec-6-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-6-2">6.2 Uma Arquitetura Comum: Cinco Domínios, Uma Lógica</h3>
+<p>Regressemos por um momento à teoria da deteção de sinais que discutimos extensamente no capítulo anterior. A geometria essencial é esta: um observador procura discriminar entre dois estados do mundo — presença ou ausência de sinal — a partir de uma observação sempre ruidosa. A sensibilidade intrínseca <em>d'</em> mede a separação entre as distribuições dos dois estados no espaço das observações — uma propriedade do mundo e do sistema percetivo, independente do critério que o observador adota. A curva ROC é a representação geométrica de todos os compromissos possíveis entre acertos e falsos alarmes. O que esta teoria nos oferece, filosoficamente, é a separação entre a <em>geometria do espaço</em> — a distância entre as distribuições — e a <em>política de decisão</em>: onde, nesse espaço, traçar a fronteira.</p>
+<p>O teste de hipóteses de Neyman e Pearson, que também discutimos em detalhe, tem exatamente a mesma estrutura geométrica: o investigador define uma hipótese nula <em>H</em>₀ e uma alternativa <em>H</em>₁ e estabelece um valor crítico que divide o espaço de observações em duas regiões — aceitação e rejeição. As distribuições das duas hipóteses sobrepõem-se: não existe nenhum ponto de corte que elimine simultaneamente os dois tipos de erro. O <em>trade-off</em> é inevitável e geométrico.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
+<p>As redes bayesianas e causais, que tratámos no Capítulo 4, elevam este problema a um nível estrutural. Já não se trata de escolher um ponto de corte numa dimensão, mas de identificar qual das estruturas causais alternativas melhor descreve as relações de dependência entre variáveis num espaço de dimensionalidade elevada. Os ajustamentos pela porta-de-trás e pela porta-da-frente e o <em>do-calculus</em> de Pearl acrescentam uma distinção que já nos é familiar: observar que X toma um valor é condicionar as outras dimensões do espaço; intervir para que X tome esse valor é cortar uma dimensão e observar os efeitos nas restantes. A distinção entre observação e intervenção é, geometricamente, a distinção entre condicionar e cortar, mas essa distinção é, precisamente, o que possibilita aferir o impacto de uma variável causal (um nó ascendente) no estado de outra variável (um nó descendente).</p>
+<p>No Capítulo 2, encontrámos os casos de Gettier que, em 1963, demonstraram que a crença verdadeira justificada não é suficiente para o conhecimento. Relidos em termos de espaço conceptual, estes casos revelam algo preciso: o espaço definido pelas três dimensões clássicas — verdade, crença, justificação — tem uma geometria insuficiente para capturar o que distingue o conhecimento genuíno do mero acerto epistémico. A resposta adequada não é mover a fronteira dentro do mesmo espaço; é acrescentar uma nova dimensão — a estrutura causal do processo que gerou a crença — que separa as duas regiões de forma mais precisa.</p>
+<p>Por fim, as explicações contrastativas em filosofia da ciência, associadas a Lipton e van Fraassen, propõem que a forma lógica de um pedido de explicação não é "Por que P?" mas "Por que P e não Q?", onde Q é o contraste relevante. Em termos de espaço conceptual, o facto P e o seu contraste Q são dois pontos nesse espaço: a explicação contrastiva consiste em identificar a dimensão ao longo da qual P e Q diferem de forma causalmente relevante. Reencontraremos esta ideia a propósito do par mínimo, mais adiante.</p>
+<p>Existe uma teoria formal que pode tornar explícita esta geometria das ideias: a teoria dos espaços conceptuais de Peter Gärdenfors (2000). Segundo Gärdenfors, os conceitos correspondem a regiões convexas num espaço multidimensional cujos eixos são dimensões-qualidade percebidas ou inferidas. Um conceito é uma região desse espaço determinada a partir de um ponto de referência (um protótipo<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> ou ponto de geração; por exemplo, pardal poderia ser a semente do conceito de pássaro). Para Gärdenfors (2000), aprender um conceito é aprender quais as regiões que ele ocupa; e a semelhança entre dois objetos é uma função da distância entre os seus pontos no espaço. Nesta geometria, explicar um fenómeno é localizá-lo no espaço conceptual relevante: atribuir-lhe coordenadas nas dimensões relevantes e determinar a que região pertence. Os membros mais centrais de uma categoria (centróides) são os pontos que ficam à menor distância média dos restantes membros (que podem ou não corresponder aos pontos de referência); os membros periféricos são os pontos próximos das fronteiras entre categorias (regiões de um espaço conceptual) e representam os casos-limite que mais dificuldades criam a um sistema de categorias. Neste sentido, a teoria de Gärdenfors transforma a categorização numa espécie de tesselação<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> cognitiva do espaço de semelhança.</p>
+<p>Quando se distribuem vários conceitos num mesmo plano conceptual e se atribui a cada conceito a região mais próxima de cada ponto de referência de cada um, obtêm-se espaços de Voronoi. Se os pontos de referência e os centróides estiverem distribuídos de forma aproximadamente uniforme, predominam células hexagonais<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> (ver Figura 34).</p>
+<p><strong>Figura 34</strong></p>
+<p><em>Representação de um diagrama de Voronoi e de favos de uma colmeia</em></p>
+<p><img src="images/ch6/figura34.png" class="img-fluid" style="width:57.0%"></p>
+<p>É de salientar que, apesar de o produto final da tesselação resultar de espaços conceptuais não sobrepostos<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a>, no processo de construção ou revisão de um espaço conceptual, as fronteiras entre conceitos tornam-se permeáveis e a pertença das instâncias a uma categoria é apenas probabilística. De facto, no processo de tesselação, as fronteiras das células podem ir-se modificando e é tanto mais provável que um ponto atravesse uma fronteira quanto mais distante do centróide estiver. Daí que exista sempre alguma sobreposição de categorias para algumas instâncias (mesmo que temporária) neste processo de tesselação e se torna impossível evitar erros de classificação (falsos alarmes e omissões, erros de Tipo I e II). O que faz o <em>trade-off</em> entre erros de Tipo I e II no teste de hipóteses é, nesta geometria, a escolha de um hiperplano<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> de separação num espaço multidimensional.</p>
+<p>Esta perspetiva tem uma consequência filosófica importante: a adequação de uma explicação ou de uma decisão depende crucialmente da <em>escolha do espaço conceptual</em> — i.e., das dimensões que se decidiu incluir. Um espaço com poucas dimensões pode ser incapaz de separar categorias que são genuinamente distintas. Um espaço com demasiadas dimensões pode criar distinções artificiais e tornar a generalização impossível. A questão não é apenas "onde traçar a fronteira", mas "em que espaço traçar qualquer fronteira". De modo equivalente, também uma taxonomia organiza entidades segundo semelhanças e diferenças em termos de espaço conceptual. Quer dizer, representa uma partição do espaço em regiões. Uma explicação procura tornar inteligível um fenómeno, respondendo a perguntas como "porquê?" ou "como?". Poderíamos assim pensar que uma explicação é, pelo menos em parte, uma <em>taxonomia de efeitos</em> — não uma taxonomia de objetos, mas uma taxonomia das regularidades que esses objetos exibem e das dimensões causalmente relevantes que as produzem. Assim, uma distinção verdadeiramente diagnóstica e com consequências frutíferas, quer teóricas, quer taxonómicas, obriga-nos a delimitar uma hipótese, um conceito ou uma taxonomia centrais, e a delimitar a hipótese, o conceito ou a taxonomia de contraste. Obriga-nos a escolher quer o nosso posicionamento, quer o inimigo: a melhor alternativa que, por contraste, torna o nosso posicionamento mais informativo e mais exposto à refutação. Chamarei essa opção de opção pelo par mínimo.</p>
+</section>
+<section id="sec-6-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-6-3">6.3 O Par Mínimo</h3>
+<p>O conceito de <strong>par mínimo</strong> foi introduzido e sistematizado por Kenneth L. Pike (1967). Pike foi um antropólogo e linguístico que, entre outras contribuições, se dedicou a preservar linguagens indígenas orais, dotando-as de uma escrita correspondente. Para identificar os fonemas de uma língua, Pike desenvolveu o método dos pares mínimos. O método dos pares mínimos permite apurar quais os sons de uma língua que pertencem ao seu sistema fonológico: agregando, aos pares, palavras isoladas que apenas num som se distinguem e que têm significados diferentes, faz-se o inventário de todas as vogais e de todas as consoantes de uma língua (em posição inicial, medial ou final). Assim, dois itens constituem um par mínimo quando diferem numa única característica e essa diferença é suficiente para distinguir os significados. Um exemplo clássico em português:</p>
+<p><em>pato</em> e <em>gato</em>, diferem apenas no primeiro fonema: <span class="math inline">\(/p/ \leftrightarrow /g/\)</span>. Como a mudança altera o significado da palavra, concluímos que /p/ e /g/ são fonemas distintos do português.</p>
+<p>Um exemplo em filosofia moral ilustra o princípio do par mínimo com precisão. Em filosofia moral, o conceito de <em>altruísmo</em> é melhor delimitado quando comparado com o <em>egoísmo</em> do que quando comparado com o <em>deontológico</em>. A comparação entre altruísmo e deontológico difere em demasiadas dimensões simultaneamente: motivação, estrutura normativa, relação com consequências, agente versus regra. A distinção não isola nada — é ruidosa demais para ser diagnóstica. Já a comparação entre altruísmo e egoísmo mantém constante quase tudo — ambos são teorias da motivação, centradas no agente — e varia apenas numa propriedade: a direção do benefício visado. É um par mínimo motivacional. Isto sugere que a identidade de um conceito não reside nas suas propriedades intrínsecas, mas na sua posição num espaço de contrastes. A versão aqui proposta é mais forte do que o estruturalismo ingénuo de Saussure: não diz que qualquer contraste serve, mas que o contraste diagnóstico é aquele que isola a propriedade causalmente ou criticamente relevante. Não é apenas diferença — é diferença mínima e maximamente informativa.</p>
+<p>Esta estratégia — comparar dois casos que diferem em exatamente uma propriedade — reaparece em duas outras tradições que raramente são lidas em conjunto, mas que partilham a mesma lógica profunda. O método das diferenças de Mill e o método forte de inferência de John Platt.</p>
+<p>O método das diferenças de Mill é o mais explícito logicamente: se um caso em que o fenómeno ocorre e um caso em que não ocorre têm em comum todas as circunstâncias exceto uma, essa circunstância é a causa do fenómeno. A estrutura é exatamente um par mínimo causal — dois mundos iguais em tudo exceto numa propriedade e é a diferença nessa propriedade que explica a diferença no resultado. Mill percebeu que este método só funciona se a propriedade que varia for genuinamente única: se houver mais do que uma diferença entre os dois casos, a inferência colapsa. A exigência de que “todas as outras circunstâncias” sejam iguais pressupõe, implicitamente, que todas as circunstâncias relevantes foram identificadas.</p>
+<p>John Platt, no seu artigo de 1964 na <em>Science</em>, radicaliza Mill numa direção programática. A observação de partida é que certas ciências — como a física de partículas ou a biologia molecular — avançam muito mais depressa do que outras. A diferença não é de inteligência dos praticantes nem de dificuldade intrínseca dos fenómenos: é de método. As ciências rápidas praticam sistematicamente o que Platt chama de <em>strong inference</em>: formular hipóteses alternativas mutuamente exclusivas, desenhar o experimento crítico que elimina pelo menos uma delas e iterar. A inovação de Platt em relação a Mill é dupla: a ênfase na geração explícita das alternativas <em>antes</em> do experimento e a exigência de que as alternativas sejam mutuamente exclusivas e exaustivas relativamente à questão em causa.</p>
+<p>Repare-se que em termos bayesianos (ver capítulo 4), o par mínimo seria sempre aquele que permitiria maximizar o quociente de verossimilhança do teorema de Bayes.</p>
+<p>Os três métodos partilham a mesma estrutura lógica de escolha de pares de hipóteses ou de categorias, escolhendo alternativas cujo contraste seja o mais diagnóstico possível. Como frisamos no capítulo 1, os seres humanos têm uma enorme tendência para buscar informação que corrobore a hipótese mais saliente e para ignorar a informação que a poderia refutar. O que as contribuições de Pike, Mill e Platt nos aconselham, sabiamente, a fazer é pensar em pares. Mas nem todos os pares servem.</p>
+</section>
+<section id="sec-6-4" class="level3">
+<h3 class="anchored" data-anchor-id="sec-6-4">6.4 Pares Mal-Formados</h3>
+<p>Em <em>Exceeding Our Grasp,</em> P. Kyle Stanford (2006) suscita um problema muito relevante neste contexto: o problema das alternativas não concebidas. A tese histórica de Stanford é a de que os cientistas de cada época não foram apenas incapazes de escolher entre as alternativas disponíveis — foram sistematicamente incapazes de conceber as alternativas que viriam a substituir as suas teorias. Newton não concebeu Einstein. Os darwinistas clássicos não conceberam a genética de populações. Esta não é uma ignorância ocasional, é um padrão recorrente que nos dá razão indutiva para crer que acontece também agora, com as nossas melhores teorias.</p>
+<p><em>"We have, throughout the history of science, repeatedly failed to conceive of the alternatives to our current theories that are ultimately confirmed by later evidence."</em></p>
+<div class="direita esquema">
+<p><em>Stanford (2006)</em></p>
+</div>
+<p>O problema das alternativas não concebidas é diferente do subdeterminismo clássico de Quine, que discutimos no Capítulo 2. Quine dizia que há um número infinito de alternativas logicamente possíveis que coincidem com qualquer teoria para explicar qualquer conjunto finito de dados. Stanford diz algo mais forte e mais perturbante: há alternativas genuinamente concebíveis que os cientistas de cada época sistematicamente <em>não concebem</em>. É uma tese sobre os limites da imaginação teórica humana. A distinção calórico/não-calórico era extraordinariamente fértil — gerou toda uma termodinâmica — e era falsa não porque as suas predições falhassem todas, mas porque o espaço conceptual dentro do qual era inevitável era, ele próprio, insuficiente.</p>
+<p>O problema das alternativas não concebidas de Stanford é devastador para qualquer epistemologia que coloque o conceito fecundo (central) no âmago da sua investigação mas sugere uma resposta que reorienta o problema: se o fracasso histórico consiste em não conceber as alternativas certas, então a competência epistémica central não está em construir bons conceitos, está em imaginar bons adversários. A distinção que interessa à ciência é aquela que compara duas alternativas — hipóteses, conceitos, distribuições — iguais em tudo exceto numa propriedade <em>integral</em>, não-compósita, causal ou crítica. Três contributos da filosofia da ciência convergem sobre este ponto de forma independente.</p>
+<div class="marcadores-dourados">
+<ul>
+<li><p>Bedford (1997), no seu diagnóstico da “Not-the-Liver Fallacy”, demonstra que o facto de H ser dissociável de “tudo o resto” não implica que “tudo o resto” constitua uma categoria coerente. O residual lógico ¬H é apenas o complemento da extração de H, não uma entidade com unidade psicológica ou biológica própria. A memória implícita proposta por Schacter (1987) é o seu exemplo paradigmático: demonstrar que os amnésicos preservam capacidades após dano hipocampal prova que existe memória explícita como categoria distinta, mas não prova que “tudo o mais que o amnésico consegue fazer” seja uma categoria natural.</p></li>
+<li><p>Hempel (1945), ao analisar a lógica da confirmação, mostra que a evidência só discrimina quando a alternativa gera distribuições de dados diferentes das que H geraria: confirmar H em relação a uma alternativa não-diferenciada não seleciona entre as infinitas hipóteses contidas nesse residual, deixando o espaço epistémico largamente indeterminado. O paradoxo da confirmação — ou paradoxo dos corvos — surge no artigo de 1945 a que nos referimos no capítulo 3. Uma hipótese universal da forma "Todos os A são B" é confirmada pela observação de um objeto que seja A e B. Um corvo negro confirma "todos os corvos são negros". Tal parece trivialmente correto. Tal como parece igualmente trivial, a condição de equivalência: se uma evidência confirma uma hipótese, confirma igualmente qualquer formulação logicamente equivalente dessa hipótese. Hempel mostra que abandonar esta condição seria absurdo — a confirmação passaria a depender não do conteúdo da hipótese, mas da sua formulação, e um cientista teria de argumentar que é legítimo basear uma predição na hipótese formulada como S₁ mas ilegítimo baseá-la na formulação equivalente S₂. Assim, "Todos os corvos são negros" é logicamente equivalente a "Tudo o que não é negro não é corvo". Assim, a segunda formulação é confirmada por qualquer objeto que não seja negro e não seja corvo. Pela condição de equivalência, o que confirma a segunda hipótese, confirma a primeira. Conclusão: um lápis vermelho, uma folha verde, uma vaca amarela — qualquer não-corvo não-negro — confirma a hipótese de que todos os corvos são negros. A ornitologia em ambiente remoto tornar-se-ia assim possível. Quer dizer, poder-se-ia passar a estudar corvos, inventariando os objetos da sala!</p></li>
+<li><p>Norton (2010), por seu lado, demonstra que a representação probabilística de evidência neutra — aquela que não favorece nem H nem ¬H — confunde neutralidade com desfavorecimento: a aditividade da medida de probabilidade força uma alternativa não especificada (¬H) a acumular toda a probabilidade que H não possui, gerando suporte espúrio para a alternativa por artefacto matemático e não por razão epistémica.</p></li>
+</ul>
+</div>
+<p>O denominador comum destes casos torna-se claro: a alternativa tem de ser bem formada — não apenas logicamente possível, mas epistemicamente bem articulada. Sem isso, a confirmação de H não confirma nada de interessante (Hempel), a dissociação de H não isola coisa alguma (Bedford), e a probabilidade atribuída a ¬H é suporte espúrio por artefacto matemático (Norton). O que os três autores criticam não são as dicotomias em si, mas a confusão entre o grau de articulação que se tem e o grau que se pressupõe ter.</p>
+<p>A boa formação da alternativa não é, contudo, uma propriedade absoluta e atemporal — é relativa ao estado de conhecimento do campo. O que conta como alternativa bem formada em 1987, no contexto da memória implícita, é diferente do que seria considerado bem formado após décadas de investigação sobre primação, condicionamento e aprendizagem motora como processos dissociáveis. A má formação da alternativa não é necessariamente um erro lógico — é, frequentemente, um défice de conhecimento que só se torna visível retrospetivamente. A validade informativa de uma distinção não é, portanto, binária, mas gradual e o seu grau corresponde ao grau de articulação diagnóstica das alternativas que o estado atual do conhecimento permite formular. O problema das alternativas não concebidas de Stanford pode ser relido exatamente nestes termos: os cientistas de cada época não falharam apenas por não conceberem alternativas possíveis, mas por não conseguirem articular alternativas diagnósticas — alternativas com estrutura interna suficiente para gerar predições que a teoria vigente não gerava. O espaço conceptual da física clássica não produzia a alternativa diagnóstica einsteiniana porque o estado de conhecimento ainda não permitia articular “velocidade da luz constante e tempo relativo”. Quando essa articulação se tornou possível, a alternativa malformada da mecânica não-newtoniana tornou-se numa alternativa einsteiniana bem formada e a distinção tornou-se subitamente informativa. A história da ciência pode, assim, ser lida como a progressiva articulação do espaço de alternativas: o que começa como um residual opaco vai sendo estruturado à medida que o campo desenvolve critérios de individuação e teorias com granularidade suficiente para gerar predições específicas.</p>
+<p>No próximo capítulo vamos discutir este processo gradual de formação de pares mínimos concetuais.</p>
+</section>
+<section id="sec-6-5" class="level3">
+<h3 class="anchored" data-anchor-id="sec-6-5">6.5 Contra-Exemplos e Como Lidamos Com Eles</h3>
+<p>Como tenho vindo a defender ao longo deste livro, a matemática e filosofia da ciência partilham uma função essencial: ajudar-nos a formular, testar e criticar argumentos sobre o mundo. Mais do que isso, em minha opinião, partilham uma arquitetura profunda — uma estrutura lógica comum que emerge quando se analisam lado a lado o teste de hipóteses estatístico, a teoria da deteção de sinais, as redes bayesianas e causais, os casos de Gettier da epistemologia analítica e as explicações contrastativas em filosofia da ciência. É essa arquitetura que gostaria de tornar explícita aqui.</p>
+<p>Como primeiro passo nessa direção, vou adaptar o método do diálogo expositivo usado por Lakatos no seu Provas e Refutações (Lakatos, 1976), inspirado em Platão e em Galileu (<em>Diálogo sobre os Dois Principais Sistemas do Mundo</em>, 1632). Os diálogos expositivos têm como principal função transmitir informação, explicar ideias, esclarecer conceitos ou apresentar conhecimentos ao leitor. No caso de Lakatos, o seu objetivo não é apenas didático, mas igualmente demonstrativo da natureza gradual e sinuosa da descoberta matemática. Essa demonstração tornava-se necessária porque enquanto os estudantes das ciências empíricas são frequentemente expostos à história das descobertas, teorias concorrentes, hipóteses falhadas, controvérsias e erros experimentais, os estudantes de matemática, por contraste, são geralmente apresentados apenas com o produto axiomático acabado e polido — definições, teoremas e provas dos quais todos os vestígios do processo histórico foram varridos para debaixo do tapete. Tal cria a ilusão de que a matemática se desenvolve por pura dedução a partir de verdades evidentes, enquanto a ciência se desenvolve através de conjeturas e correções. Mas, para Lakatos, o desenvolvimento real da matemática é muito mais semelhante ao da ciência do que os manuais sugerem: os matemáticos propõem conjeturas, encontram contraexemplos, revêm conceitos e refinam gradualmente as provas.</p>
+<p>De facto, enquanto a estatística e os métodos matemáticos que fazem parte da nossa bagagem de estudantes nos são apresentados como produtos acabados, frequentemente já implementados numa <em>app</em>, o modo como tipicamente aprendemos filosofia e ciências sociais é através da narrativa do seu desenvolvimento. O leitor deste livro já se deve ter apercebido de que quando a estatística emerge como uma <em>app</em> intuitiva no manejamento, esconde muita polémica e muito ranger de dentes…</p>
+<p>Assim, inspirado por Lakatos, nas caixas 11, 12 e 13, apresento diálogos narrativos , relativos a exemplos sobre o Teorema Fundamental da Aritmética, os Casos Gettier (referidos no capítulo 2) e a investigação empírica sobre Modelos de Categorização. Nos três adaptei três noções originais de Lakatos, a saber:</p>
+<ol type="i">
+<li><p>Cláusula de Exclusão de Monstros (<em>Monster-Barring</em>). Os monstros são contra-exemplos “patológicos” por potencialmente refutarem um teorema ou uma teoria, mas o seu potencial de refutação é travado por terem uma natureza que é considerada ilegítima.</p></li>
+<li><p>Cláusula de Exclusão de Exceções (<em>Exception-Barring</em>). Aqui, o contraexemplo é admitido, mas circundado de restrições que tornam o seu potencial de refutação largamente evitável.</p></li>
+<li><p>Cláusula de Incorporação de Lemas (<em>Lemma-Incorporation</em>). Aqui, um conjunto de novos de pressupostos (ou teoremas) intermedeia o teorema ou a teoria e o contraexemplo, perdendo o contraexemplo, a sua natureza monstruosa (ou seja, o seu potencial de refutação).</p></li>
+</ol>
+<p>A estas três noções subjaz uma cláusula tácita, comum às três: <em>nunca mudar os axiomas</em>. Cada estratégia opera sobre a definição (i), sobre o domínio (ii) ou sobre a prova (iii) — nunca sobre o núcleo axiomático, que permanece intocado. Mudar um axioma não constitui uma quarta resposta ao monstro; equivale a abandonar o próprio jogo informal, pré-axiomático, em que as três se movem. É essa recusa partilhada que as identifica como manobras da <em>lógica da descoberta</em>, e não da arrumação dedutiva que só <em>a posteriori</em> congela os axiomas.</p>
+<p>Há ainda uma forma mais radical de revisão: reconhecer que o espaço inteiro foi mal escolhido. Esta forma corresponde ao que Kuhn chamou uma mudança de paradigma — que discutimos a fundo no Capítulo 2. Em termos do par mínimo, uma mudança de paradigma é o reconhecimento de que as propriedades que se julgavam integrais eram, afinal, compósitas, e que nenhuma dissociação dentro do espaço existente as pode separar. A passagem da química do flogístico à química do oxigénio não foi a revisão de uma fronteira: foi o reconhecimento de que "flogístico" não era uma propriedade integral, mas um nome para múltiplos fenómenos que o novo espaço separaria.</p>
+<p>Para além destas noções que mapeiam o desenvolvimento dos vários tópicos, recorro ao formato narrativo de Lakatos (um professor em diálogo com os seus alunos reproduzindo o desenvolvimento histórico e conceptual do tópico, aquilo a que Lakatos chamava de reconstrução racional, como vimos no capítulo 2). O que procuro alcançar no espírito do leitor com estes diálogos não é tanto o conhecimento específico acerca de cada tópico, mas sim a tomada consciência da similitude do desenvolvimento de cada tópico e das disciplinas que aqui exemplificam.</p>
+<div class="topico-box">
+<p><strong>CAIXA 11 - O Monstro da Unidade</strong></p>
+<p><em>Um Diálogo ao Estilo de Lakatos</em></p>
+<div class="dialogo">
+<p><strong>Professor:</strong> Vamos então enunciar o nosso teorema de hoje. Todo o número inteiro maior que 1 pode ser decomposto em fatores primos de forma única, a menos da ordem dos fatores.</p>
+<p><strong>Beta:</strong> Mas, professor, o que é exatamente um número primo?</p>
+<p><strong>Professor:</strong> Um número primo é um inteiro maior que 1 que não tem divisores além de 1 e de si mesmo.</p>
+<p><strong>Alfa:</strong> Espere — maior que 1? Porquê tal restrição? O 1 divide qualquer número sem deixar resto. Tem todas as propriedades de um primo exceto... bem, exceto que o excluímos por decreto.</p>
+<p><strong>Professor:</strong> É uma definição. As definições não precisam de justificação.</p>
+<p><strong>Beta:</strong> Com respeito, professor, isso é exatamente o que Lakatos diria que não devemos dizer.</p>
+<p><em>[Risos na sala]</em></p>
+<p><strong>Alfa:</strong> Deixe-me propor então: suponha que 1 é primo. O teorema ainda seria verdadeiro?</p>
+<p><strong>Professor:</strong> Veja por si mesmo.</p>
+<p><strong>Alfa:</strong> Tomemos o número 12. A sua factorização é 2² · 3. Mas se 1 é primo, então também posso escrever 12 = 1 · 2² · 3, ou 12 = 1² · 2² · 3, ou 12 = 1⁷ · 2² · 3. Temos infinitas factorizações distintas de cada número inteiro.</p>
+<p><strong>Beta:</strong> Portanto, o teorema é falso se 1 for primo.</p>
+<p><strong>Alfa:</strong> Ou o teorema é verdadeiro e 1 não é primo. A questão é: qual deles sacrificamos?</p>
+<p><strong>Professor:</strong> Claramente sacrificamos a primicidade do 1. O teorema é demasiado importante.</p>
+<p><strong>Beta:</strong> Mas isso é exatamente uma cláusula de exclusão de monstros, professor. Estamos a redefinir o conceito de primo para proteger o teorema. Não estamos a descobrir que 1 não é primo — estamos a decidir que não é primo.</p>
+<p><strong>Professor:</strong> E qual seria a alternativa?</p>
+<p><strong>Beta:</strong> Poderíamos reformular o teorema: "toda a factorização prima é única a menos da ordem e de fatores iguais a 1." O teorema sobrevive, o 1 permanece primo, e somos mais transparentes sobre o que estamos a fazer.</p>
+<p><strong>Gama:</strong> Isso é a cláusula de exclusão de exceções de Lakatos. Aceitamos o monstro, mas encarceramo-lo na jaula das condições.</p>
+<p><strong>Alfa:</strong> Ambas as estratégias salvam o teorema. A questão é qual delas nos ensina mais.</p>
+<p><strong>Delta</strong> (que esteve calado até agora): Posso sugerir uma terceira via?</p>
+<p><strong>Professor:</strong> Por favor.</p>
+<p><strong>Delta:</strong> Perguntemos o porquê de o 1 destruir a primicidade. Precisamos de perceber o que torna o 1 diferente de qualquer primo.</p>
+<p><strong>Alfa:</strong> Em que sentido diferente? O 1 divide tudo, tal como qualquer primo divide os seus múltiplos...</p>
+<p><strong>Delta:</strong> Não é aí que está a diferença. A diferença está no inverso multiplicativo.</p>
+<p><strong>Beta:</strong> O que é isso exatamente?</p>
+<p><strong>Delta:</strong> O inverso multiplicativo de um número x é aquele pelo qual tens de o multiplicar para obter 1 — o elemento neutro da multiplicação. Formalmente, é o número y tal que x · y = 1.</p>
+<p><strong>Alfa:</strong> Nos reais isso é simplesmente o recíproco. O inverso de 3 é 1/3, porque 3 · 1/3 = 1. O inverso de 7 é 1/7.</p>
+<p><strong>Delta:</strong> Exactamente. Mas agora restrinjamo-nos aos inteiros. Para que x · y = 1 com x e y ambos inteiros, quais são as soluções possíveis?</p>
+<p><strong>Gama:</strong> Podemos ter 1 · 1 = 1. E também (−1) · (−1) = 1. Apenas esses casos.</p>
+<p><strong>Delta:</strong> Precisamente. Nos inteiros, apenas o 1 e o −1 têm inversos multiplicativos. O 2 não tem inverso inteiro — porque 1/2 não é inteiro. Nem o 3, nem o 5, nem nenhum primo.</p>
+<p><strong>Beta:</strong> Portanto, o 1 tem uma propriedade que nenhum primo tem.</p>
+<p><strong>Delta:</strong> Mais do que isso: os matemáticos chamam de unidades a estes elementos que têm inverso multiplicativo dentro do sistema. E as unidades são precisamente os elementos que destroem a unicidade da factorização se forem incluídos como primos, porque podes multiplicar qualquer factorização por 1 quantas vezes quiseres sem alterar o produto.</p>
+<p><strong>Professor:</strong> Mostre-nos a taxonomia que isso implica.</p>
+</div>
+<table class="tabela-simples caption-top table" data-quarto-postprocess="true">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th">Categoria</th>
+<th data-quarto-table-cell-role="th">Definição</th>
+<th data-quarto-table-cell-role="th">Exemplos</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Unidades</td>
+<td>têm inverso multiplicativo</td>
+<td>1 e −1</td>
+</tr>
+<tr class="even">
+<td>Primos</td>
+<td>irredutíveis sem inverso</td>
+<td>2, 3, 5, 7, …</td>
+</tr>
+<tr class="odd">
+<td>Compostos</td>
+<td>produto de primos</td>
+<td>4, 6, 9, 12, …</td>
+</tr>
+</tbody>
+</table>
+<div class="dialogo">
+<p><strong>Gama:</strong> Então o 1 não é um primo defeituoso. É um objeto de uma categoria completamente diferente.</p>
+<p><strong>Delta:</strong> Exatamente. A distinção correta não é primo versus não-primo. É unidade versus primo versus composto. E o Teorema Fundamental da Aritmética não é sobre primos versus não-primos — é sobre a estrutura multiplicativa gerada por elementos não invertíveis e irredutíveis.</p>
+<p><strong>Gama:</strong> Isso é a estratégia de incorporação de lemas (teoremas intermédios) de Lakatos. Estamos a analisar por que a prova falha para o 1, estamos a identificar o lema oculto que faltava, a noção de unidade, e a incorporá-lo explicitamente na definição.</p>
+<p><strong>Professor:</strong> *(reflectindo)* E curiosamente, quando fazemos isso, a definição que obtemos generaliza-se perfeitamente para além dos inteiros — para anéis, para domínios de factorização única — enquanto as outras duas estratégias não se generalizam de forma tão limpa.</p>
+<p><strong>Beta:</strong> Então o monstro ensinou-nos algo que a definição original escondia.</p>
+<p><strong>Delta:</strong> O monstro era a definição correta à espera de ser descoberta.</p>
+<p><strong>Alfa:</strong> Mas note-se o que aconteceu historicamente. Durante séculos os matemáticos incluíam o 1 nos primos. Euclides não o excluía explicitamente. Foi apenas no século XIX, quando a teoria dos anéis começou a desenvolver-se, que a exclusão se tornou consensual — não por razão lógica elementar, mas porque a matemática mais profunda tornava a distinção necessária.</p>
+<p><strong>Professor:</strong> O que sugere que a definição 'correcta' de primo não estava disponível antes de existir teoria suficiente para a motivar.</p>
+<p><strong>Beta:</strong> Lakatos diria exatamente isso. As definições não precedem as provas — crescem com elas.</p>
+<p><strong>Alfa:</strong> Posso levantar um último incómodo?</p>
+<p><strong>Professor:</strong> Levante.</p>
+<p><strong>Alfa:</strong> Quando dizemos que excluímos o 1 para preservar o Teorema Fundamental da Aritmética — estamos a admitir que a definição de primo depende do teorema que queremos provar. Isso não é circular?</p>
+<p><strong>Delta:</strong> É circular — mas não viciosamente. É o tipo de circularidade que Lakatos chama de refinamento conceptual progressivo. O teorema e a definição evoluem juntos, cada um tornando o outro mais preciso. Não há um ponto de Arquimedes exterior ao qual nos possamos ancorar.</p>
+<p><strong>Professor:</strong> E é exatamente aqui que a matemática se distingue da imagem que dela fazemos. Não é um edifício construído de baixo para cima sobre fundações inabaláveis. É mais parecido com um barco que reconstruímos em pleno mar — tábua por tábua, sem nunca poder sair dele.</p>
+<p><strong>Beta:</strong> O barco de Neurath.</p>
+<p><strong>Professor:</strong> O próprio.</p>
+<p><em>[Silêncio na sala]</em></p>
+</div>
+<p><em>Repare-se no passo que nenhuma das personagens deu: em momento algum propôs abandonar o próprio Teorema Fundamental da Aritmética. Sacrificaram a primalidade do 1 — redefiniram o conceito, incorporaram o lema do inverso multiplicativo —, mas o teorema permaneceu o ponto fixo intocado. Trocar esse compromisso, e não a definição que o rodeia, é o análogo, aqui, de</em> mudar o axioma<em>: a saída que a lógica da descoberta só toma quando as três cláusulas se esgotam.</em></p>
+</div>
+<div class="topico-box">
+<p><strong>CAIXA 12 - Os Monstros do Conhecimento</strong></p>
+<p>Os Casos Gettier em Diálogo ao Estilo de Lakatos</p>
+<div class="dialogo">
+<p><strong>Professor:</strong> Vamos enunciar o conceito hoje em discussão. Desde Aristóteles que o conhecimento é definido como crença verdadeira justificada. Examinemos esta definição.</p>
+<p><strong>Beta:</strong> O que vale exatamente como justificação?</p>
+<p><strong>Professor:</strong> Justificação é o que separa o conhecimento da mera intuição. Se um agente tem boas razões para acreditar em P a crença está justificada — se tem evidência, perceção fiável, inferências válidas, isto é, razões que qualquer pessoa racional nas mesmas circunstâncias partilharia.</p>
+<p><strong>Alfa:</strong> E se as razões forem boas, mas a ligação ao mundo for apenas acidental?</p>
+<p><strong>Professor:</strong> Não percebo a pergunta.</p>
+<p><strong>Alfa:</strong> Deixe-me explicar propondo um caso. Smith tem excelentes razões para acreditar que Jones vai ser contratado — o Diretor disse-o explicitamente. Smith observou também que Jones tem dez moedas no bolso. Infere então: <em>"o candidato que vai ser contratado tem dez moedas no bolso"</em>. A crença é verdadeira, está bem justificada. Mas, afinal, é Smith quem é contratado — e ele tem, sem saber, dez moedas no bolso.</p>
+<p><strong>Professor:</strong> Isso é impossível de acontecer na prática.</p>
+<p><strong>Beta:</strong> Lakatos diria que quando uma coincidência destrói um teorema, o problema não está na coincidência.</p>
+<p><strong>Gama:</strong> Criamos um monstro, professor.</p>
+<p><strong>Professor:</strong> Bem. O caso é problemático. Mas a solução é simples: a justificação de Smith estava baseada numa <em>crença intermédia falsa</em>. Smith acreditava que Jones ia ser contratado — e isso é falso. Portanto: conhecimento é crença verdadeira justificada <em>por razões todas elas verdadeiras</em>.</p>
+<p><strong>Gama:</strong> <em>Isso é aquilo a que Lakatos chamava Cláusula para Exclusão de Monstros.</em> Redefine-se a justificação para excluir o caso.</p>
+<p><strong>Professor:</strong> É uma clarificação, não uma exclusão.</p>
+<p><strong>Gama:</strong> A distinção escapa-me.</p>
+<p><strong>Alfa:</strong> Posso propor outro caso que não envolve crenças intermédias falsas?</p>
+<p><strong>Professor:</strong> <em>(com hesitação)</em> Avance.</p>
+<p><strong>Alfa:</strong> Estou a olhar para um relógio na parede. Marca 14h37. Acredito que são 14h37. São de facto 14h37. Estou justificado porque confio naquele relógio, que nunca me falhou. Mas o relógio parou exatamente há 12 horas. Não há crença intermédia falsa — o relógio marca mesmo 14h37, é mesmo fiável do meu ponto de vista. E, ainda assim, não sei que horas são.</p>
+<p><em>[Pausa longa]</em></p>
+<p><strong>Gama:</strong> Não há crença intermédia falsa aqui. A justificação está intacta. E o teorema falha.</p>
+<p><strong>Professor:</strong> Muito bem. Então a condição correta não é que as razões sejam verdadeiras, mas que a crença seja <em>causalmente produzida</em> da maneira certa. Conhecimento é crença verdadeira justificada <em>causalmente conectada</em> com os factos que a tornam verdadeira.</p>
+<p><strong>Gama:</strong> É o que Lakatos chama de Cláusula para Exclusão de Exceções. Aceitamos os monstros como exceções e acrescentamos uma condição para os contornar.</p>
+<p><strong>Delta:</strong> Mas acrescentar uma quarta condição não resolve o problema — multiplica-o. Porque agora temos de saber o que conta como conexão causal correta. E isso gera novos casos de Gettier de ordem superior.</p>
+<p><strong>Alfa:</strong> Delta tem razão. A condição causal é ela própria uma crença verdadeira justificada à espera de ser Gettierizada.</p>
+<p><strong>Beta:</strong> Posso propor um terceiro caso?</p>
+<p><strong>Professor:</strong> <em>(com cansaço resignado)</em> Avance.</p>
+<p><strong>Beta:</strong> Henry está a conduzir pelo campo. Vê o que parece ser um celeiro e acredita que é um celeiro. É, de facto, um celeiro — o único celeiro real naquela zona. Mas toda a área está repleta de fachadas de celeiro construídas para um filme: estruturas de cartão que, do lado da estrada, são indistinguíveis de celeiros reais. Henry não sabe nada disso. O seu processo percetual é perfeitamente normal — os seus olhos funcionam, a luz é boa, a distância é adequada. E a crença é <em>causalmente produzida</em> pelo celeiro real. Sabe Henry que há um celeiro à sua frente?</p>
+<p><strong>Professor:</strong> Intuitivamente, diria que não.</p>
+<p><strong>Beta:</strong> Mas porquê? A crença é verdadeira. A justificação é impecável. A conexão causal existe. E ainda assim falta algo.</p>
+<p><strong>Delta:</strong> Este caso tem uma estrutura diferente dos anteriores. Não é uma crença intermédia falsa. Não é uma falha causal. É o <em>ambiente</em> que está errado.</p>
+<p><strong>Gama:</strong> Este caso é da autoria de Goldman que defende que Henry não possui verdadeiro conhecimento sobre aquele celeiro porque não consegue <em>discriminar</em> UM celeiro real das alternativas relevantes que existem no ambiente. A sua visão é globalmente fiável — na vasta maioria dos ambientes, olhar para celeiros produz crenças verdadeiras. Mas é localmente não fiável — neste ambiente particular, o mesmo processo produziria, com probabilidade elevada, falsas crenças.</p>
+<p><strong>Alfa</strong>: Acho que ouvi há pouco tempo uma noção parecida sobre diagnóstico médico, teste de hipótese e discriminação entre distribuições de ruído e de ruído+sinal.</p>
+<p><strong>Beta</strong>: Sim, é a Teoria da Deteção de Sinais e indica qual a forma de otimizar o critério de resposta.</p>
+<p><strong>Delta:</strong> Mas, voltando atrás<strong>,</strong> isto quer dizer que um processo de geração de conhecimentos pode ser globalmente fiável, mas localmente não fiável. Essa é a dissociação que o caso isola.</p>
+<p><strong>Alfa:</strong> O par mínimo, por assim dizer. Henry e um condutor numa região normal são iguais em tudo exceto numa propriedade: a presença de alternativas perceptualmente equivalentes no ambiente imediato. Essa propriedade é exatamente o que a distinção entre conhecimento e não conhecimento aqui é discriminada. Nenhum processo de geração de conhecimentos é válido ou inválido em si próprio; depende da semelhança das alternativas que se pretendem discriminar.</p>
+<p><strong>Delta:</strong> <em>(que esteve calado)</em> Posso reformular o problema em termos mais estruturais?</p>
+<p><strong>Professor:</strong> Por favor.</p>
+<p><strong>Delta:</strong> O que os três casos têm em comum é uma dissociação entre duas componentes que o teorema original tratava como uma só. A <em>componente interna</em> — as razões do agente, a cadeia inferencial, o processo percetual — e a <em>componente externa</em> — a conexão do processo ao mundo, a fiabilidade no ambiente relevante. O teorema original, ao usar a palavra "justificação", agregou estas duas componentes num único conceito homogéneo. Os casos de Gettier revelam que estas componentes são dissociáveis.</p>
+<p><strong>Gama:</strong> Recorramos à cláusula de incorporação de lemas (teoremas intermédios). Em vez de barrar o monstro ou criar exceções, incorporamos a sua lição: "justificação" era um nome para pelo menos duas propriedades distintas que os casos dissociam.</p>
+<p><strong>Alfa:</strong> E os celeiros de Goldman acrescentam uma precisão que os casos clássicos não tinham: a dissociação não ocorre apenas no percurso inferencial — ocorre na relação entre o processo e o <em>tipo de ambiente</em>. A justificação tem uma dimensão interna e uma dimensão ambiental que podem divergir.</p>
+<p><strong>Delta:</strong> Exatamente. O espaço conceptual original tinha dimensões a menos. Não se tratava de mover uma fronteira — tratava-se de acrescentar um eixo.</p>
+<p><strong>Alfa:</strong> Mas isso cria um novo problema. Se a justificação depende do ambiente, e o agente pode não conhecer o seu ambiente, então a justificação torna-se algo exterior ao agente e indetetável por introspeção. O agente pode estar justificado sem o saber, e não-justificado sem o saber. Perde-se a dimensão normativa.</p>
+<p><strong>Delta:</strong> Esse é exatamente o debate entre internalismo e externalismo que Goldman desencadeou. O internalista defende que a justificação deve ser acessível ao agente, que deve ser capaz de supervisionar os seus estados mentais. O externalista defende que a justificação é o que, de facto, conecta a crença ao mundo de forma fiável, independentemente do que o agente sabe sobre essa conexão.</p>
+<p><strong>Gama:</strong> E ambas as posições têm os seus próprios monstros.</p>
+<p><strong>Beta:</strong> Dois monstros, dois programas de investigação, nenhuma resolução definitiva.</p>
+<p><strong>Gama:</strong> O que é, diria Lakatos, o estado normal de uma ciência viva.</p>
+</div>
+<div class="direita">
+<p><em>“A distinção entre o que o agente tem dentro e o que o mundo tem lá fora é exatamente a dimensão que os casos de Gettier forçaram a tornar explícita.”</em></p>
+<p>Goldman(2012)</p>
+</div>
+<p><em>Também aqui a saída nunca tomada é a mais radical: abandonar a própria análise tripartida do conhecimento como crença verdadeira justificada. As personagens acrescentaram condições — anti-sorte, um eixo ambiental —, nunca demoliram o esquema de crença verdadeira justificada. Tratar o conhecimento como primitivo inanalisável seria mudar o axioma — a resposta que só se dá quando as três cláusulas já não bastam.</em></p>
+</div>
+<div class="topico-box">
+<p><strong>CAIXA 13 - O Monstro da Prototipicidade</strong></p>
+<p><em>Um diálogo ao estilo de Lakatos sobre o modelo prototípico de Rosch</em></p>
+<div class="dialogo">
+<p><strong>Professor —</strong> Vamos enunciar a teoria hoje em discussão, a teoria dos protótipos. <em>Uma categoria é representada por um protótipo — uma abstração das propriedades mais frequentes e salientes dos seus membros. A pertença à categoria é determinada pela semelhança ao protótipo, e os membros mais típicos são os que mais se assemelham a ele.</em></p>
+<p><strong>Alfa —</strong> O que é exatamente o protótipo? Um exemplar real que escolhemos como referência? Uma média estatística dos membros?</p>
+<p><strong>Professor —</strong> Uma representação abstrata. Não é nenhum exemplar concreto — é o sumário cognitivo das propriedades centrais da categoria. Rosch mostrou que, quando pedimos a participantes que imaginem um pássaro típico, eles convergem num conjunto estreito de atributos: voa, tem asas, canta, tem tamanho médio. Esse conjunto é o protótipo.</p>
+<p><strong>Beta —</strong> E essa representação está algures na mente, com existência autónoma?</p>
+<p><strong>Professor —</strong> Sim. É uma estrutura de memória que se forma por abstração a partir dos exemplares encontrados. Uma vez formada, funciona como padrão de comparação para classificar novos casos.</p>
+<p><strong>Gama —</strong> Então o teorema tem dois componentes: <em>um componente estrutural</em> — o protótipo existe como representação abstrata — e <em>um componente funcional</em> — a categorização opera por comparação ao protótipo.</p>
+<p><strong>Professor —</strong> Exatamente assim.</p>
+<p><strong>Beta —</strong> Bem. Consideremos o pinguim. É um pássaro — todos concordamos. Mas não voa, não canta, não tem tamanho médio, vive no gelo, nada como um peixe. A sua semelhança ao protótipo PÁSSARO é baixa. O teorema diz que a pertença é determinada pela semelhança ao protótipo. Mas o pinguim <em>pertence</em> à categoria. Portanto o teorema é falso.</p>
+<p><strong>Professor —</strong> O pinguim é um pássaro <em>atípico</em>. O modelo nunca disse que todos os membros têm semelhança máxima ao protótipo — disse que a tipicidade varia com a semelhança. O pinguim está na categoria, mas tem baixa tipicidade. Isso é uma previsão do modelo, não uma refutação.</p>
+<p><strong>Alfa</strong> – Eu chamar-lhe-ia uma cláusula de exclusão de monstros como Lakatos, mas enfim…</p>
+<p><strong>Beta —</strong> Mas então o que determina a pertença? Se não é a semelhança ao protótipo, o que é?</p>
+<p><strong>Professor —</strong> A pertença é determinada por um <em>limiar</em> de semelhança. Acima do limiar, membro; abaixo, não-membro.</p>
+<p><strong>Gama —</strong> <em>[para os outros, em voz baixa]</em> Atenção: o professor acabou de acrescentar um parâmetro ao modelo — o limiar — que não estava no enunciado original. Isto é uma modificação da teoria.</p>
+<p><strong>Beta —</strong> E onde está esse limiar? Como o determinamos sem circularidade? Se dizemos que o pinguim está acima do limiar porque é um pássaro, e que é um pássaro porque está acima do limiar, estamos a andar em círculos.</p>
+<p><strong>Professor —</strong> O limiar é determinado empiricamente, pela estrutura da categoria natural.</p>
+<p><strong>Beta —</strong> Mas isso é dizer que a teoria é verdadeira porque os dados dizem que é. Não é uma explicação — é uma redescrição.</p>
+<p><strong>Alfa —</strong> Posso lançar um segundo monstro? Rosch e Mervis mostraram que as categorias naturais preservam correlações entre atributos: as coisas que têm penas tendem a ter bico, a voar, a cantar. Um modelo de protótipo que representa apenas os <em>valores médios</em> de cada atributo isoladamente perde essas correlações. O protótipo é um vetor de médias — não captura o facto de que tamanho pequeno e voar <em>coocorrem</em>.</p>
+<p><strong>Professor —</strong> Essa é uma crítica à implementação mais simples do modelo, não ao modelo em si. O protótipo pode incluir informação sobre correlações — pode ser enriquecido com estrutura de covariância.</p>
+<p><strong>Beta —</strong> Mas um protótipo enriquecido com correlações começa a assemelhar-se perigosamente a uma média de exemplares. Qual é então a diferença entre o protótipo e a memória dos casos individuais?</p>
+<p><strong>Professor —</strong> A diferença é que o protótipo é uma <em>representação única e abstrata</em>, não uma coleção de instâncias. É mais económico computacionalmente — não precisamos de armazenar cada exemplar.</p>
+<p><strong>Gama —</strong> Professor, o que está a fazer agora é diferente do movimento anterior. Desta vez não está a dizer que o monstro não é um monstro — está a dizer que o teorema se aplica apenas a certas implementações do protótipo. Está a restringir o domínio do teorema.</p>
+<p><strong>Professor —</strong> <em>[hesita]</em> Estou a dizer que o teorema correto é sobre o protótipo enriquecido, não sobre a versão empobrecida.</p>
+<p><strong>Beta —</strong> Mas o teorema original não fazia essa distinção. Estava a postular um protótipo simples. Agora está a abrigar-se numa noção de protótipo mais complexa que ainda não está especificada. Onde fica o poder preditivo?</p>
+<p><strong>Alfa</strong> – Em lado nenhum. A este tipo de argumentação, eu chamar-lhe-ia uma cláusula de exclusão de exceções como Lakatos</p>
+<p><strong>Alfa (continuando) —</strong> Mas há um monstro ainda mais inquietante. Posner e Keele realizaram o seguinte experimento: apresentaram a uma amostra de participantes um conjunto de padrões geométricos distorcidos, derivados de um protótipo que <em>nunca foi apresentado</em>. No final da aprendizagem, os sujeitos classificavam o protótipo não-apresentado mais rapidamente e com mais confiança do que os exemplares que tinham visto. Como é que o protótipo pode ser a representação armazenada se nunca entrou no sistema?</p>
+<p><strong>Professor —</strong> Esse resultado é precisamente a evidência mais forte para o modelo. O sistema <em>abstrai</em> o protótipo a partir dos exemplares apresentados — extrai a tendência central sem que o protótipo alguma vez tenha sido um estímulo. É exatamente o que um modelo de abstração prevê.</p>
+<p><strong>Beta —</strong> Ou então o sistema simplesmente armazenou os exemplares que viu, e o protótipo não-apresentado é mais facilmente classificado porque tem alta semelhança <em>média</em> com muitos exemplares armazenados. Não precisamos de postular abstração — o protótipo emerge da estrutura dos exemplares sem ser representado separadamente.</p>
+<p><strong>Professor —</strong> Mas isso é o modelo exemplarista que parte de pressupostos completamente diferentes.</p>
+<p><strong>Beta —</strong> E eu estou a dizer que os dados do protótipo nunca-apresentado são <em>compatíveis com ambos os modelos</em>. Não distinguem entre eles. Portanto não são evidência específica para o protótipo.</p>
+<p><strong>Gama —</strong> Este é o problema mais sério até agora. Não é um monstro que invalida o teorema — é um monstro que mostra que o teorema é <em>indiferenciável</em> de uma teoria rival com base nestes dados.</p>
+<p><strong>Professor —</strong> <em>[silêncio breve]</em> Tens razão. Precisamos de dados que o modelo exemplarista não consiga explicar e o prototípico explique.</p>
+<p><strong>Delta —</strong> <em>(que não tinha falado até agora)</em> Talvez o problema esteja na prova, não no teorema.</p>
+<p><strong>Professor —</strong> Explica-te, Delta.</p>
+<p><strong>Delta —</strong> O teorema diz que a categorização opera por semelhança ao protótipo. Mas que propriedade do protótipo torna possível essa comparação? Implicitamente, o teorema assume um lema que nunca foi enunciado: <em>o protótipo ocupa o centro geométrico do espaço de semelhança da categoria.</em></p>
+<p><strong>Alfa —</strong> Em que sentido centro geométrico?</p>
+<p><strong>Delta —</strong> Se representarmos cada membro da categoria como um ponto num espaço multidimensional de atributos, o protótipo é o centróide — o ponto cuja distância média a todos os membros é mínima. É isso que faz o protótipo ser <em>central</em>. Sem esse lema, a noção de semelhança ao protótipo não tem conteúdo preciso.</p>
+<p><strong>Professor —</strong> Aceito. O protótipo é o centróide do espaço da categoria. Isso está implícito no modelo.</p>
+<p><strong>Delta —</strong> Mas se o protótipo é o centróide, então as suas propriedades são funções das propriedades dos membros. Não é uma representação autónoma — é uma função derivada da distribuição dos exemplares. Isto tem uma consequência importante.</p>
+<p><strong>Beta —</strong> Qual?</p>
+<p><strong>Delta —</strong> O pinguim atípico, as correlações entre atributos, o protótipo nunca-apresentado — todos esses monstros surgem porque assumimos que o protótipo é uma representação <em>armazenada</em>. Mas se o protótipo é o centróide, ele pode ser <em>calculado</em> a partir dos exemplares em vez de armazenado. Os monstros não refutam o teorema — mostram que a prova continha um lema oculto sobre a natureza da representação.</p>
+<p><strong>Alfa</strong> – O que Lakatos chama incorporação de um lema.</p>
+<p><strong>Gama —</strong> E ao tornar o lema explícito, o teorema muda de forma. Já não diz: <em>existe uma representação protótipo na memória</em>. Diz: <em>a categorização é equivalente à comparação com o centróide da distribuição de exemplares</em>. Isso é um teorema diferente — e mais parcimonioso.</p>
+<p><strong>Professor —</strong> <em>[pausa longa]</em> Se o protótipo é o centróide calculado a partir dos exemplares, então a diferença entre o modelo prototípico e o exemplarista é uma diferença sobre <em>quando</em> e <em>como</em> se faz o cálculo — não sobre o que está na memória.</p>
+<p><strong>Beta —</strong> Exatamente. O modelo prototípico clássico diz: abstraímos o protótipo durante a aprendizagem e armazenamo-lo. O modelo exemplarista diz: armazenamos os exemplares e calculamos a semelhança no momento da classificação. Ambos chegam ao mesmo resultado porque ambos operam sobre a mesma distribuição subjacente.</p>
+<p><strong>Delta —</strong> E o lema oculto — <em>o protótipo é o centróide</em> — é o que os une. Uma vez que o tornamos explícito, percebemos que a disputa empírica entre os dois modelos não é sobre o <em>resultado</em> da categorização, mas sobre a <em>arquitetura</em> computacional: abstração prévia versus cálculo em tempo real.</p>
+<p><em>[Pausa. Épsilon abre um caderno e faz algumas anotações antes de continuar.]</em></p>
+<p><strong>Épsilon —</strong> Então os monstros — o pinguim, as correlações, o protótipo nunca-apresentado — não destruíram o programa. Cada um revelou um lema oculto, obrigou a uma reformulação e, no final, a teoria que sobrevive é mais precisa e mais heurística do que a que começou. E muito diferente.</p>
+<p><strong>Épsilon —</strong> Indo para além de Lakatos, à incorporação de lemas, chamaria eu, a cláusula Batman. Pelo menos, no caso do Pinguim.</p>
+<p><em>[Risos na sala…]</em></p>
+</div>
+<p>E, uma vez mais, o axioma que ninguém mudou é o próprio modelo prototípico. Em vez de o abandonarem por uma arquitetura exemplarista, reinterpretaram o protótipo como eco — o centróide calculado a partir dos exemplares —, salvando o programa por incorporação de lema. Substituir o modelo, e não remendá-lo, seria <em>mudar o axioma</em>: a saída que, também aqui, só a exaustão das outras três tornaria necessária.</p>
+</div>
+</section>
+<section id="sec-6-6" class="level3">
+<h3 class="anchored" data-anchor-id="sec-6-6">6.6 Um Ciclo Unificado da Inferência Racional</h3>
+<p>Podemos agora articular a estrutura unificada que emerge da confluência de todas estas ideias. O conhecimento avança — nas ciências, na filosofia e na vida prática — através de um ciclo de cinco momentos que se repetem em escalas diferentes, todos eles operações sobre espaços conceptuais.</p>
+<p><span class="rotulo-dourado"><strong>O primeiro momento é a construção do espaço</strong></span>: escolher as dimensões-atributo relevantes e definir as regiões que correspondem às categorias ou hipóteses em jogo. Esta escolha é sempre uma hipótese sobre a estrutura causal do mundo — sobre quais os atributos que têm poder discriminativo genuíno.</p>
+<p><span class="rotulo-dourado"><strong>O segundo momento é a imaginação do adversário mínimo</strong></span>: antes de qualquer observação, perguntar qual a alternativa que difere da hipótese em exatamente uma propriedade bem definida (não-compósita).</p>
+<p><span class="rotulo-dourado"><strong>O terceiro momento é a localização e discriminação</strong></span>: situar uma observação no espaço construído e determinar a que região pertence. A qualidade da discriminação depende da separação geométrica entre as regiões — a nossa velha conhecida <em>d'</em> da teoria da deteção de sinais — e a escolha da fronteira tem sempre uma componente normativa que reflete os custos relativos dos dois tipos de erro de classificação.</p>
+<p><span class="rotulo-dourado"><strong>O quarto momento é a identificação das anomalias</strong></span>: encontrar pontos do espaço que a partição existente não classifica adequadamente. O contraexemplo filosófico, o caso de Gettier, a observação estatisticamente anómala e o caso clínico atípico são todos instrumentos para identificar estas anomalias geométricas — pontos que revelam que a distinção usada era compósita onde se julgava integral.</p>
+<p><span class="rotulo-dourado"><strong>O quinto momento é a revisão do espaço</strong></span>: decidir se a anomalia exige mover uma fronteira dentro do espaço existente, acrescentar uma nova dimensão ou substituir o espaço inteiro. Esta decisão não tem resposta algorítmica: depende da densidade das anomalias, da disponibilidade de espaços alternativos e dos custos relativos de revisão e de conservação. É aqui que o juízo racional — filosófico e científico — é insubstituível. E é aqui que o problema das alternativas não concebidas de Stanford emerge com toda a força: não sabemos, antes do novo espaço ser concebido, aquilo em que o espaço atual é insuficiente.</p>
+<div class="sumario-box">
+<p><strong>Sumário do Capítulo 6</strong></p>
+<p><span class="rotulo-dourado"><strong>Filosofia e matemática da ciência: dois vocabulários, uma função.</strong></span> A separação institucional entre filosofia analítica e ferramentas formais da ciência é uma convenção académica, não uma necessidade intelectual. Ambas partilham a mesma função epistémica: construir espaços conceptuais adequados, localizar fenómenos nesses espaços, traçar fronteiras entre regiões de forma racional e rever os espaços quando a pressão das anomalias se torna suficiente.</p>
+<p><span class="rotulo-dourado"><strong>A geometria comum da inferência.</strong></span> O teste de hipóteses de Neyman-Pearson, a teoria da deteção de sinais, as redes causais de Pearl, os casos de Gettier e as explicações contrastativas partilham uma arquitetura geométrica: escolher dimensões, definir regiões, traçar fronteiras e identificar anomalias. A parcimónia, a generalidade e o poder preditivo são os critérios de uma boa taxonomia tanto quanto os de uma boa lei científica.</p>
+<p><span class="rotulo-dourado"><strong>O problema das alternativas não concebidas.</strong></span> Stanford demonstrou que os cientistas de cada época falham sistematicamente na conceção das alternativas que viriam a substituir as suas teorias. A resposta não é negar o problema, mas disciplinar a imaginação teórica através do par mínimo.</p>
+<p><span class="rotulo-dourado"><strong>O par mínimo como unidade do conhecimento.</strong></span> A competência epistémica central não é construir conceitos ricos: é imaginar o adversário mínimo certo — a alternativa que difere da hipótese em exatamente uma propriedade não-compósita, causal ou crítica.</p>
+<p><span class="rotulo-dourado"><strong>O ciclo da inferência racional.</strong></span> O conhecimento avança através de cinco momentos: construção do espaço, imaginação do adversário mínimo, localização e discriminação, identificação de anomalias, e revisão do espaço. O novo experimentalismo de Mayo é necessário, mas incompleto: diz como testar, mas não como imaginar o teste certo.</p>
+<p><span class="rotulo-dourado"><strong>A boa formação das alternativas.</strong></span> Uma dicotomia só é informativamente válida quando a alternativa é tão bem formada quanto a hipótese com que contrasta. Bedford, Hempel e Norton convergem, independentemente, sobre este ponto: sem uma alternativa diagnóstica articulada, a confirmação é vazia, a dissociação não isola nada e a probabilidade atribuída ao <em>catch-all</em> é um suporte espúrio. A validade informativa de uma distinção é gradual e relativa ao estado de conhecimento do campo — o que liga esta tese diretamente ao problema das alternativas não concebidas de Stanford e ao argumento de Worrall sobre a preservação de estrutura nas revoluções científicas.</p>
+<p><span class="rotulo-dourado"><strong>Homoplasias conceptuais.</strong></span> A estrutura que Worrall diz sobreviver às revoluções não é necessariamente a homologia (que implica um antecedente comum) é a homoplasia, a mesma lei a realizar-se em domínios distintos em virtude das restrições comuns a que a investigação racional de domínios diferentes tem de se submeter. D'Arcy Thompson representa a melhor ilustração desta relação; a equivalência entre a regra de Rescorla-Wagner e a de Widrow-Hoff e a identidade entre a entropia de Gibbs e a de Shannon são os seus casos-teste; e a eficácia irrazoável da matemática de Wigner é o mesmo enigma entre o formalismo e o mundo. A validade de cada identificação mede-se pela visibilidade da restrição que força a estrutura — e o debate sobre a entropia é, em miniatura, o veredicto sobre o realismo estrutural.</p>
+</div>
+
+
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>A minimização do quadrado do erro justifica-se para penalizar mais fortemente os grandes erros, porque a utilização de quadrados permite encontrar o mínimo através de cálculo diferencial e porque como os erros seguem uma distribuição normal, a estimativa de máxima verossimilhança é precisamente a que minimiza o quadrado do erro.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Curiosamente, Landauer (1961) estabeleceu uma ligação física direta entre as duas formas de entropia: apagar um <em>bit</em> de informação custa, um mínimo, kT ln 2 (em que &nbsp;<span class="math inline">\(k_{\text{B}}\)</span> é a constante de Boltzman e&nbsp;<span class="math inline">\(T\)</span> é a temperatura da sala) de entropia termodinâmica dissipada no ambiente. O que estabelece que, enquanto a atualização de informação pode ser reversível, o seu custo de energia dissipada no ambiente não o é.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Este paralelo não adveio de uma descoberta independente, Peterson e Birdsall (1953) assumiram que a teoria da deteção de sinais é uma aplicação específica da lógica de Neyman e Pearson. Mas o facto da inspiração da teoria estatística de teste se aplicar tão bem ao problema de discriminação entre distribuições de ruído e de sinal+ruído parece testemunhar o potencial de generalização do Lema de Neyman e Pearson, identificado explicitamente por Peterson e Birdsall.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>De notar, que enquanto para Rosch (1988) “Os protótipos parecem ser apenas aqueles membros de uma categoria que mais refletem a estrutura de redundância da categoria como um todo”, o que salienta a função de representação de um agrupamento de exemplares (após a sua constituição), para Gärdenfors (Duvens &amp; Gärdenfors), os protótipos são os pontos de geração das categorias (o que coincide com a posição inicial de Rosch, 1973).<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>A tesselação é o processo de preencher completamente um espaço com formas geométricas (do latim <em>tessella</em>, 'pequeno mosaico').<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>Para D’Arcy Thompson (1917), o favo das abelhas não era uma "invenção" evolutiva das abelhas. Era um exemplo de como certas condições físicas conduzem inevitavelmente a determinadas formas. Os hexágonos aparecem com muita frequência na natureza porque resolvem simultaneamente três problemas geométricos importantes impostos pelo mundo físico: a tesselação, o de minimizar o perímetro para uma dada área e o de distribuir forças de forma eficiente. Para uma discussão recente da tesselação como aplicação de algoritmos genéticos, ver Tung et al.&nbsp;(2023).<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>Isto apesar dos dados sobre a instabilidade das categorias humanas (Barsalou, 1987) serem mais compatíveis com uma versão difusa das fronteiras dos espaços Voronoi (Jooyandeh et al., 2008)..<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p>Um hiperplano é um subespaço geométrico com uma dimensão a menos do que o espaço total em que está inserido e representa a generalização do conceito de plano para qualquer número de dimensões. Numa reta (1D), um hiperplano é um ponto. Num plano (2D), um hiperplano é uma reta. Num espaço tridimensional (3D), um hiperplano é um plano comum. Em mais dimensões (<em>n</em>-dimensões), é um subespaço de dimensão <em>n</em>-1.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<div id="theme-panel">
+  <div id="theme-panel-options" role="dialog" aria-label="Opções de aparência">
+    <div class="theme-panel-section">
+      <span class="theme-panel-label">Cores</span>
+      <div class="theme-swatches">
+        <button class="theme-swatch active" data-theme="default" title="Predefinido" aria-label="Tema predefinido"></button>
+        <button class="theme-swatch" data-theme="terra" title="Terra" aria-label="Tema terra-cota"></button>
+        <button class="theme-swatch" data-theme="dark" title="Escuro" aria-label="Tema escuro"></button>
+      </div>
+    </div>
+    <div class="theme-panel-section">
+      <span class="theme-panel-label">Tipo de letra</span>
+      <div class="font-options">
+        <button class="font-btn active" data-font="sans" title="Sans-serif">Aa</button>
+        <button class="font-btn" data-font="serif" title="Serifado">Aa</button>
+      </div>
+    </div>
+  </div>
+  <button id="theme-panel-toggle" title="Aparência" aria-label="Abrir opções de aparência" aria-expanded="false">
+    <i class="bi bi-palette"></i>
+  </button>
+</div>
+
+<script>
+(function () {
+  var THEME_KEY = 'hcgce-theme';
+  var FONT_KEY  = 'hcgce-font';
+
+  var panel   = document.getElementById('theme-panel-options');
+  var toggle  = document.getElementById('theme-panel-toggle');
+  var swatches = document.querySelectorAll('.theme-swatch');
+  var fontBtns = document.querySelectorAll('.font-btn');
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-terra', 'theme-dark');
+    if (theme !== 'default') document.body.classList.add('theme-' + theme);
+    swatches.forEach(function (s) {
+      s.classList.toggle('active', s.dataset.theme === theme);
+    });
+    localStorage.setItem(THEME_KEY, theme);
+  }
+
+  function applyFont(font) {
+    document.body.classList.toggle('font-serif', font === 'serif');
+    fontBtns.forEach(function (b) {
+      b.classList.toggle('active', b.dataset.font === font);
+    });
+    localStorage.setItem(FONT_KEY, font);
+  }
+
+  function openPanel() {
+    panel.classList.add('open');
+    toggle.setAttribute('aria-expanded', 'true');
+  }
+
+  function closePanel() {
+    panel.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+
+  toggle.addEventListener('click', function (e) {
+    e.stopPropagation();
+    panel.classList.contains('open') ? closePanel() : openPanel();
+  });
+
+  document.addEventListener('click', function (e) {
+    if (!document.getElementById('theme-panel').contains(e.target)) closePanel();
+  });
+
+  swatches.forEach(function (s) {
+    s.addEventListener('click', function () { applyTheme(s.dataset.theme); });
+  });
+
+  fontBtns.forEach(function (b) {
+    b.addEventListener('click', function () { applyFont(b.dataset.font); });
+  });
+
+  // Restore saved preferences
+  applyTheme(localStorage.getItem(THEME_KEY) || 'default');
+  applyFont(localStorage.getItem(FONT_KEY)  || 'sans');
+
+  // Open PDF links in a new tab
+  document.querySelectorAll('a[href]').forEach(function (a) {
+    var href = a.getAttribute('href');
+    if (href && (href.match(/\.pdf$/i) || href.includes('pdf-viewer'))) {
+      a.setAttribute('target', '_blank');
+      a.setAttribute('rel', 'noopener');
+    }
+  });
+})();
+</script>
+
+<script>
+(function () {
+  function buildMobileToc() {
+    var toc = document.getElementById('TOC');
+    var content = document.getElementById('quarto-document-content');
+    if (!toc || !content) return;
+    var srcList = toc.querySelector('ul');
+    if (!srcList || !srcList.querySelector('a')) return;
+    if (document.getElementById('mobile-toc')) return;
+
+    var wrap = document.createElement('nav');
+    wrap.id = 'mobile-toc';
+    wrap.setAttribute('aria-label', 'Neste capítulo');
+
+    var btn = document.createElement('button');
+    btn.id = 'mobile-toc-toggle';
+    btn.type = 'button';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.innerHTML = '<i class="bi bi-chevron-right mtoc-chev" aria-hidden="true"></i>' +
+                    '<i class="bi bi-list-ul mtoc-ico" aria-hidden="true"></i>Neste capítulo';
+
+    var listWrap = document.createElement('div');
+    listWrap.id = 'mobile-toc-list';
+    listWrap.appendChild(srcList.cloneNode(true));
+
+    wrap.appendChild(btn);
+    wrap.appendChild(listWrap);
+    content.insertBefore(wrap, content.firstChild);
+
+    btn.addEventListener('click', function () {
+      var open = wrap.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    listWrap.addEventListener('click', function (e) {
+      if (e.target.closest('a')) {
+        wrap.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', buildMobileToc);
+  } else {
+    buildMobileToc();
+  }
+})();
+</script>
+
+<script>
+(function () {
+  function enhance() {
+    document.querySelectorAll('.exemplo-box').forEach(function (box) {
+      var ps = box.querySelectorAll('p');
+      for (var i = 0; i < ps.length; i++) {
+        if (/^\s*Logo[,\s]/.test(ps[i].textContent)) { ps[i].classList.add('conclusao-line'); break; }
+      }
+    });
+    if (location.pathname.indexOf('00-prologo') >= 0) {
+      var next = document.querySelector('.nav-page-next');
+      if (next && !next.querySelector('a')) {
+        next.innerHTML = '<a class="pagination-link" href="./01-capitulo1.html"><span class="nav-page-text">Por que Precisamos da Ciência – e deste Livro?</span> <i class="bi bi-arrow-right-short"></i></a>';
+      }
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', enhance);
+  else enhance();
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./05-capitulo5.html" class="pagination-link" aria-label="Teste de Hipótese em Ciência: As suas Funções e os seus Instrumentos">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Teste de Hipótese em Ciência: As suas Funções e os seus Instrumentos</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./07-capitulo7.html" class="pagination-link" aria-label="Conclusão: Cultivar a Ignorância">
+        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Conclusão: Cultivar a Ignorância</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt" xml:lang="pt"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.32">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Coda – Hipótese, Contraste, Generalização e Contra-Exemplo</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./10-referencias.html" rel="next">
+<link href="./08-epilogo.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-6cee624203dab1cd20dcba35602447d7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+<script data-goatcounter="https://lgmsite.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Hipótese, Contraste, Generalização e Contra-Exemplo</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ler-livro" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Ler livro</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-ler-livro">    
+        <li>
+    <a class="dropdown-item" href="./00-agradecimentos.html"><i class="bi bi-book" role="img">
+</i> 
+ <span class="dropdown-text">Ler online</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./HCGCE.pdf"><i class="bi bi-filetype-pdf" role="img">
+</i> 
+ <span class="dropdown-text">Transferir PDF</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./pdf-viewer.html"><i class="bi bi-display" role="img">
+</i> 
+ <span class="dropdown-text">Ler PDF online</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:garcia_marques@sapo.pt"> <i class="bi bi-envelope-at" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01-capitulo1.html">—</a></li><li class="breadcrumb-item"><a href="./09-coda.html">Coda</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Hipótese, Contraste, Generalização e Contra-Exemplo</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-agradecimentos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Agradecimentos</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-prologo.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prólogo</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">—</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Alternar seção">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-capitulo1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Por que Precisamos da Ciência – e deste Livro?</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-capitulo2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Que Espécie de Bicho é a Ciência e como Separá-la do Joio da Pseudociência?</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03-capitulo3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Explicação Científica: A sua Evolução, os seus Obstáculos e os seus Trunfos</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-capitulo4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Causas e Correlações e as Redes Bayesianas</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-capitulo5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Teste de Hipótese em Ciência: As suas Funções e os seus Instrumentos</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-capitulo6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Hipótese, Contraste, Generalização, Contra-Exemplo: A Gramática da Inferência Racional</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07-capitulo7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Conclusão: Cultivar a Ignorância</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-epilogo.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Epílogo</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09-coda.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Coda</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-referencias.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Referências Bibliográficas</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Índice</h2>
+   
+  <ul>
+  <li><a href="#ciência-e-democracia" id="toc-ciência-e-democracia" class="nav-link active" data-scroll-target="#ciência-e-democracia">Ciência e Democracia</a></li>
+  <li><a href="#a-negação-da-ciência-e-os-seus-objetivos" id="toc-a-negação-da-ciência-e-os-seus-objetivos" class="nav-link" data-scroll-target="#a-negação-da-ciência-e-os-seus-objetivos">A Negação Da Ciência E Os Seus Objetivos</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01-capitulo1.html">—</a></li><li class="breadcrumb-item"><a href="./09-coda.html">Coda</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Coda</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="ciência-e-democracia" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="ciência-e-democracia">Ciência e Democracia</h2>
+<p>Os cientistas erram. Os governantes erram. Os cidadãos erram. Os juízes erram. Os especialistas erram. O erro é uma constante da vida. Torna-se evidente que impedir que ocorram erros é um objetivo impossível. O objetivo das comunidades humanas passou a ser criar os mecanismos capazes de identificar e de corrigir erros.</p>
+<p>Sob esta perspetiva, a ciência deixa de ser entendida como um conjunto de verdades e passa a ser compreendida como um processo permanente de eliminação do erro. Nenhuma teoria é considerada definitiva. Nenhuma hipótese permanece imune à crítica. Nenhuma experiência encerra definitivamente uma discussão. Cada resultado é provisório porque permanece sujeito à possibilidade de revisão. O mesmo acontece na democracia. Nenhuma eleição produz decisões irrevogáveis. Nenhum governo permanece acima da crítica. Nenhuma maioria parlamentar possui autoridade absoluta. As leis podem ser revistas, os governos substituídos, as constituições alteradas e as políticas abandonadas sempre que a experiência revelar as suas limitações. Em ambos os casos, a estabilidade não resulta da ausência de mudança. Resulta precisamente da possibilidade institucional de mudar. Esta característica distingue profundamente as instituições modernas das formas tradicionais de autoridade. Nos sistemas dogmáticos, a crítica constitui uma ameaça porque põe em causa a legitimidade da autoridade existente. Na ciência e na democracia acontece exatamente o contrário. A crítica não representa um acidente do sistema; constitui o próprio mecanismo através do qual o sistema funciona. A consequência desta transformação é profunda. O verdadeiro oposto da ciência já não é a ignorância; é o dogmatismo. Da mesma forma, o verdadeiro oposto da democracia não é o conflito político; é a impossibilidade de criticar quem exerce o poder. Ambas rejeitam a ideia de que exista uma autoridade suficientemente sábia que possa dispensar o livre escrutínio.</p>
+<p>Quando afirmamos confiar na ciência, não estamos a afirmar que todos os resultados científicos são verdadeiros. Estamos a afirmar que nenhum outro sistema conhecido possui mecanismos tão eficazes para descobrir os próprios erros. Quando defendemos a democracia, também não estamos a afirmar que todas as decisões tomadas democraticamente sejam corretas. Estamos antes a reconhecer que nenhum outro sistema político criou mecanismos tão eficazes para corrigir pacificamente decisões inadequadas. A força destas instituições reside precisamente na sua humildade epistemológica.</p>
+<p>Sob este ponto de vista, tanto a ciência como a democracia podem ser entendidas como sistemas distribuídos de processamento de informação. A inteligência do sistema não reside em nenhum dos seus elementos isoladamente. Reside, antes, na forma como esses elementos comunicam entre si, corrigem reciprocamente os seus erros e integram perspetivas diferentes numa compreensão progressivamente mais rica da realidade.</p>
+<p>Esta observação ajuda igualmente a compreender um fenómeno que se tornou particularmente visível nas últimas décadas. Sempre que surgem movimentos hostis às instituições democráticas, um dos seus primeiros objetivos consiste frequentemente em desacreditar universidades, centros de investigação, organismos estatísticos, academias científicas e meios independentes de comunicação. À primeira vista, estes ataques parecem dirigir-se contra instituições muito diferentes entre si. Na realidade, possuem um alvo comum: todas elas funcionam como mecanismos independentes de produção, verificação ou circulação do conhecimento. O objetivo raramente consiste em demonstrar que uma determinada investigação está errada. Erros científicos são normais e fazem parte do funcionamento da própria ciência. O objetivo consiste, antes, em convencer a opinião pública de que já não existem critérios fiáveis para distinguir entre conhecimento e opinião e entre facto e ficção. Quando a fronteira destes critérios desaparece, qualquer afirmação pode reivindicar legitimidade apenas por corresponder às preferências do grupo que a enuncia.</p>
+</section>
+<section id="a-negação-da-ciência-e-os-seus-objetivos" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="a-negação-da-ciência-e-os-seus-objetivos">A Negação Da Ciência E Os Seus Objetivos</h2>
+<p>Hannah Arendt já nos tinha chamado a atenção para o facto de que a tentativa de convencer a opinião pública de que não existem critérios fiáveis para distinguir entre facto e ficção, conhecimento e opinião, é um dos atributos fundamentais do totalitarismo. Assim:</p>
+<p><em>“Do mesmo modo que o terror, mesmo na sua forma pré-total e meramente tirânica, estiola todas as relações entre os homens, também a autocompulsão do pensamento ideológico destrói toda a relação com a realidade. A preparação triunfa quando as pessoas perdem contacto com os seus semelhantes e com a realidade que as rodeia; pois juntamente com esses contactos, os homens perdem a capacidade de sentir e de pensar. O súbdito ideal do regime totalitário não é o nazi convicto ou o comunista convicto, mas aquele para quem a diferença entre o facto e a ficção (isto é, a realidade da experiência) e a diferença entre verdadeiro e o falso (que constituem os critérios do pensamento) já não existem”.</em></p>
+<div class="direita esquema">
+<p>(Arendt, 2004, p.&nbsp;627)</p>
+</div>
+<p>Contudo, como atualmente se pode facilmente constatar, a negação de critérios fiáveis para distinguir entre facto e ficção não é um exclusivo do totalitarismo. Como foi possível fazer democracia e a negação de ciência coincidirem? A história é conhecida e pode contar-se assim:</p>
+<p>Em 1953, os principais fabricantes de tabaco reuniram-se no Plaza Hotel, em Nova Iorque, para responder às crescentes evidências científicas que ligavam o tabaco ao cancro. Em vez de contestarem diretamente os resultados, adotaram uma estratégia comum proposta pelo especialista em relações públicas John Hill: financiar investigação adicional para criar a perceção de que a ciência permanecia inconclusiva. Para esse efeito, criaram o <em>Tobacco Industry Research Committee</em>, cuja missão consistia em convencer o público de que não existiam provas definitivas da relação entre o tabagismo e o cancro e de que numerosos cientistas continuavam a contestar os estudos existentes.</p>
+<p>Como escreveu Rabin-Havt (2016, pp.&nbsp;26-27):</p>
+<p><em>“O Comité de Investigação da Indústria do Tabaco era criado para lançar dúvidas sobre o consenso científico de que fumar cigarros causa cancro, para convencer os media que havia dois lados na história dos riscos do tabaco e que cada lado deve ser considerado com igual peso. Finalmente, procurou afastar os políticos de medidas que prejudicassem os interesses económicos das companhias de tabaco.”</em></p>
+<p>A negação das alterações climáticas segue a mesma estratégia utilizada anteriormente pela indústria do tabaco. Segundo Oreskes e Conway (2010), existe uma continuidade entre a campanha para semear dúvidas sobre a relação entre tabaco e cancro e as campanhas destinadas a desacreditar a evidência científica sobre as alterações climáticas. A dúvida foi deliberadamente financiada por interesses económicos. Organizações como o Heartland Institute receberam financiamento de empresas e fundações ligadas à indústria de combustíveis fósseis, incluindo a ExxonMobil e as fundações associadas aos irmãos Koch, além de anteriormente terem recebido financiamento da Philip Morris. O objetivo não era produzir nova ciência, mas criar a perceção de controvérsia científica. Em vez de refutar empiricamente a investigação existente, estas organizações procuraram convencer o público de que ainda existia um debate científico significativo acerca da origem antropogénica das alterações climáticas. Foram utilizadas estratégias de comunicação semelhantes às empregadas pela indústria tabaqueira. Entre elas incluem-se a criação de <em>think tanks</em>, campanhas de relações públicas, financiamento de cientistas dissidentes e tentativas de influenciar os currículos escolares para apresentar as alterações climáticas como uma questão controversa. O resultado foi que, apesar do consenso científico, a opinião pública permanece profundamente dividida. Apenas uma pequena proporção dos cidadãos reconhece que há um consenso quase unânime entre os climatologistas. Essa discrepância deve-se à fabricação deliberada de dúvida. A confusão pública não resulta da inexistência de evidência científica, mas de campanhas prolongadas de desinformação promovidas por organizações com interesses financeiros e ideológicos.</p>
+<p>A mesma estratégia é usada também na promoção de ideias pseudocientíficas. Por exemplo, contrariamente à imagem frequentemente transmitida pelos defensores do Design Inteligente — que se apresentam como opositores do relativismo e defensores de uma verdade objetiva baseada na religião, Robert Pennock (2010) sustentou que o movimento recorre precisamente a estratégias intelectuais que envolvem a negação de critérios válidos para distinguir entre facto e ficção, conhecimento e opinião. Segundo Pennock, o objetivo do Design Inteligente não consiste tanto em demonstrar cientificamente a existência de um criador ou em refutar empiricamente a teoria da evolução, mas sim em enfraquecer a autoridade epistemológica da ciência. Pennock fundamenta esta interpretação através da análise dos escritos e das entrevistas de Phillip Johnson, frequentemente considerado o principal estratega e "padrinho" intelectual do movimento do Design Inteligente. Nas entrevistas citadas por Pennock, Johnson reconhece que o principal problema do criacionismo consiste no facto de o debate público ser normalmente apresentado como uma oposição entre a Bíblia e a Ciência. Numa cultura em que a ciência é geralmente entendida como um processo objetivo de descoberta de factos através da observação e da experimentação, esta formulação coloca automaticamente os defensores da interpretação literal da Bíblia numa posição desfavorável, fazendo parecer que defendem apenas uma crença baseada na fé contra o conhecimento empiricamente fundamentado. Perante esta dificuldade, Johnson explica que a sua estratégia não consiste em demonstrar diretamente que a ciência está errada, mas em desconstruir os pressupostos filosóficos que sustentam a autoridade da ciência. Nas suas próprias palavras, o objetivo é "desconstruir essas barreiras filosóficas" e "relativizar o sistema filosófico" que atribui à ciência um estatuto privilegiado como fonte de conhecimento. Em vez de discutir exclusivamente a validade da teoria da evolução, Johnson procura deslocar o debate para o plano epistemológico, questionando a ideia de que a ciência possui critérios objetivos para distinguir conhecimento válido de outras formas de explicação. Em vez de representar uma reação puramente religiosa contra o relativismo contemporâneo, o Design Inteligente teria incorporado precisamente algumas das estratégias epistemológicas desenvolvidas pelo pós-modernismo. A crítica já não se dirige apenas às conclusões da ciência, mas sobretudo ao seu estatuto privilegiado como forma de produzir conhecimento. Assim, o objetivo deixa de ser provar que a evolução está errada e passa a consistir em convencer o público de que a ciência não possui uma autoridade epistemológica superior à de outras formas de interpretação da realidade. Em suma, o excerto defende que uma parte importante da estratégia do movimento do Design Inteligente consistiu em substituir o confronto direto com a evidência científica por uma crítica filosófica à própria ideia de objetividade científica, recorrendo, para isso, a argumentos e métodos inspirados no pensamento pós-modernista.</p>
+<p>Este fenómeno alterou profundamente a natureza da esfera pública. Tradicionalmente, as democracias organizaram-se em torno da ideia de que cidadãos com valores diferentes podiam, apesar disso, discutir problemas comuns porque partilhavam uma realidade factual mínima. Discordava-se sobre as soluções, não sobre a existência dos problemas. As divergências incidiam sobre prioridades, interpretações e escolhas políticas, mas não anulavam completamente a possibilidade de um debate racional. Quando desaparece essa base factual comum, o próprio significado da deliberação democrática transforma-se. O debate deixa de consistir na procura da melhor resposta para uma realidade partilhada e passa a ser uma competição entre descrições incompatíveis da realidade. Cada comunidade informativa produz os seus próprios especialistas, as suas próprias fontes, os seus próprios indicadores e os seus próprios critérios de credibilidade. O desacordo deixa então de poder ser resolvido através da apresentação de melhores argumentos ou de melhores evidências, porque já não existe acordo sobre os próprios procedimentos de validação.</p>
+<p>É precisamente neste ponto que a desinformação adquire uma importância que vai muito além da simples circulação de notícias falsas. A sua eficácia não reside na capacidade de convencer todos os cidadãos de uma determinada mentira. Bastará introduzir, com frequência, um nível suficiente de confusão para que a própria ideia de conhecimento objetivo comece a perder credibilidade. Quando qualquer investigação pode ser apresentada como ideologicamente motivada, qualquer especialista pode ser apontado como suspeito e qualquer facto pode ser reduzido a mera opinião, a consequência não é o triunfo de uma narrativa específica; é a destruição do terreno comum onde diferentes narrativas poderiam ser racionalmente comparadas. Produz-se assim uma curiosa inversão. Aquilo que constitui o maior mérito da ciência — a disponibilidade permanente para rever as próprias conclusões — transforma-se, aos olhos do público, numa razão para desconfiar dela. Em contrapartida, discursos completamente impermeáveis à crítica podem adquirir uma aparência de consistência precisamente porque nunca reconhecem qualquer erro. A firmeza substitui a fundamentação; a convicção substitui a evidência.</p>
+<p>É por isso que a defesa da ciência não pode reduzir-se à proteção da investigação científica, nem a defesa da democracia à preservação de procedimentos eleitorais. Ambas exigem a manutenção de uma cultura pública em que a revisão crítica continue a ser valorizada, em que a mudança de opinião perante nova evidência seja interpretada como sinal de racionalidade e em que nenhuma autoridade — científica, política, económica ou ideológica — seja considerada imune ao escrutínio. Nesta perspetiva, defender a ciência não significa apenas defender laboratórios, universidades ou investigadores. Significa preservar uma forma de organização social que reconhece a superioridade da evidência sobre a autoridade, da crítica sobre o dogma e da aprendizagem sobre a certeza. Defender a democracia não significa apenas garantir eleições livres ou parlamentos representativos. Significa preservar uma esfera pública onde os desacordos possam continuar a ser resolvidos através do argumento, da experiência e da revisão crítica, e não através da imposição, da propaganda ou da força.</p>
+<p>A ciência e a democracia não se encontram ligadas apenas porque surgiram aproximadamente na mesma época histórica ou porque frequentemente coexistem nas mesmas sociedades. A sua ligação é estrutural. Ambas representam respostas institucionais ao mesmo problema epistemológico: como produzir conhecimento e decisões fiáveis quando todos os participantes são inevitavelmente falíveis.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<div id="theme-panel">
+  <div id="theme-panel-options" role="dialog" aria-label="Opções de aparência">
+    <div class="theme-panel-section">
+      <span class="theme-panel-label">Cores</span>
+      <div class="theme-swatches">
+        <button class="theme-swatch active" data-theme="default" title="Predefinido" aria-label="Tema predefinido"></button>
+        <button class="theme-swatch" data-theme="terra" title="Terra" aria-label="Tema terra-cota"></button>
+        <button class="theme-swatch" data-theme="dark" title="Escuro" aria-label="Tema escuro"></button>
+      </div>
+    </div>
+    <div class="theme-panel-section">
+      <span class="theme-panel-label">Tipo de letra</span>
+      <div class="font-options">
+        <button class="font-btn active" data-font="sans" title="Sans-serif">Aa</button>
+        <button class="font-btn" data-font="serif" title="Serifado">Aa</button>
+      </div>
+    </div>
+  </div>
+  <button id="theme-panel-toggle" title="Aparência" aria-label="Abrir opções de aparência" aria-expanded="false">
+    <i class="bi bi-palette"></i>
+  </button>
+</div>
+
+<script>
+(function () {
+  var THEME_KEY = 'hcgce-theme';
+  var FONT_KEY  = 'hcgce-font';
+
+  var panel   = document.getElementById('theme-panel-options');
+  var toggle  = document.getElementById('theme-panel-toggle');
+  var swatches = document.querySelectorAll('.theme-swatch');
+  var fontBtns = document.querySelectorAll('.font-btn');
+
+  function applyTheme(theme) {
+    document.body.classList.remove('theme-terra', 'theme-dark');
+    if (theme !== 'default') document.body.classList.add('theme-' + theme);
+    swatches.forEach(function (s) {
+      s.classList.toggle('active', s.dataset.theme === theme);
+    });
+    localStorage.setItem(THEME_KEY, theme);
+  }
+
+  function applyFont(font) {
+    document.body.classList.toggle('font-serif', font === 'serif');
+    fontBtns.forEach(function (b) {
+      b.classList.toggle('active', b.dataset.font === font);
+    });
+    localStorage.setItem(FONT_KEY, font);
+  }
+
+  function openPanel() {
+    panel.classList.add('open');
+    toggle.setAttribute('aria-expanded', 'true');
+  }
+
+  function closePanel() {
+    panel.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+
+  toggle.addEventListener('click', function (e) {
+    e.stopPropagation();
+    panel.classList.contains('open') ? closePanel() : openPanel();
+  });
+
+  document.addEventListener('click', function (e) {
+    if (!document.getElementById('theme-panel').contains(e.target)) closePanel();
+  });
+
+  swatches.forEach(function (s) {
+    s.addEventListener('click', function () { applyTheme(s.dataset.theme); });
+  });
+
+  fontBtns.forEach(function (b) {
+    b.addEventListener('click', function () { applyFont(b.dataset.font); });
+  });
+
+  // Restore saved preferences
+  applyTheme(localStorage.getItem(THEME_KEY) || 'default');
+  applyFont(localStorage.getItem(FONT_KEY)  || 'sans');
+
+  // Open PDF links in a new tab
+  document.querySelectorAll('a[href]').forEach(function (a) {
+    var href = a.getAttribute('href');
+    if (href && (href.match(/\.pdf$/i) || href.includes('pdf-viewer'))) {
+      a.setAttribute('target', '_blank');
+      a.setAttribute('rel', 'noopener');
+    }
+  });
+})();
+</script>
+
+<script>
+(function () {
+  function buildMobileToc() {
+    var toc = document.getElementById('TOC');
+    var content = document.getElementById('quarto-document-content');
+    if (!toc || !content) return;
+    var srcList = toc.querySelector('ul');
+    if (!srcList || !srcList.querySelector('a')) return;
+    if (document.getElementById('mobile-toc')) return;
+
+    var wrap = document.createElement('nav');
+    wrap.id = 'mobile-toc';
+    wrap.setAttribute('aria-label', 'Neste capítulo');
+
+    var btn = document.createElement('button');
+    btn.id = 'mobile-toc-toggle';
+    btn.type = 'button';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.innerHTML = '<i class="bi bi-chevron-right mtoc-chev" aria-hidden="true"></i>' +
+                    '<i class="bi bi-list-ul mtoc-ico" aria-hidden="true"></i>Neste capítulo';
+
+    var listWrap = document.createElement('div');
+    listWrap.id = 'mobile-toc-list';
+    listWrap.appendChild(srcList.cloneNode(true));
+
+    wrap.appendChild(btn);
+    wrap.appendChild(listWrap);
+    content.insertBefore(wrap, content.firstChild);
+
+    btn.addEventListener('click', function () {
+      var open = wrap.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    listWrap.addEventListener('click', function (e) {
+      if (e.target.closest('a')) {
+        wrap.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', buildMobileToc);
+  } else {
+    buildMobileToc();
+  }
+})();
+</script>
+
+<script>
+(function () {
+  function enhance() {
+    document.querySelectorAll('.exemplo-box').forEach(function (box) {
+      var ps = box.querySelectorAll('p');
+      for (var i = 0; i < ps.length; i++) {
+        if (/^\s*Logo[,\s]/.test(ps[i].textContent)) { ps[i].classList.add('conclusao-line'); break; }
+      }
+    });
+    if (location.pathname.indexOf('00-prologo') >= 0) {
+      var next = document.querySelector('.nav-page-next');
+      if (next && !next.querySelector('a')) {
+        next.innerHTML = '<a class="pagination-link" href="./01-capitulo1.html"><span class="nav-page-text">Por que Precisamos da Ciência – e deste Livro?</span> <i class="bi bi-arrow-right-short"></i></a>';
+      }
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', enhance);
+  else enhance();
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./08-epilogo.html" class="pagination-link" aria-label="Epílogo">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Epílogo</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./10-referencias.html" class="pagination-link" aria-label="Referências Bibliográficas">
+        <span class="nav-page-text">Referências Bibliográficas</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
