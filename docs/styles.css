@@ -1169,3 +1169,7 @@ body.theme-terra .rotulo-dourado strong, body.theme-terra .sumario-box .rotulo-d
 @media (max-width: 600px) { table.tabela-apa.larga { display: block; overflow-x: auto; font-size: .9em; } }
 @media (max-width: 600px) { .equacoes-linha .eq { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden; } main mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; } }
 @media (max-width: 600px) { main p { overflow-wrap: anywhere; } }
+
+/* Tabelas que eram imagens: largura natural, centradas; deslizam em ecrãs estreitos */
+.tabela-real { overflow-x: auto; }
+.tabela-real table.tabela-grelha, .tabela-real table.tabela-simples { width: auto; max-width: 100%; }

@@ -40,7 +40,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-6cee624203dab1cd20dcba35602447d7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-143aff385621073c3dce506042df3dd1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -394,26 +394,28 @@ window.Quarto = {
 <p>Infelizmente, nem todos os assuntos podem ser explorados, estudados e compreendidos usando métodos experimentais (delineamento e aleatoriedade). E como sabemos, a estatística sem isso é apenas “redução de dados”, como admitiu Fisher (1922). Mas a análise estatística, mesmo sem a utilização de métodos experimentais, pode ser mais do que a redução de dados, mimetizando conceptualmente o delineamento experimental e a aleatorização. Senão, vejamos, tomando como exemplo o benefício do uso de um fertilizante na produtividade de uma colheita (ver Figura 7; adaptado de Pearl &amp; Mackenzie, 2018).</p>
 <p><strong>Figura 7</strong></p>
 <p><em>Exemplo de um Experimento com um Delineamento Inadequado (Modelo 1)</em></p>
-<p><img src="images/ch4/figura7.png" class="img-fluid" style="width:80.0%"></p>
+<p><img src="images/ch4/figura7.svg" class="img-fluid" style="width:79.0%"></p>
 <p>O Modelo 1 representa o que resultaria da comparação da produtividade de dois grupos de parcelas de terreno (num grupo, o fertilizante está presente e noutro, ausente). Neste modelo, o efeito do fertilizante far-se-á sentir na produtividade, mas esse efeito pode ser direto ou indireto (através de diferenças entre os dois grupos de parcelas na fertilidade dos solos, na eficiência da drenagem, na especificidade da microflora ou outro).</p>
 <p>O Modelo 2 representa aquilo que gostaríamos de saber: o efeito direto do fertilizante (quer dizer, independentemente dos outros Fator; ver Figura 8).</p>
 <p>Já o Modelo 3 representa o procedimento usado em ensaios aleatoriamente controlados (que é o mais próximo possível do Modelo 2 que gostaríamos de conhecer; ver Figura 9). Não podem existir efeitos indiretos do fertilizante (quer dizer, mediados pelos outros Fatores) porque a presença do fertilizante deixa de poder coincidir sistematicamente com algum dos outros Factor, dado que é determinada, parcela a parcela, aleatoriamente.</p>
 <p><strong>Figura 8</strong></p>
 <p><em>Representação da Informação que Queremos Obter (Modelo 2)</em></p>
-<p><img src="images/ch4/figura8.png" class="img-fluid" style="width:80.0%"></p>
+<p><img src="images/ch4/figura8.svg" class="img-fluid" style="width:77.0%"></p>
 <p><strong>Figura 9</strong></p>
 <p><em>Representação do Procedimento Utilizado em Ensaios Controlados (Modelo 3)</em></p>
-<p><img src="images/ch4/figura9.png" class="img-fluid" style="width:92.0%"></p>
+<p><img src="images/ch4/figura9.svg" class="img-fluid" style="width:82.0%"></p>
 <p>De uma forma geral, podemos representar o paralelismo entre o delineamento experimental e o controlo dos efeitos indiretos da variável x na variável y (mediados pela variável z) da seguinte forma:</p>
-<p><img src="images/ch4/mediacao-a.png" class="img-fluid" style="width:97.0%"></p>
-<p><img src="images/ch4/mediacao-b.png" class="img-fluid" style="width:90.0%"></p>
+<p><img src="images/ch4/mediacao-a.svg" class="img-fluid" style="width:88.0%"></p>
+<p><img src="images/ch4/mediacao-b.svg" class="img-fluid" style="width:87.0%"></p>
 </section>
 <section id="sec-4-2" class="level3">
 <h3 class="anchored" data-anchor-id="sec-4-2">4.2 Nas Redes de Bayes</h3>
 <p>A Lei da Eponímia de Stigler afirma que “nenhuma descoberta científica é designada com o nome da pessoa que originalmente a concretizou”. Os exemplos incluem a Lei de Hubble que foi derivada por Georges Lemaître dois anos antes de Edwin Hubble, o teorema de Pitágoras que se sabe ter sido descoberto, muito antes, por matemáticos da Babilónia, a curva de Gauss derivada por De Moivre e a própria lei de Stigler, descoberta anos antes pelo sociólogo Robert K. Merton. E, é claro, o teorema de Bayes. Bayes não escreveu o célebre teorema (McGrayne, 2012). Esse foi escrito por um colega e amigo, Richard Price, quando prefaciou a publicação do texto de Bayes, anos após a morte deste último. Mas quem o generalizou para a forma como hoje o conhecemos foi Pierre-Simon Laplace. O Reverendo Thomas Bayes teve uma ideia, arriscou uma solução para o problema da carência de justificação racional das causas, apresentado por Hume, propôs um experimento mental e brincou com diferentes soluções. E não foi pouco. O problema de Hume era e é chamado o problema da “inversão de probabilidades”. Ou seja, no século XVIII era intelectualmente legítimo perguntar “qual é a probabilidade de saírem três vezes ‘6’ em três lançamentos de um dado honesto?”, mas não perguntar “dado que saíram três vezes ‘6’ em três lançamentos de um dado, qual é a probabilidade do dado ser honesto?”. A ideia de que poderíamos inferir causas pelas suas consequências ou estimar a probabilidade de uma hipótese ser verdadeira pela verosimilhança de um conjunto de dados, assumindo a validade da hipótese, era absolutamente contrária ao bom senso da época. Para alguns, seria igual a usar as leis naturais para estimar a existência de Deus: uma autêntica blasfémia (De Moivre, 1738).</p>
 <p>O nosso caro Reverendo Bayes não falou nada de Deus no seu célebre artigo e pareceu não dar grande crédito ao seu próprio trabalho porque, a seguir à sua discussão da Royal Scientific Society, acabou por não o enviar para publicação. A publicação só aconteceria pelas mãos de Price.</p>
 <p>Mas qual a ideia de Bayes? Ele imaginou um jogo. Imaginemos que um colaborador neste jogo atira uma bola branca para uma mesa (supostamente de bilhar, embora tal não esteja indicado). Suponhamos que, no local onde a bola parou, traçamos uma linha paralela à base. Nós não vemos essa linha, mas sabemos que ela divide a mesa em duas partes, esquerda e direita. Não sabemos qual das partes é maior nem por quanto. Ah, mas e se agora esse colaborador atirar com força 6 bolas vermelhas para a mesa (e suponhamos, claro, que o rebordo da mesa não as deixa sair)? Solicitamos a ajuda do nosso colaborador para nos dizer onde acabaram as 6 bolas por se imobilizar. A resposta do colaborador foi: 2 das bolas ficaram à direita da linha e 4 ficaram à esquerda. Já poderemos saber onde foi colocada a linha? Não, mas pelo menos ficamos a saber que é provável que o lado esquerdo da linha ocupe uma área maior da mesa do que o lado direito, certo? Talvez estimássemos que a área esquerda fosse duas vezes maior do que a direita (a estimativa de máxima verosimilhança). E se o nosso colaborador lançasse outra vez as 6 bolas vermelhas, quantas esperaríamos que ficassem à esquerda e à direita? Nesse caso, poderíamos atualizar a nossa estimativa inicial para se ajustar melhor aos resultados. E o nosso colaborador continuaria a lançar as bolas e nós a atualizar a nossa estimativa da proporção da área da mesa que ficava à esquerda (ou à direita) da linha inicial. Bayes não foi muito mais além do que isto e nem sequer usou a notação de probabilidades; usou a notação geométrica de Newton, que na altura já tinha caído em desuso (McGrayne, 2012). Mas revisitemos o problema em notação das probabilidades, tal como propôs Price (1763). O teorema de Bayes como o conhecemos hoje tem a seguinte formulação:</p>
-<p><img src="images/ch4/bayes-formula.png" class="img-fluid" style="width:84.0%"></p>
+<p><span class="math display">\[
+P(H_{1}|D) = \frac{P(H_{1}) \ast P(D|H_{1})}{P(H_{1}) \ast P(D|H_{1}) + P(H_{2}) \ast P(D|H_{2})}
+\]</span></p>
 <p>Em que:</p>
 <p>P(<span class="math inline">\(H_{1}\)</span>/D) é a probabilidade (posterior) da Hipótese 1 dada a ocorrência de um dado acontecimento, designemo-lo por Datum (D)</p>
 <p>P(<span class="math inline">\(H_{1}\)</span>) é a probabilidade (prévia) de <span class="math inline">\(H_{1}\)</span> antes da ocorrência de D</p>
@@ -422,7 +424,9 @@ window.Quarto = {
 <p>P(D/<span class="math inline">\(H_{2}\)</span>) é a verosimilhança de D dado <span class="math inline">\(H_{2}\)</span></p>
 <p>Quando <span class="math inline">\(H_{1}\)</span>+<span class="math inline">\(H_{2}\)</span>=1, o denominador do quociente é igual à probabilidade de D</p>
 <p>Muitos e bons bayesianos compreendem melhor a fórmula em razões (<em>odds</em>):</p>
-<p><img src="images/ch4/bayes-razoes.png" class="img-fluid" style="width:96.0%"></p>
+<p><span class="math display">\[
+\underbrace{\frac{P(H_{1}/D)}{P(H_{2}/D)}}_{\text{Probabilidades posteirores}} = \underbrace{\frac{P(D/H_{1})}{P(D/H_{2})}}_{\text{Quociente de verosimilhança}} \ast \underbrace{\frac{P(H_{1})}{P(H_{2})}}_{\text{Probabilidades prévias}}
+\]</span></p>
 <p>Em que não nos é dada a probabilidade de <span class="math inline">\(H_{1}\)</span>, mas sim a razão entre <span class="math inline">\(H_{1}\)</span> e <span class="math inline">\(H_{2}\)</span>, de forma a que possamos atualizar as probabilidades das nossas hipóteses, ou seja, afirmar se a ocorrência de D levou a aumentar ou a diminuir a razão entre a probabilidade das hipóteses. Sendo que, neste caso, a probabilidade de <span class="math inline">\(H_{1}\)</span> é x vezes superior à de <span class="math inline">\(H_{2}\)</span> (ou vice-versa).</p>
 <p>Vamos então usar o teorema para resolver o problema apresentado no experimento mental de Bayes. Sabemos que das 6 bolas vermelhas lançadas, 4 ficaram à esquerda da linha. Estimemos, por ignorância, que a probabilidade da área à esquerda ser igual ou maior do que a área direita é idêntica à probabilidade da área da direita ser maior do que a área da esquerda. Assim, <span class="math inline">\(H_{1}\)</span> (Esquerda ≥ Direita) é igual a <span class="math inline">\(H_{2}\)</span> (Direita &gt; Esquerda) (note-se que as duas probabilidades são complementares, tais que <span class="math inline">\(H_{1}\)</span>+<span class="math inline">\(H_{2}\)</span>=1). Sabemos que a probabilidade da linha traçada a partir da bola branca segue uma distribuição retangular (ou seja, em que todos os valores são igualmente prováveis). E sabemos que a proporção de bolas vermelhas à direita (ou à esquerda) dessa linha segue uma distribuição binomial.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Assim:</p>
 <p><span class="math display">\[P\left( H_{1} \right) = \ .50\]</span></p>
@@ -445,10 +449,10 @@ window.Quarto = {
 <p>Outro exemplo: Consideremos a despistagem mamográfica do cancro da mama. Utilizando percentagens fictícias, para simplificar o cálculo, vamos pressupor que 5 em cada 100 mulheres têm cancro da mama [P(C)]. Imaginemos que, se uma pessoa tiver cancro da mama, a mamografia irá fornecer um resultado positivo 80 vezes em 100 [P(TP/C)]. O exame também pode falhar no sentido inverso, ou seja, indicando a presença de cancro da mama quando a pessoa está saudável (falso positivo). Imaginemos que, se a pessoa sujeita ao exame na verdade não tiver cancro da mama, as probabilidades de o teste indicar, ainda assim, um resultado positivo são de 10 em 100 [P(TP/NC)]. Se alguém<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> recebe um teste positivo, qual é a probabilidade de ter efetivamente cancro da mama? Antes da fórmula, vamos examinar as Figuras 10 e 11.</p>
 <p><strong>Figura 10</strong></p>
 <p><em>Representação de</em> <em>100 Mulheres Antes de uma Mamografia, 5 das Quais com Cancro (a Roxo)</em></p>
-<p><img src="images/ch4/figura10.png" class="img-fluid" style="width:73.0%"></p>
+<p><img src="images/ch4/figura10.svg" class="img-fluid" style="width:74.0%"></p>
 <p><strong>Figura 11</strong></p>
 <p><em>Representação das Mesmas 100 Mulheres Depois de uma Mamografia, Classificadas pelo Resultado da Mamografia (as Mulheres com Cancro a Roxo)</em></p>
-<p><img src="images/ch4/figura11.png" class="img-fluid" style="width:76.0%"></p>
+<p><img src="images/ch4/figura11.svg" class="img-fluid" style="width:77.0%"></p>
 <p>Reparamos que a Figura 11 sintetiza toda a informação: Cinco mulheres com cancro a roxo; 80% dessas cinco mulheres tiveram um resultado positivo na mamografia (as quatro mulheres a roxo no grupo da direita). Dos resultados positivos (à direita), 10% das 95 mulheres testadas sem terem cancro (aproximadamente 10) terão resultados positivos sem terem cancro (10 mulheres a branco e preto à direita). Se uma pessoa tiver um resultado positivo, qual será a probabilidade de ter cancro? Parece evidente que basta olhar para o grupo da direita: 4 em 14 = .2857.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> Simples, agora com o teorema de Bayes:</p>
 <div class="equacoes-linha">
 <p><span class="eq"><span class="math inline">\(P(C/TP)\  = \ \ \frac{P(C)\  \times \ P(TP/C)}{P(TP/C) + P(TP/NC)}\ \)</span></span> <span class="eq"><span class="math inline">\(P(C/TP)\  = \ \ \frac{.05\  \times \ .80}{(.05 \times .80) + (.95 \times .10)}\ .\)</span> = .2965</span></p>
@@ -461,7 +465,7 @@ window.Quarto = {
 <p>As redes bayesianas causais foram propostas por Judea Pearl, inspirado nos trabalhos do Reverendo Thomas Bayes e na análise de trajetórias (<em>path analysis;</em> desenvolvida por Ronald Fisher, J. B. S. Haldane e Sewall Green Wright, geneticista e cofundador da genética das populações). Elas são um tipo de grafos acíclicos dirigidos (DAG) - uma coleção de nós e setas, onde os nós representam variáveis (ou objetos, acontecimentos, tarefas, etc.), e as setas entre os nós representam algum grau de associação condicional entre essas variáveis. Um DAG é um gráfico no qual cada seta é orientada de um nó para outro nó, na verdade, orientada de um nó ascendente para um nó descendente. Uma sequência de setas representa um caminho: de tal forma que, numa sequência de setas, o nó final de cada seta é o nó de partida da próxima seta. Os DAG não têm ciclos, i.e., não têm caminhos que se iniciem e terminem no mesmo nó, mas, segundo Pearl &amp; Mackenzie (2018), o primeiro DAG foi criado sem o seu criador se dar conta disso (Bayes ou provavelmente Laplace). Vejamos um exemplo de um DAG (Figura 12):</p>
 <p><strong>Figura 12</strong></p>
 <p><em>Representação de um DAG</em></p>
-<p><img src="images/ch4/figura12.png" class="img-fluid" style="width:41.0%"></p>
+<p><img src="images/ch4/figura12.svg" class="img-fluid" style="width:43.0%"></p>
 <section id="sec-4-redes-bayesianas" class="level4">
 <h4 class="anchored" data-anchor-id="sec-4-redes-bayesianas">Redes Bayesianas</h4>
 <p>As redes causais e as redes bayesianas diferem no facto de as redes causais mapearem dependências causais e as redes bayesianas serem modelos probabilísticos gráficos que representam um conjunto de variáveis (por nós da rede) e as suas dependências condicionais (por setas) via DAG. Cada nó tem uma tabela de probabilidade condicional (CPT) que diz como a variável x depende dos seus “pais” no DAG (variáveis cujas setas apontam para x).</p>
@@ -478,26 +482,57 @@ window.Quarto = {
 <p>Suponhamos que acabámos de aterrar em Lisboa depois de fazer uma ligação apertada em Casablanca, e estamos à espera que a nossa mala apareça no tapete rolante. Alguns passageiros começaram a receber as malas, mas continuamos à espera... Quais são as hipóteses da nossa mala não ter realmente realizado a ligação de Casablanca a Lisboa? A resposta depende de uma série de fatores. Depende, claro, de há quanto tempo estamos à espera. Se as malas só começaram a emergir no tapete rolante há pouco tempo, talvez devêssemos ser pacientes e esperar um pouco mais de tempo. Se estamos à espera há muito tempo, então as coisas parecem estar a correr mal. Nós podemos quantificar estas inquietações através da criação de um diagrama (Figura 13).</p>
 <p><strong>Figura 13</strong></p>
 <p><em>Malas Perdidas em Lisboa</em></p>
-<p><img src="images/ch4/figura13.png" class="img-fluid" style="width:52.0%"></p>
+<p><img src="images/ch4/figura13.svg" class="img-fluid" style="width:54.0%"></p>
 <p>Este diagrama reflete a ideia intuitiva de que há duas causas para a ausência da nossa mala no tapete rolante. Primeiro, para aparecer no tapete rolante, teria de ter embarcado no avião; caso contrário, nunca, certamente, aparecerá no tapete rolante, por mais que esperemos. Segundo, a presença da mala no tapete rolante torna-se mais provável à medida que o tempo passa... desde que estivesse realmente no avião. Para transformar o diagrama numa rede bayesiana, temos de especificar as tabelas correspondentes de probabilidades condicionais. Digamos que todas as malas de um avião são descarregadas em 10 minutos (eu sei, às vezes, sou irritantemente otimista). Vamos também supor que a probabilidade da nossa mala ter feito a ligação, P (Mala no avião = verdadeiro) é de 50 por cento. O verdadeiro motor desta rede bayesiana são as probabilidades condicionais (ver Tabela 3).</p>
 <p>Esta tabela, embora grande, é muito fácil de entender. As primeiras onze linhas indicam que se a nossa mala não chegar ao avião (mala no avião = falso) então é indiferente o tempo decorrido; ela não estará, decerto, no tapete rolante (tapete rolante = falso). Isto é, P (tapete rolante = falso | mala no avião = falso) é 100 por cento. Este é o significado do número 100 nas primeiras onze linhas. As outras onze linhas indicam que as malas são descarregadas do avião a um ritmo constante. Se a nossa mala estiver mesmo no avião, há 10 por cento de probabilidade de que será descarregada no primeiro minuto, uma probabilidade de 10 por cento no segundo minuto, e assim por diante. Por exemplo, após 5 minutos há 50 por cento de probabilidade de ter sido descarregada, e então temos um 50 para P (tapete rolante = verdadeiro | mala no avião = verdadeiro, tempo = 5). Depois de 10 minutos, todas as malas foram descarregadas, assim P (tapete rolante = verdadeiro | mala no avião = verdadeiro, tempo = 10) é 100 por cento. Assim, vemos um 100 na última entrada da tabela.</p>
 <p>A coisa mais interessante a fazer com esta rede bayesiana, como com a maioria das redes bayesianas, é resolver o problema de probabilidade inversa: se x minutos já passaram e nós ainda não temos a nossa mala, qual é a probabilidade de que estivesse no avião? A regra de Bayes revela um padrão interessante. Depois de um minuto, ainda há 47 por cento de probabilidades de que possa estar no avião (lembre-se que a nossa suposição anterior era de 50 por cento de probabilidade). Após cinco minutos, a probabilidade desce para 33%. Depois de dez minutos, é claro, cai para zero. A Figura 14 mostra um gráfico de probabilidade ao longo do tempo. Notemos que a mensagem do gráfico é otimista. De acordo com a curva aí representada, não devemos abandonar a esperança demasiado cedo; só deveríamos abandonar um terço da nossa esperança após metade do tempo máximo de espera.</p>
 <p><strong>Figura 14</strong></p>
 <p><em>Gráfico de Probabilidade de que a Mala Tenha Vindo no Avião em Função do Tempo Decorrido Desde a Aterragem</em></p>
-<p><img src="images/ch4/figura14.png" class="img-fluid" style="width:36.0%"></p>
+<p><img src="images/ch4/figura14.svg" class="img-fluid" style="width:29.0%"></p>
 <p><strong>Tabela 3</strong></p>
 <p><em>Probabilidades Condicionais da Mala ter Vindo no Avião em Função do seu Surgimento no Tapete Rolante e do Tempo Decorrido</em></p>
-<p><img src="images/ch4/tabela3.png" class="img-fluid" style="width:63.0%"></p>
+<div class="tabela-real">
+<table data-quarto-disable-processing="true" class="tabela-grelha tabela-mala">
+<thead>
+<tr><th style="text-align:left">Probabilidade de →<br>Dado ↓</th><th></th><th style="text-align:left">Mala No Tapete Rolante = Falso</th><th style="text-align:left">Mala No Tapete Rolante=Verdadeiro</th></tr>
+<tr><th style="text-align:left">Mala no Avião</th><th>Tempo Decorrido (m)</th><th></th><th></th></tr>
+</thead>
+<tbody>
+<tr><td style="text-align:left">FALSO</td><td>0</td><td>100</td><td>0</td></tr>
+<tr><td style="text-align:left">FALSO</td><td>1</td><td>100</td><td>0</td></tr>
+<tr><td style="text-align:left">FALSO</td><td>2</td><td>100</td><td>0</td></tr>
+<tr><td style="text-align:left">FALSO</td><td>3</td><td>100</td><td>0</td></tr>
+<tr><td style="text-align:left">FALSO</td><td>4</td><td>100</td><td>0</td></tr>
+<tr><td style="text-align:left">FALSO</td><td>5</td><td>100</td><td>0</td></tr>
+<tr><td style="text-align:left">FALSO</td><td>6</td><td>100</td><td>0</td></tr>
+<tr><td style="text-align:left">FALSO</td><td>7</td><td>100</td><td>0</td></tr>
+<tr><td style="text-align:left">FALSO</td><td>8</td><td>100</td><td>0</td></tr>
+<tr><td style="text-align:left">FALSO</td><td>9</td><td>100</td><td>0</td></tr>
+<tr><td style="text-align:left">FALSO</td><td>10</td><td>100</td><td>0</td></tr>
+<tr><td style="text-align:left">VERDADEIRO</td><td>0</td><td>100</td><td>0</td></tr>
+<tr><td style="text-align:left">VERDADEIRO</td><td>1</td><td>90</td><td>20</td></tr>
+<tr><td style="text-align:left">VERDADEIRO</td><td>2</td><td>80</td><td>20</td></tr>
+<tr><td style="text-align:left">VERDADEIRO</td><td>3</td><td>70</td><td>30</td></tr>
+<tr><td style="text-align:left">VERDADEIRO</td><td>4</td><td>60</td><td>40</td></tr>
+<tr><td style="text-align:left">VERDADEIRO</td><td>5</td><td>50</td><td>50</td></tr>
+<tr><td style="text-align:left">VERDADEIRO</td><td>6</td><td>40</td><td>60</td></tr>
+<tr><td style="text-align:left">VERDADEIRO</td><td>7</td><td>30</td><td>70</td></tr>
+<tr><td style="text-align:left">VERDADEIRO</td><td>8</td><td>20</td><td>80</td></tr>
+<tr><td style="text-align:left">VERDADEIRO</td><td>9</td><td>10</td><td>90</td></tr>
+<tr><td style="text-align:left">VERDADEIRO</td><td>10</td><td>0</td><td>100</td></tr>
+</tbody>
+</table>
+</div>
 <p>Mas vamos agora entrar em maior detalhe, ilustrando agora a forma como se constrói uma rede bayesiana a partir de um problema de decisão retirado de Russell &amp; Norvig (2022).</p>
 <div class="exemplo-titulo">
 <p><strong>Exemplo</strong>: <span class="rotulo-dourado">Motivo para Alarme</span></p>
 </div>
 <p>Imagine que comprou um novo alarme antirroubo instalado em casa. O novo alarme é bastante fiável na deteção de roubo, mas também responde ocasionalmente a terremotos menores. Imagine também que tem dois vizinhos, João e Maria, que prometeram telefonar-lhe se ouvirem o alarme. O João telefona sempre que o alarme soa, mas às vezes confunde o toque do telefone com o alarme e telefona-lhe erradamente. A Maria, por outro lado, gosta de ouvir música bastante alta e às vezes não ouve o alarme. Comecemos por representar os primeiros nós ascendentes e as respetivas setas:</p>
-<p><img src="images/ch4/alarme-1.png" class="img-fluid" style="width:64.0%"></p>
+<p><img src="images/ch4/alarme-1.svg" class="img-fluid" style="width:64.0%"></p>
 <p>Acrescentemos os outros nós descendentes da situação:</p>
-<p><img src="images/ch4/alarme-2.png" class="img-fluid" style="width:59.0%"></p>
+<p><img src="images/ch4/alarme-2.svg" class="img-fluid" style="width:59.0%"></p>
 <p>E agora as respetivas tabelas de probabilidades condicionais (TPC):</p>
-<p><img src="images/ch4/alarme-tpc.png" class="img-fluid" style="width:76.0%"></p>
+<p><img src="images/ch4/alarme-tpc.svg" class="img-fluid" style="width:76.0%"></p>
 <p><em>Legenda</em>: P(R) – probabilidade de ocorrência de um roubo, P(T) – probabilidade de ocorrência de um tremor de terra, P(A) – probabilidade de tocar o alarme, P(J) – probabilidade do João telefonar, P(M) – probabilidade da Maria telefonar, AV – alarme tocou, AF – alarme não tocou, RV – ocorreu um roubo, RF – não ocorreu um roubo, TV – ocorreu um tremor de terra, TF – não ocorreu um tremor de terra</p>
 <p>De notar que só se levam em consideração as probabilidades representadas na rede e que os valores das variáveis dependem totalmente das probabilidades das variáveis ascendentes e que as variáveis representadas em nós sem setas que os liguem são independentes. De notar ainda que os valores das tabelas de probabilidades condicionais têm de ser estimados com base nos nossos conhecimentos, na experiência prévia e nos dados disponíveis porque as variáveis ascendentes afetam a probabilidade das descendentes de uma forma específica. Apesar de pessoas diferentes poderem realizar estimativas diferentes, as probabilidades condicionais incluídas nas tabelas podem ser reestimadas em função de novos dados através de algoritmos de Expectativa-Maximização (ver a referência mais à frente acerca da diferença entre atualização de probabilidades das variáveis ascendentes e reestimação de tabelas de probabilidades condicionais), o que faz com que as pessoas que partam com estimativas diferentes tendam a convergir desde que utilizem o teorema de Bayes para essa atualização. Finalmente, de notar também que as probabilidades de ocorrências são também complementares no sentido probabilístico (por exemplo, se nas tabelas de probabilidades condicionais, a probabilidade do João telefonar dado que o alarme tocou é P(J/A=V) = .90, a probabilidade do João não telefonar dado que o alarme tocou é igual a 1 - P(J/A=V) = P (¬J/A) =.10 (o símbolo ¬ representa a negação da ocorrência).</p>
 <p>Imaginemos agora que queremos calcular a probabilidade do João e da Maria telefonarem ambos, tendo o Alarme soado, mas sem que houvesse Roubo ou Tremor de Terra. Ou seja:</p>
@@ -574,7 +609,7 @@ window.Quarto = {
 <p>E, já agora, um caso da vida real com consequências humanas terríveis: Uma das acusações mais célebres que se fazem à imigração é a de que esta faz subir a criminalidade violenta porque os imigrantes cometem proporcionalmente mais crimes violentos do que os residentes não imigrantes de um país. No entanto, a investigação em vários países tem mostrado que tal correlação é espúria, ou seja, é mediada por uma variável de confundimento (Spenkuch, 2010). No caso, a idade. Na verdade, os crimes violentos são desproporcionalmente cometidos por pessoas do género masculino, dos 15 aos 35 anos. E essa coorte tende a estar super-representada na imigração. Quando se compara a criminalidade com a população não-imigrante da mesma coorte, a tendência até parece ser a inversa, maior incidência de crime violento na população não-imigrante. O gráfico causal seguinte (Figura 15) torna evidente esta relação.</p>
 <p><strong>Figura 15</strong></p>
 <p><em>Relação entre Imigração e Criminalidade</em></p>
-<p><img src="images/ch4/figura15.png" class="img-fluid" style="width:58.0%"></p>
+<p><img src="images/ch4/figura15.svg" class="img-fluid" style="width:60.0%"></p>
 <p>Como vemos, não há nenhuma relação entre aumento da imigração e criminalidade violenta, mas são as duas afetadas pela idade. Reparem que, sem controlar para a idade, estamos a comparar grupos muito diferentes em termos da sua composição etária. O número de bebés e idosos (cuja taxa de crimes violentos é baixíssima) é proporcionalmente muito superior entre os não-imigrantes. Quando só comparamos a coorte de pessoas masculinas dos 15 aos 35 anos em ambos os grupos, a variável de confundimento é eliminada e imigração e crime deixam de estar associados.</p>
 <p>3. A → B ←C. Esta é a ligação mais fascinante, designada por "ligação de colisão" ou simplesmente “colisão”. Por exemplo, se observarmos uma população de liceu verificamos que não existe uma correlação entre inteligência e perseverança, mas ambas aumentam a probabilidade da obtenção de um bom desempenho escolar. Assim:</p>
 <div class="centro">
@@ -624,7 +659,7 @@ window.Quarto = {
 <p>O que Yerushalmy encontrou nos dados foi mais um exemplo de teorias bonitas serem invalidadas por dados muito pouco razoáveis (para parafrasear Thomas Huxley). Era verdade que os bebés de fumadoras eram mais leves, em média, do que os bebés de não fumadoras (por duzentos gramas). No entanto, os bebés de baixo peso de nascimento de mães fumadoras tinham uma taxa de sobrevivência melhor do que os de não fumadoras. Foi como se o fumo da mãe tivesse um efeito protetor. Na verdade, ainda há relativamente pouco tempo, a edição de outubro de 2014 do <em>International Journal of Epidemiology</em> continha vários artigos sobre este tópico. Um deles de Tyler VanderWeele, de Harvard, explica claramente os resultados e contém um diagrama parecido com o abaixo (Figura 16).</p>
 <p><strong>Figura 16</strong></p>
 <p><em>Relação entre Tabagismo das Mães e Mortalidade Neonatal (Adaptado de VanderWeele, 2014)</em></p>
-<p><img src="images/ch4/figura16.png" class="img-fluid" style="width:77.0%"></p>
+<p><img src="images/ch4/figura16.svg" class="img-fluid" style="width:79.0%"></p>
 <p>Sendo o peso à nascença um colisor que resulta de duas relações causais independentes (tanto o tabagismo da mãe como as anomalias congénitas provocam baixo peso à nascença), o controlo do peso à nascença (observamos só os bebés de baixo peso à nascença ou os que faleceram pouco tempo depois, ver o parágrafo abaixo sobre controlo das relações descendentes) leva à perceção errada de que o tabagismo da mãe diminui a mortalidade neonatal!</p>
 <p>4. O último tipo de ligações diz respeito às consequências de controlar uma relação descendente entre variáveis nas suas relações ascendentes. Assim, controlar os descendentes (ou substitutos) de uma variável é como controlar "parcialmente" a própria variável. Controlar um descendente de um mediador fecha parcialmente os trajetos causais que incluem o mediador; controlar um descendente de um colisor abre em parte o trajeto causal bloqueado pelo colisor. Este quarto princípio é uma consequência dos três anteriores e aplica-se apenas a redes causais mais completas.</p>
 <p>Os quatro tipos de associação que vimos há pouco nas redes causais também se aplicam às redes bayesianas. Pearl &amp; Mackenzie (2018) introduziram “o critério da porta de trás”, que permite a eliminação das relações espúrias através de um procedimento que passaremos a discutir num exemplo muito interessante, que é, ele próprio, uma instância do paradoxo de Simpson, que explicarei na descrição do próprio exemplo.</p>
@@ -685,7 +720,7 @@ window.Quarto = {
 <p>Em primeiro lugar, é preciso perceber que os ataques cardíacos são mais prevalentes entre homens do que entre mulheres. E que os homens tendiam a preferir não tomar a Droga D enquanto as mulheres tinham uma preferência oposta. O género parece ser claramente uma variável de confundimento. Construamos, então, uma rede bayesiana sobre esta questão (ver Figura 17):</p>
 <p><strong>Figura 17</strong></p>
 <p><em>O Paradoxo de Simpson e o Ajustamento pela Porta de Trás</em></p>
-<p><img src="images/ch4/figura17.png" class="img-fluid" style="width:71.0%"></p>
+<p><img src="images/ch4/figura17.svg" class="img-fluid" style="width:73.0%"></p>
 <p>Usemos, então, o chamado ajustamento pela porta de trás. Quando existem caminhos indiretos entre causa e efeito e queremos olhar apenas para o efeito causal direto, temos de bloquear o caminho indireto, impedindo o fator ou fatores de confundimento de atingir a relação causal direta. Como? Refazemos os cálculos olhando isoladamente para cada nível do mediador e achando a média ponderada (de acordo com a prevalência de cada nível). Façamo-lo então:</p>
 <ul>
 <li><p>Para as mulheres, a taxa de ataques de coração era de 5% sem a toma da Droga D e de 7.5% com a toma da Droga D.</p></li>
@@ -693,7 +728,7 @@ window.Quarto = {
 <li><p>Calculando a média dos resultados de homens e mulheres observamos que a taxa de ataques de coração é de 17.5% sem a toma da Droga D (a média entre 5 e 17), e sobe para 23.75% (a média entre 7.5 e 40) com a toma.</p></li>
 </ul>
 <p>E cá está: com a aplicação do ajustamento da porta de trás, o paradoxo de Simpson deixa de existir. E nunca poderia existir num estudo experimental em que a atribuição dos participantes às condições de tratamento e de controlo seria aleatória. Reparem que a ideia do ajustamento não é controlar todas as variáveis que supostamente são relevantes para a relação causal direta. Neste caso, decidimo-nos por rejeitar as conclusões fornecidas pelos dados agregados, mas tal não é uma solução mecânica; o contrário poderia ser preferível dependendo do nosso modelo. Aliás, o mesmo se pode afirmar sobre o controlo dos mediadores: fará sentido ou não dependendo do nosso modelo. Por exemplo, que variáveis deveríamos controlar na seguinte relação para garantir que a relação entre x e y não era contaminada por relações espúrias?</p>
-<p><img src="images/ch4/porta-de-tras.png" class="img-fluid" style="width:32.0%"></p>
+<p><img src="images/ch4/porta-de-tras.svg" class="img-fluid" style="width:21.0%"></p>
 <p>Segundo Mackenzie e Pearl (2018), muitos estatísticos recomendariam controlar B e C. No entanto, só existe um caminho indireto: ←A→B←D→E→Y que já está bloqueado no colisor B. A melhor estratégia é não controlar nenhum fator porque controlar B fará surgir uma correlação negativa espúria entre x e y.</p>
 <p>A ideia do critério da porta de trás é apenas bloquear qualquer caminho indireto que possa fluir da causa para o efeito. Os colisores já são bloqueadores “naturais”; ajustá-los causará artefactos estatísticos.</p>
 <p>A aplicação do ajustamento da porta de trás fez-se, como vimos, bloqueando mediadores através do cálculo das médias ponderadas dos seus níveis. Tal funciona bem com variáveis dicotómicas ou categoriais com um número razoável de categorias, mas não para variáveis contínuas. Nesse caso, é melhor usar coeficientes de regressão ou coeficientes parciais de regressão ou mesmo controlar estatisticamente os mediadores, desde que se opte por um modelo atualizável ou testável e controlemos esses mediadores com base num critério derivado do nosso modelo.</p>
@@ -701,7 +736,7 @@ window.Quarto = {
 <p>No entanto, às vezes a variável Z não é mensurável. Segundo Mackenzie e Pearl (2018), quando tal acontece, devemos usar o critério da porta da frente. Ilustremos esta sugestão com o exemplo de Fisher e do seu esforço para negar que o tabaco provocasse o cancro: Fisher era um génio, mas tabagista e muito teimoso. E, a certa altura, defendeu que poderia existir um gene que predispunha as pessoas a fumar e facilitava o acumular de alcatrão nos pulmões. Ou seja, não existia um efeito direto do tabagismo no cancro. Suponhamos que defendemos um modelo alternativo que, mesmo admitindo a existência do gene hipotético de Fisher, suponha que era o tabagismo que provocava o aumento do depósito de alcatrão nos pulmões e que era este que provocava o cancro (Figura 18).</p>
 <p><strong>Figura 18</strong></p>
 <p><em>Modelo Negacionista de Fisher</em></p>
-<p><img src="images/ch4/figura18.png" class="img-fluid" style="width:80.0%"></p>
+<p><img src="images/ch4/figura18.svg" class="img-fluid" style="width:82.0%"></p>
 <p>Aqui, o problema claro é que não possuímos dados sobre o gene, nem sabemos se ele existe. Não podemos, por isso, usar o ajustamento pela porta de trás. Por isso, temos de procurar outra forma de resolver o problema. Em vez de entrar pela porta de trás, nós vamos entrar pela porta da frente! Neste caso, a porta da frente é o caminho causal direto Tabagismo →Alcatrão →Cancro, para o qual temos dados sobre as três variáveis. O raciocínio é o seguinte: Primeiro, podemos estimar a média do efeito causal do tabagismo no acumular de alcatrão nos pulmões porque não há nenhum caminho pela porta de trás que esteja bloqueado porque o caminho de Tabagismo →Gene →Cancro← Alcatrão já está bloqueado pelo colisor no cancro. Porque este já está bloqueado, nem precisamos de ajuste pela porta de trás. Podemos simplesmente observar P(Alcatrão | Tabagismo) e P(Alcatrão | Não Tabagismo), e a diferença entre eles será o efeito causal médio do tabagismo no alcatrão. Da mesma forma, o diagrama permite-nos estimar o efeito causal médio de alcatrão no cancro. Para isso, temos de bloquear o caminho da porta de trás de alcatrão para cancro, Alcatrão ←Tabagismo ← Gene →Cancro, ajustando para o tabagismo. Em seguida, a fórmula de ajustamento da porta de trás dar-nos-á P(Cancro| do (Alcatrão)) e P(Cancro (| do (Sem Alcatrão)). A diferença entre estes é o efeito causal médio do alcatrão no cancro.</p>
 <p>Agora sabemos o aumento médio da probabilidade de depósitos de alcatrão devido ao tabagismo e o aumento médio da probabilidade de contrair cancro devido ao aumento dos depósitos de alcatrão. Podemos combinar estes de alguma forma para obter o aumento médio do cancro devido ao tabagismo. O raciocínio é o seguinte: O cancro pode sobrevir de duas maneiras: na presença de alcatrão ou na ausência de alcatrão. Se forçarmos uma pessoa a fumar, então as probabilidades destes dois estados são P(alcatrão | do(tabagismo)) e P(sem alcatrão | do (tabagismo)). Se um estado de acumulação de alcatrão evolui, a probabilidade de causar cancro é P (cancro | do (alcatrão)). Se, por outro lado, um estado sem alcatrão evolui, então resulta numa probabilidade de cancro de P (Cancro | do (sem alcatrão)). Podemos ponderar os dois cenários pelas respetivas probabilidades do (Tabagismo) e, desta forma, calcular a probabilidade total de cancro devido ao tabagismo. O mesmo argumento mantém-se se impedirmos uma pessoa de fumar (não Tabagismo). A diferença entre os dois dá-nos o efeito causal médio do tabagismo no cancro, contra não fumar.</p>
 <p>A fórmula geral para o ajustamento pela porta da frente é:</p>
@@ -711,11 +746,11 @@ window.Quarto = {
 <p>Para clarificar esta discussão, imaginemos que dispomos dos resultados de um estudo empírico que mediu o tabagismo, a presença de depósitos de alcatrão nos pulmões e a incidência de cancro (o hipotético gene tabágico de Fisher não se consegue medir) – vide Figura 19.</p>
 <p><strong>Figura 19</strong></p>
 <p><em>Representação da Relação Entre Tabagismo, a Presença de Depósitos de Alcatrão nos Pulmões e a Incidência de Cancro</em></p>
-<p><img src="images/ch4/figura19-a.png" class="img-fluid" style="width:97.0%"></p>
+<p><img src="images/ch4/figura19-a.svg" class="img-fluid" style="width:99.0%"></p>
 <p>Legenda: C – Cancro, A – Depósitos de alcatrão nos pulmões, a – valor de alcatrão nos pulmões (presentes ou ausentes), T – Tabagismo, t - Valor de tabagismo (presente ou ausente), V - Presente e F - Ausente</p>
-<p><img src="images/ch4/figura19-b.png" class="img-fluid" style="width:97.0%"></p>
-<p><img src="images/ch4/figura19-c.png" class="img-fluid" style="width:97.0%"></p>
-<p><img src="images/ch4/figura19-d.png" class="img-fluid" style="width:97.0%"></p>
+<p><img src="images/ch4/figura19-b.svg" class="img-fluid" style="width:99.0%"></p>
+<p><img src="images/ch4/figura19-c.svg" class="img-fluid" style="width:99.0%"></p>
+<p><img src="images/ch4/figura19-d.svg" class="img-fluid" style="width:99.0%"></p>
 </section>
 <section id="sec-4-conclusoes" class="level4">
 <h4 class="anchored" data-anchor-id="sec-4-conclusoes">Conclusões</h4>
